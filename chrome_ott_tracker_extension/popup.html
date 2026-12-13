@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { width: 330px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0F172A; color: #F8FAFC; margin: 0; padding: 14px; }
+    .hdr { font-size: 15px; font-weight: 800; color: #38BDF8; margin-bottom: 3px; }
+    .sub { font-size: 11px; color: #94A3B8; margin-bottom: 12px; }
+    .card { background: #1E293B; border: 1px solid #334155; border-radius: 9px; padding: 10px; margin-bottom: 10px; }
+    .row { display: flex; justify-content: space-between; font-size: 12px; padding: 5px 0; border-bottom: 1px solid #334155; }
+    .row:last-child { border-bottom: none; }
+    .badge { background: #2563EB; color: white; padding: 1px 7px; border-radius: 99px; font-weight: 700; font-size: 11px; }
+    input { width: 100%; box-sizing: border-box; padding: 6px 8px; border-radius: 6px; border: 1px solid #475569; background: #0F172A; color: white; font-size: 12px; margin-top: 4px; }
+    button { width: 100%; padding: 8px; background: #2563EB; color: white; border: none; border-radius: 7px; font-weight: 700; cursor: pointer; margin-top: 8px; }
+    button:hover { background: #1D4ED8; }
+    .status { font-size: 11px; color: #4ADE80; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="hdr">⚡ SubOptima OTT Usage Tracker</div>
+  <div class="sub">Auto-counts real sessions (&ge; 2 mins) across OTTs &amp; SaaS</div>
+  <div class="card" id="statsList">Loading tracked OTTs...</div>
+  <div class="card">
+    <label style="font-size:11px;color:#CBD5E1;">SubOptima Username:</label>
+    <input id="usernameInput" value="demo_user" />
+    <button id="syncBtn">🔄 Sync to SubOptima Dashboard Now</button>
+    <div class="status" id="syncStatus">Auto-tracking active in background</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

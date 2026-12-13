@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "SubOptima AI — Auto OTT & App Usage Tracker",
+  "version": "1.0.0",
+  "description": "Automatically counts your real 30-day usage sessions on Netflix, Prime Video, Hotstar, Spotify, YouTube, ChatGPT & SaaS apps and syncs to SubOptima AI.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8503/*",
+    "http://localhost:8503/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SubOptima OTT Usage Tracker"
+  }
+}

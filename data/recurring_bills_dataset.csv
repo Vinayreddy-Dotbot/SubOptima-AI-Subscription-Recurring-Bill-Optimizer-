@@ -1,0 +1,1251 @@
+service_name,category,billing_cycle,amount_inr,avg_past_3m_amount,monthly_usage_count,auto_pay_enabled,monthly_income_inr,normalized_monthly_inr,cost_per_use_inr,price_hike_pct,income_share_pct,action_label
+SonyLIV Premium,OTT,Yearly,1093.43,1070.06,1,0,45000.0,91.12,91.12,2.18,0.2,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,725.45,545.25,27,0,45000.0,725.45,26.87,33.05,1.61,Keep
+Netflix Standard,OTT,Monthly,582.55,504.04,14,0,45000.0,582.55,41.61,15.58,1.29,Keep
+Local Gym Membership,Fitness,Monthly,1095.06,1099.57,17,1,85000.0,1095.06,64.42,-0.41,1.29,Keep
+Google One 100GB,SaaS/Cloud,Monthly,119.37,117.31,2,0,110000.0,119.37,59.69,1.76,0.11,Keep
+Local Gym Membership,Fitness,Monthly,1055.61,1106.36,18,0,45000.0,1055.61,58.64,-4.59,2.35,Keep
+Disney+ Hotstar Super,OTT,Yearly,957.12,897.57,6,1,85000.0,79.76,13.29,6.63,0.09,Keep
+Headspace Meditation,Fitness,Monthly,261.65,273.86,4,1,110000.0,261.65,65.41,-4.46,0.24,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,315.63,321.05,1,0,22000.0,105.21,105.21,-1.69,0.48,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,378.8,279.79,7,1,15000.0,126.27,18.04,35.39,0.84,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,2086.68,1983.53,1,0,110000.0,2086.68,2086.68,5.2,1.9,Cancel
+Zomato Gold,Food/Lifestyle,Quarterly,325.78,308.37,1,1,60000.0,108.59,108.59,5.65,0.18,Keep
+Amazon Prime,OTT,Yearly,1348.99,1412.77,14,0,22000.0,112.42,8.03,-4.51,0.51,Keep
+SonyLIV Premium,OTT,Yearly,1011.92,955.63,1,1,15000.0,84.33,84.33,5.89,0.56,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4951.78,4664.61,20,1,110000.0,412.65,20.63,6.16,0.38,Keep
+JioFiber Broadband,Telecom,Monthly,867.34,873.67,22,0,85000.0,867.34,39.42,-0.72,1.02,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1354.77,1397.02,9,1,45000.0,1354.77,150.53,-3.02,3.01,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,282.88,278.16,2,1,110000.0,94.29,47.15,1.7,0.09,Keep
+SonyLIV Premium,OTT,Yearly,1098.8,1027.18,2,1,22000.0,91.57,45.78,6.97,0.42,Keep
+Amazon Prime,OTT,Yearly,1541.11,1520.26,2,0,15000.0,128.43,64.22,1.37,0.86,Keep
+Canva Pro,SaaS/Cloud,Monthly,473.88,470.85,25,1,30000.0,473.88,18.96,0.64,1.58,Keep
+Google One 100GB,SaaS/Cloud,Monthly,135.72,128.89,4,0,45000.0,135.72,33.93,5.3,0.3,Keep
+Indane LPG Refill,Utility,Monthly,1452.26,833.23,28,1,45000.0,1452.26,51.87,74.29,3.23,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1405.11,1359.57,4,1,15000.0,1405.11,351.28,3.35,9.37,Downgrade
+BESCOM Electricity,Utility,Monthly,1538.57,1457.09,28,1,22000.0,1538.57,54.95,5.59,6.99,Downgrade
+Headspace Meditation,Fitness,Monthly,333.01,315.19,31,0,30000.0,333.01,10.74,5.65,1.11,Keep
+JioFiber Broadband,Telecom,Monthly,1282.84,743.87,23,0,85000.0,1282.84,55.78,72.45,1.51,Downgrade
+ACT Fibernet,Telecom,Monthly,938.7,959.36,26,0,30000.0,938.7,36.1,-2.15,3.13,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,228.93,225.52,10,0,110000.0,228.93,22.89,1.51,0.21,Keep
+Disney+ Hotstar Super,OTT,Yearly,895.17,872.71,5,1,85000.0,74.6,14.92,2.57,0.09,Keep
+Amazon Prime,OTT,Yearly,1471.33,1544.03,5,1,45000.0,122.61,24.52,-4.71,0.27,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,5072.39,4765.63,2,1,60000.0,1690.8,845.4,6.44,2.82,Cancel
+Netflix Standard,OTT,Monthly,500.34,475.55,4,1,45000.0,500.34,125.08,5.21,1.11,Downgrade
+ACT Fibernet,Telecom,Monthly,1429.29,1006.56,27,1,22000.0,1429.29,52.94,42.0,6.5,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,1805.44,1868.22,11,1,22000.0,1805.44,164.13,-3.36,8.21,Downgrade
+Spotify Premium,OTT,Monthly,127.1,125.67,8,1,22000.0,127.1,15.89,1.14,0.58,Keep
+Headspace Meditation,Fitness,Monthly,315.44,317.0,1,1,85000.0,315.44,315.44,-0.49,0.37,Cancel
+ACT Fibernet,Telecom,Monthly,1219.38,994.75,26,1,22000.0,1219.38,46.9,22.58,5.54,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1971.5,1695.3,7,1,45000.0,1971.5,281.64,16.29,4.38,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5085.33,4864.38,4,1,22000.0,423.78,105.94,4.54,1.93,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,600.66,618.73,22,1,85000.0,600.66,27.3,-2.92,0.71,Keep
+ACT Fibernet,Telecom,Monthly,997.8,960.76,26,1,15000.0,997.8,38.38,3.86,6.65,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1536.88,1614.83,0,0,22000.0,1536.88,1536.88,-4.83,6.99,Cancel
+JioFiber Broadband,Telecom,Monthly,1308.28,812.91,28,1,60000.0,1308.28,46.72,60.94,2.18,Downgrade
+Amazon Prime,OTT,Yearly,1438.89,1362.07,2,1,110000.0,119.91,59.95,5.64,0.11,Keep
+Netflix Standard,OTT,Monthly,542.83,510.53,34,1,60000.0,542.83,15.97,6.33,0.9,Keep
+Netflix Standard,OTT,Monthly,535.07,521.96,22,1,15000.0,535.07,24.32,2.51,3.57,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5278.87,4497.97,5,1,45000.0,439.91,87.98,17.36,0.98,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,1892.41,1874.56,6,1,22000.0,1892.41,315.4,0.95,8.6,Downgrade
+YouTube Premium,OTT,Monthly,151.18,155.65,7,1,15000.0,151.18,21.6,-2.87,1.01,Keep
+BWSSB Water Supply,Utility,Monthly,459.85,436.7,22,1,15000.0,459.85,20.9,5.3,3.07,Keep
+Spotify Premium,OTT,Monthly,116.29,115.19,1,1,15000.0,116.29,116.29,0.95,0.78,Cancel
+Adobe Creative Cloud,SaaS/Cloud,Monthly,2189.67,1780.47,34,1,60000.0,2189.67,64.4,22.98,3.65,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,583.8,561.19,28,1,60000.0,583.8,20.85,4.03,0.97,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,845.11,633.39,23,1,22000.0,845.11,36.74,33.43,3.84,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,2038.21,1537.99,0,1,15000.0,2038.21,2038.21,32.52,13.59,Cancel
+Amazon Prime,OTT,Yearly,1606.4,1615.32,21,1,85000.0,133.87,6.37,-0.55,0.16,Keep
+Disney+ Hotstar Super,OTT,Yearly,836.6,822.61,2,1,45000.0,69.72,34.86,1.7,0.15,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4951.91,4766.42,13,1,60000.0,412.66,31.74,3.89,0.69,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1832.98,1429.68,2,0,110000.0,1832.98,916.49,28.21,1.67,Cancel
+Local Gym Membership,Fitness,Monthly,1155.05,1089.37,3,1,60000.0,1155.05,385.02,6.03,1.93,Cancel
+Google One 100GB,SaaS/Cloud,Monthly,136.65,133.28,11,0,15000.0,136.65,12.42,2.53,0.91,Keep
+Headspace Meditation,Fitness,Monthly,288.71,293.62,0,1,85000.0,288.71,288.71,-1.67,0.34,Cancel
+Amazon Prime,OTT,Yearly,1353.78,1419.24,1,1,15000.0,112.81,112.81,-4.61,0.75,Cancel
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4476.29,4476.3,13,1,85000.0,373.02,28.69,-0.0,0.44,Keep
+BWSSB Water Supply,Utility,Monthly,584.42,381.42,22,1,30000.0,584.42,26.56,53.22,1.95,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,541.99,516.43,5,1,60000.0,541.99,108.4,4.95,0.9,Downgrade
+Netflix Standard,OTT,Monthly,475.75,454.16,20,1,60000.0,475.75,23.79,4.75,0.79,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,594.87,610.37,22,1,60000.0,594.87,27.04,-2.54,0.99,Keep
+Netflix Standard,OTT,Monthly,629.39,517.09,0,1,15000.0,629.39,629.39,21.72,4.2,Cancel
+BWSSB Water Supply,Utility,Monthly,592.72,439.72,22,0,45000.0,592.72,26.94,34.79,1.32,Cancel
+Amazon Prime,OTT,Yearly,1610.44,1521.61,6,1,60000.0,134.2,22.37,5.84,0.22,Keep
+Local Gym Membership,Fitness,Monthly,1116.92,1099.66,3,1,30000.0,1116.92,372.31,1.57,3.72,Cancel
+Indane LPG Refill,Utility,Monthly,1669.2,878.15,22,0,15000.0,1669.2,75.87,90.08,11.13,Downgrade
+Netflix Premium 4K,OTT,Monthly,658.34,641.65,3,1,85000.0,658.34,219.45,2.6,0.77,Downgrade
+Headspace Meditation,Fitness,Monthly,282.39,290.64,13,1,110000.0,282.39,21.72,-2.84,0.26,Keep
+BWSSB Water Supply,Utility,Monthly,546.88,392.54,27,0,60000.0,546.88,20.25,39.32,0.91,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,123.1,121.83,13,0,45000.0,123.1,9.47,1.04,0.27,Keep
+ACT Fibernet,Telecom,Monthly,1433.99,935.55,22,0,110000.0,1433.99,65.18,53.28,1.3,Downgrade
+BESCOM Electricity,Utility,Monthly,1925.31,1259.84,27,0,30000.0,1925.31,71.31,52.82,6.42,Downgrade
+Cult.fit Elite Gym,Fitness,Quarterly,5647.57,4655.45,11,1,22000.0,1882.52,171.14,21.31,8.56,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4703.23,4803.64,1,0,22000.0,391.94,391.94,-2.09,1.78,Cancel
+BESCOM Electricity,Utility,Monthly,1225.74,1236.68,30,1,110000.0,1225.74,40.86,-0.88,1.11,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4577.35,4485.75,5,1,22000.0,381.45,76.29,2.04,1.73,Downgrade
+Amazon Prime,OTT,Yearly,1558.92,1591.84,2,1,85000.0,129.91,64.95,-2.07,0.15,Keep
+ACT Fibernet,Telecom,Monthly,850.5,874.65,29,1,60000.0,850.5,29.33,-2.76,1.42,Keep
+Indane LPG Refill,Utility,Monthly,997.78,798.57,25,0,110000.0,997.78,39.91,24.95,0.91,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,310.22,305.09,7,1,85000.0,103.41,14.77,1.68,0.12,Keep
+ACT Fibernet,Telecom,Monthly,887.56,920.91,27,1,45000.0,887.56,32.87,-3.62,1.97,Keep
+YouTube Premium,OTT,Monthly,183.12,148.38,1,1,60000.0,183.12,183.12,23.41,0.31,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,190.6,200.56,1,1,22000.0,190.6,190.6,-4.97,0.87,Cancel
+BESCOM Electricity,Utility,Monthly,1470.26,1416.84,30,0,60000.0,1470.26,49.01,3.77,2.45,Keep
+Netflix Standard,OTT,Monthly,475.8,453.42,7,0,85000.0,475.8,67.97,4.94,0.56,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4883.93,4785.37,12,1,22000.0,1627.98,135.66,2.06,7.4,Downgrade
+Indane LPG Refill,Utility,Monthly,765.16,782.48,22,1,60000.0,765.16,34.78,-2.21,1.28,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,609.78,587.65,25,1,30000.0,609.78,24.39,3.77,2.03,Keep
+JioFiber Broadband,Telecom,Monthly,864.22,875.24,26,1,85000.0,864.22,33.24,-1.26,1.02,Keep
+YouTube Premium,OTT,Monthly,159.47,153.25,0,0,85000.0,159.47,159.47,4.06,0.19,Cancel
+Zomato Gold,Food/Lifestyle,Quarterly,281.18,290.48,4,1,45000.0,93.73,23.43,-3.2,0.21,Cancel
+Indane LPG Refill,Utility,Monthly,795.03,818.11,29,1,45000.0,795.03,27.41,-2.82,1.77,Keep
+Local Gym Membership,Fitness,Monthly,1310.75,1284.61,13,0,22000.0,1310.75,100.83,2.03,5.96,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,478.82,458.28,1,0,45000.0,478.82,478.82,4.48,1.06,Cancel
+Google One 100GB,SaaS/Cloud,Monthly,161.59,118.81,15,0,85000.0,161.59,10.77,36.01,0.19,Downgrade
+Cult.fit Elite Gym,Fitness,Quarterly,4376.74,4150.98,12,1,45000.0,1458.91,121.58,5.44,3.24,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,531.87,551.9,25,1,15000.0,531.87,21.27,-3.63,3.55,Keep
+Netflix Premium 4K,OTT,Monthly,627.29,624.63,4,1,110000.0,627.29,156.82,0.43,0.57,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1655.41,1348.2,10,0,110000.0,1655.41,165.54,22.79,1.5,Keep
+BESCOM Electricity,Utility,Monthly,1529.42,1452.06,29,1,110000.0,1529.42,52.74,5.33,1.39,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5363.33,5070.43,0,1,85000.0,446.94,446.94,5.78,0.53,Cancel
+Headspace Meditation,Fitness,Monthly,273.84,272.64,5,1,30000.0,273.84,54.77,0.44,0.91,Keep
+YouTube Premium,OTT,Monthly,191.47,143.07,3,1,15000.0,191.47,63.82,33.83,1.28,Downgrade
+Swiggy One,Food/Lifestyle,Quarterly,333.33,323.91,1,0,110000.0,111.11,111.11,2.91,0.1,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,222.36,210.47,12,0,85000.0,222.36,18.53,5.65,0.26,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4864.96,4722.48,1,1,85000.0,1621.65,1621.65,3.02,1.91,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,1942.3,2013.3,32,1,110000.0,1942.3,60.7,-3.53,1.77,Keep
+JioFiber Broadband,Telecom,Monthly,767.09,781.02,26,1,30000.0,767.09,29.5,-1.78,2.56,Keep
+Google One 100GB,SaaS/Cloud,Monthly,146.33,137.15,5,1,22000.0,146.33,29.27,6.69,0.67,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4475.65,4697.88,4,1,110000.0,1491.88,372.97,-4.73,1.36,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,127.58,132.09,16,0,85000.0,127.58,7.97,-3.41,0.15,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,607.87,591.22,28,0,22000.0,607.87,21.71,2.82,2.76,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1566.91,1533.09,11,1,110000.0,1566.91,142.45,2.21,1.42,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,651.62,611.83,22,0,45000.0,651.62,29.62,6.5,1.45,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,552.67,560.71,24,1,30000.0,552.67,23.03,-1.43,1.84,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,271.5,276.37,7,1,85000.0,90.5,12.93,-1.76,0.11,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4528.82,4703.84,0,1,30000.0,377.4,377.4,-3.72,1.26,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,251.69,215.22,1,0,22000.0,251.69,251.69,16.95,1.14,Cancel
+Indane LPG Refill,Utility,Monthly,799.64,751.52,28,1,60000.0,799.64,28.56,6.4,1.33,Keep
+Headspace Meditation,Fitness,Monthly,317.47,308.51,10,1,30000.0,317.47,31.75,2.9,1.06,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,2261.44,1716.49,1,1,110000.0,2261.44,2261.44,31.75,2.06,Cancel
+ACT Fibernet,Telecom,Monthly,1595.99,901.8,24,1,22000.0,1595.99,66.5,76.98,7.25,Downgrade
+Swiggy One,Food/Lifestyle,Quarterly,361.55,343.89,2,1,60000.0,120.52,60.26,5.14,0.2,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,316.1,299.28,14,1,30000.0,105.37,7.53,5.62,0.35,Keep
+Local Gym Membership,Fitness,Monthly,1242.4,1196.29,14,1,15000.0,1242.4,88.74,3.85,8.28,Downgrade
+Spotify Premium,OTT,Monthly,153.51,128.31,4,1,22000.0,153.51,38.38,19.64,0.7,Keep
+JioFiber Broadband,Telecom,Monthly,878.1,856.43,29,0,60000.0,878.1,30.28,2.53,1.46,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1384.76,1414.97,0,1,110000.0,1384.76,1384.76,-2.14,1.26,Cancel
+BWSSB Water Supply,Utility,Monthly,403.7,422.54,22,1,85000.0,403.7,18.35,-4.46,0.47,Keep
+Amazon Prime,OTT,Yearly,1515.3,1418.98,25,1,60000.0,126.27,5.05,6.79,0.21,Keep
+SonyLIV Premium,OTT,Yearly,956.82,910.79,3,1,45000.0,79.73,26.58,5.05,0.18,Keep
+Netflix Premium 4K,OTT,Monthly,636.42,609.86,1,1,15000.0,636.42,636.42,4.36,4.24,Cancel
+Google One 100GB,SaaS/Cloud,Monthly,128.52,130.98,6,1,30000.0,128.52,21.42,-1.88,0.43,Keep
+Spotify Premium,OTT,Monthly,114.92,120.44,19,0,85000.0,114.92,6.05,-4.58,0.14,Keep
+Spotify Premium,OTT,Monthly,116.98,109.87,23,1,30000.0,116.98,5.09,6.47,0.39,Keep
+Canva Pro,SaaS/Cloud,Monthly,450.94,474.37,14,1,30000.0,450.94,32.21,-4.94,1.5,Keep
+Headspace Meditation,Fitness,Monthly,303.72,317.24,33,1,60000.0,303.72,9.2,-4.26,0.51,Keep
+Netflix Premium 4K,OTT,Monthly,693.69,685.09,15,0,30000.0,693.69,46.25,1.26,2.31,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4447.27,4619.58,11,1,30000.0,370.61,33.69,-3.73,1.24,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,2079.15,1534.44,3,0,30000.0,2079.15,693.05,35.5,6.93,Cancel
+Cult.fit Elite Gym,Fitness,Quarterly,5450.33,4461.05,5,1,60000.0,1816.78,363.36,22.18,3.03,Downgrade
+Netflix Premium 4K,OTT,Monthly,564.92,585.16,3,1,45000.0,564.92,188.31,-3.46,1.26,Downgrade
+Local Gym Membership,Fitness,Monthly,1206.57,1242.8,8,1,85000.0,1206.57,150.82,-2.92,1.42,Keep
+ACT Fibernet,Telecom,Monthly,905.34,947.52,23,1,15000.0,905.34,39.36,-4.45,6.04,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1695.99,1702.74,0,1,45000.0,1695.99,1695.99,-0.4,3.77,Cancel
+Indane LPG Refill,Utility,Monthly,897.28,838.85,22,0,30000.0,897.28,40.79,6.97,2.99,Keep
+Local Gym Membership,Fitness,Monthly,1322.32,1258.4,8,1,110000.0,1322.32,165.29,5.08,1.2,Keep
+BESCOM Electricity,Utility,Monthly,1252.17,1251.71,25,1,85000.0,1252.17,50.09,0.04,1.47,Keep
+Spotify Premium,OTT,Monthly,113.27,115.87,0,1,30000.0,113.27,113.27,-2.24,0.38,Cancel
+Local Gym Membership,Fitness,Monthly,1149.42,1182.21,22,1,45000.0,1149.42,52.25,-2.77,2.55,Keep
+JioFiber Broadband,Telecom,Monthly,1087.63,835.49,24,0,110000.0,1087.63,45.32,30.18,0.99,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4158.19,4151.4,0,0,110000.0,1386.06,1386.06,0.16,1.26,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,573.68,592.68,26,0,60000.0,573.68,22.06,-3.21,0.96,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4687.51,4536.02,20,1,110000.0,1562.5,78.12,3.34,1.42,Keep
+Indane LPG Refill,Utility,Monthly,781.36,773.73,27,0,15000.0,781.36,28.94,0.99,5.21,Downgrade
+iCloud+ 200GB,SaaS/Cloud,Monthly,201.69,209.97,1,1,22000.0,201.69,201.69,-3.94,0.92,Cancel
+SonyLIV Premium,OTT,Yearly,1110.54,1074.87,24,0,22000.0,92.55,3.86,3.32,0.42,Keep
+Canva Pro,SaaS/Cloud,Monthly,709.41,512.56,0,1,60000.0,709.41,709.41,38.41,1.18,Cancel
+BWSSB Water Supply,Utility,Monthly,420.9,438.61,25,1,45000.0,420.9,16.84,-4.04,0.94,Keep
+ACT Fibernet,Telecom,Monthly,1293.05,930.33,23,0,22000.0,1293.05,56.22,38.99,5.88,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5525.31,5177.86,4,1,15000.0,460.44,115.11,6.71,3.07,Downgrade
+Indane LPG Refill,Utility,Monthly,877.01,819.97,30,1,45000.0,877.01,29.23,6.96,1.95,Keep
+Indane LPG Refill,Utility,Monthly,809.74,770.55,22,1,30000.0,809.74,36.81,5.09,2.7,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,315.7,302.94,6,1,45000.0,105.23,17.54,4.21,0.23,Keep
+YouTube Premium,OTT,Monthly,161.97,153.55,20,1,22000.0,161.97,8.1,5.48,0.74,Keep
+ACT Fibernet,Telecom,Monthly,918.05,884.46,24,1,60000.0,918.05,38.25,3.8,1.53,Keep
+Swiggy One,Food/Lifestyle,Quarterly,319.71,329.02,27,1,22000.0,106.57,3.95,-2.83,0.48,Keep
+Local Gym Membership,Fitness,Monthly,1216.4,1191.2,1,1,85000.0,1216.4,1216.4,2.12,1.43,Cancel
+Spotify Premium,OTT,Monthly,109.63,107.29,3,1,60000.0,109.63,36.54,2.18,0.18,Keep
+Spotify Premium,OTT,Monthly,109.68,110.74,15,1,85000.0,109.68,7.31,-0.96,0.13,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1576.55,1583.64,9,1,15000.0,1576.55,175.17,-0.45,10.51,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,298.1,293.12,8,0,45000.0,99.37,12.42,1.7,0.22,Keep
+Amazon Prime,OTT,Yearly,1331.65,1363.05,1,1,45000.0,110.97,110.97,-2.3,0.25,Cancel
+Cult.fit Elite Gym,Fitness,Quarterly,4444.62,4170.16,0,1,45000.0,1481.54,1481.54,6.58,3.29,Cancel
+SonyLIV Premium,OTT,Yearly,936.42,944.81,11,0,110000.0,78.03,7.09,-0.89,0.07,Keep
+Headspace Meditation,Fitness,Monthly,298.55,279.96,0,1,22000.0,298.55,298.55,6.64,1.36,Cancel
+ACT Fibernet,Telecom,Monthly,997.18,966.27,23,0,110000.0,997.18,43.36,3.2,0.91,Keep
+Local Gym Membership,Fitness,Monthly,1122.14,1086.56,7,1,15000.0,1122.14,160.31,3.27,7.48,Downgrade
+Headspace Meditation,Fitness,Monthly,290.89,300.16,13,1,60000.0,290.89,22.38,-3.09,0.48,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4323.22,4488.89,10,1,15000.0,360.27,36.03,-3.69,2.4,Keep
+Disney+ Hotstar Super,OTT,Yearly,934.57,932.45,21,0,22000.0,77.88,3.71,0.23,0.35,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1621.46,1626.95,1,1,22000.0,1621.46,1621.46,-0.34,7.37,Cancel
+Disney+ Hotstar Super,OTT,Yearly,928.61,904.1,13,1,22000.0,77.38,5.95,2.71,0.35,Keep
+Headspace Meditation,Fitness,Monthly,364.28,294.89,2,1,22000.0,364.28,182.14,23.53,1.66,Downgrade
+YouTube Premium,OTT,Monthly,150.41,144.68,9,0,110000.0,150.41,16.71,3.96,0.14,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,614.68,631.31,27,0,45000.0,614.68,22.77,-2.63,1.37,Keep
+YouTube Premium,OTT,Monthly,148.31,141.74,14,1,60000.0,148.31,10.59,4.64,0.25,Keep
+BESCOM Electricity,Utility,Monthly,1843.49,1315.49,28,1,60000.0,1843.49,65.84,40.14,3.07,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,319.27,299.63,3,1,15000.0,106.42,35.47,6.55,0.71,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5903.38,4508.13,13,1,22000.0,491.95,37.84,30.95,2.24,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,300.75,288.52,9,1,22000.0,100.25,11.14,4.24,0.46,Keep
+YouTube Premium,OTT,Monthly,158.5,152.11,1,1,45000.0,158.5,158.5,4.2,0.35,Cancel
+Spotify Premium,OTT,Monthly,120.74,125.58,1,0,45000.0,120.74,120.74,-3.85,0.27,Cancel
+Canva Pro,SaaS/Cloud,Monthly,451.87,472.17,1,1,22000.0,451.87,451.87,-4.3,2.05,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,1819.53,1911.47,2,0,85000.0,1819.53,909.76,-4.81,2.14,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,2081.78,2026.19,13,1,110000.0,2081.78,160.14,2.74,1.89,Keep
+Google One 100GB,SaaS/Cloud,Monthly,113.65,118.62,22,1,110000.0,113.65,5.17,-4.19,0.1,Keep
+ACT Fibernet,Telecom,Monthly,966.38,903.75,23,1,45000.0,966.38,42.02,6.93,2.15,Keep
+Swiggy One,Food/Lifestyle,Quarterly,321.87,335.05,29,0,85000.0,107.29,3.7,-3.93,0.13,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1547.11,1502.36,11,1,110000.0,1547.11,140.65,2.98,1.41,Keep
+Amazon Prime,OTT,Yearly,1680.85,1599.22,10,0,45000.0,140.07,14.01,5.1,0.31,Keep
+Netflix Standard,OTT,Monthly,541.64,523.3,0,0,60000.0,541.64,541.64,3.5,0.9,Cancel
+Google One 100GB,SaaS/Cloud,Monthly,126.5,125.1,18,1,60000.0,126.5,7.03,1.12,0.21,Keep
+ACT Fibernet,Telecom,Monthly,955.82,946.23,22,0,30000.0,955.82,43.45,1.01,3.19,Keep
+Spotify Premium,OTT,Monthly,131.79,125.91,8,1,85000.0,131.79,16.47,4.67,0.16,Keep
+Spotify Premium,OTT,Monthly,117.55,110.39,14,1,22000.0,117.55,8.4,6.49,0.53,Keep
+ACT Fibernet,Telecom,Monthly,1047.33,1005.33,25,1,15000.0,1047.33,41.89,4.18,6.98,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1620.11,1400.93,0,1,60000.0,1620.11,1620.11,15.65,2.7,Cancel
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4674.22,4855.43,6,1,110000.0,389.52,64.92,-3.73,0.35,Keep
+Indane LPG Refill,Utility,Monthly,1193.44,853.24,29,1,60000.0,1193.44,41.15,39.87,1.99,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,116.59,118.75,0,1,30000.0,116.59,116.59,-1.82,0.39,Cancel
+BESCOM Electricity,Utility,Monthly,1382.57,1364.5,28,1,60000.0,1382.57,49.38,1.32,2.3,Keep
+Spotify Premium,OTT,Monthly,114.95,118.36,1,0,110000.0,114.95,114.95,-2.88,0.1,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,597.17,613.89,26,0,85000.0,597.17,22.97,-2.72,0.7,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5320.99,4584.46,1,1,60000.0,443.42,443.42,16.07,0.74,Cancel
+JioFiber Broadband,Telecom,Monthly,1421.75,764.66,23,1,110000.0,1421.75,61.82,85.93,1.29,Downgrade
+JioFiber Broadband,Telecom,Monthly,863.14,810.73,22,1,60000.0,863.14,39.23,6.46,1.44,Keep
+Netflix Premium 4K,OTT,Monthly,629.58,593.03,4,1,45000.0,629.58,157.4,6.16,1.4,Downgrade
+Netflix Premium 4K,OTT,Monthly,672.8,636.68,1,0,30000.0,672.8,672.8,5.67,2.24,Cancel
+Netflix Standard,OTT,Monthly,597.55,510.2,7,0,110000.0,597.55,85.36,17.12,0.54,Keep
+JioFiber Broadband,Telecom,Monthly,853.26,800.06,24,1,60000.0,853.26,35.55,6.65,1.42,Keep
+Canva Pro,SaaS/Cloud,Monthly,477.05,457.94,2,0,22000.0,477.05,238.53,4.17,2.17,Downgrade
+BESCOM Electricity,Utility,Monthly,1447.41,1405.14,24,0,110000.0,1447.41,60.31,3.01,1.32,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4366.0,4571.56,18,1,15000.0,1455.33,80.85,-4.5,9.7,Downgrade
+ACT Fibernet,Telecom,Monthly,974.83,947.56,22,1,60000.0,974.83,44.31,2.88,1.62,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1404.59,1448.57,4,0,30000.0,1404.59,351.15,-3.04,4.68,Downgrade
+Cult.fit Elite Gym,Fitness,Quarterly,4792.22,4573.11,31,0,15000.0,1597.41,51.53,4.79,10.65,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,562.92,553.54,28,1,60000.0,562.92,20.1,1.69,0.94,Keep
+ACT Fibernet,Telecom,Monthly,1210.07,1015.84,26,1,85000.0,1210.07,46.54,19.12,1.42,Keep
+Local Gym Membership,Fitness,Monthly,1112.12,1112.55,5,1,30000.0,1112.12,222.42,-0.04,3.71,Downgrade
+Indane LPG Refill,Utility,Monthly,874.39,839.68,29,1,110000.0,874.39,30.15,4.13,0.79,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1725.87,1773.26,16,0,60000.0,1725.87,107.87,-2.67,2.88,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4525.53,4548.13,8,0,110000.0,1508.51,188.56,-0.5,1.37,Keep
+ACT Fibernet,Telecom,Monthly,1874.4,975.28,30,1,45000.0,1874.4,62.48,92.19,4.17,Downgrade
+Swiggy One,Food/Lifestyle,Quarterly,367.03,369.17,4,1,85000.0,122.34,30.59,-0.58,0.14,Keep
+Amazon Prime,OTT,Yearly,1387.97,1460.43,8,0,85000.0,115.66,14.46,-4.96,0.14,Keep
+BESCOM Electricity,Utility,Monthly,1373.92,1427.45,28,1,110000.0,1373.92,49.07,-3.75,1.25,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,287.12,301.36,3,0,22000.0,95.71,31.9,-4.73,0.44,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5328.93,5101.24,8,0,45000.0,444.08,55.51,4.46,0.99,Keep
+Netflix Standard,OTT,Monthly,651.49,482.46,13,1,22000.0,651.49,50.11,35.04,2.96,Downgrade
+BESCOM Electricity,Utility,Monthly,1715.38,1369.59,28,1,85000.0,1715.38,61.26,25.25,2.02,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1333.96,1399.54,0,1,45000.0,1333.96,1333.96,-4.69,2.96,Cancel
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5246.78,5238.61,19,1,30000.0,437.23,23.01,0.16,1.46,Keep
+Amazon Prime,OTT,Yearly,1844.96,1385.12,1,1,45000.0,153.75,153.75,33.2,0.34,Keep
+ACT Fibernet,Telecom,Monthly,1698.32,952.28,29,1,85000.0,1698.32,58.56,78.34,2.0,Downgrade
+ACT Fibernet,Telecom,Monthly,955.48,895.5,27,1,45000.0,955.48,35.39,6.7,2.12,Keep
+Disney+ Hotstar Super,OTT,Yearly,797.35,834.41,13,1,45000.0,66.45,5.11,-4.44,0.15,Keep
+SonyLIV Premium,OTT,Yearly,1396.1,1060.91,29,1,85000.0,116.34,4.01,31.59,0.14,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1694.64,1727.84,14,0,85000.0,1694.64,121.05,-1.92,1.99,Keep
+Indane LPG Refill,Utility,Monthly,836.21,877.78,26,0,15000.0,836.21,32.16,-4.74,5.57,Downgrade
+SonyLIV Premium,OTT,Yearly,963.79,1000.02,25,0,85000.0,80.32,3.21,-3.62,0.09,Keep
+BESCOM Electricity,Utility,Monthly,1197.68,1234.86,23,1,22000.0,1197.68,52.07,-3.01,5.44,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,2139.69,2057.56,3,1,22000.0,2139.69,713.23,3.99,9.73,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,1727.43,1773.24,4,1,30000.0,1727.43,431.86,-2.58,5.76,Downgrade
+JioFiber Broadband,Telecom,Monthly,1283.13,745.16,25,1,85000.0,1283.13,51.33,72.2,1.51,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,136.76,134.57,1,1,22000.0,136.76,136.76,1.63,0.62,Cancel
+JioFiber Broadband,Telecom,Monthly,754.86,758.16,24,1,30000.0,754.86,31.45,-0.44,2.52,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1598.66,1535.85,4,1,22000.0,1598.66,399.67,4.09,7.27,Downgrade
+Headspace Meditation,Fitness,Monthly,307.77,297.79,11,1,85000.0,307.77,27.98,3.35,0.36,Keep
+BWSSB Water Supply,Utility,Monthly,640.23,452.35,29,1,30000.0,640.23,22.08,41.53,2.13,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,469.11,488.65,26,1,60000.0,469.11,18.04,-4.0,0.78,Keep
+Netflix Standard,OTT,Monthly,510.93,492.69,4,1,110000.0,510.93,127.73,3.7,0.46,Downgrade
+Swiggy One,Food/Lifestyle,Quarterly,413.46,357.25,19,1,30000.0,137.82,7.25,15.73,0.46,Keep
+Google One 100GB,SaaS/Cloud,Monthly,185.56,138.49,16,1,45000.0,185.56,11.6,33.99,0.41,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,604.2,616.96,29,0,22000.0,604.2,20.83,-2.07,2.75,Keep
+Spotify Premium,OTT,Monthly,123.07,126.49,11,1,45000.0,123.07,11.19,-2.7,0.27,Keep
+Amazon Prime,OTT,Yearly,1514.79,1476.26,0,1,45000.0,126.23,126.23,2.61,0.28,Cancel
+Local Gym Membership,Fitness,Monthly,1193.12,1116.1,1,1,110000.0,1193.12,1193.12,6.9,1.08,Cancel
+Local Gym Membership,Fitness,Monthly,1552.42,1157.84,4,1,85000.0,1552.42,388.11,34.08,1.83,Downgrade
+SonyLIV Premium,OTT,Yearly,1021.35,1040.88,16,1,15000.0,85.11,5.32,-1.88,0.57,Keep
+YouTube Premium,OTT,Monthly,158.76,148.76,0,0,60000.0,158.76,158.76,6.72,0.26,Cancel
+Disney+ Hotstar Super,OTT,Yearly,885.09,829.72,33,1,110000.0,73.76,2.24,6.67,0.07,Cancel
+Cult.fit Elite Gym,Fitness,Quarterly,4565.63,4502.94,8,0,110000.0,1521.88,190.24,1.39,1.38,Keep
+YouTube Premium,OTT,Monthly,178.15,140.59,3,0,15000.0,178.15,59.38,26.72,1.19,Downgrade
+Cult.fit Elite Gym,Fitness,Quarterly,6209.86,4535.03,28,1,85000.0,2069.95,73.93,36.93,2.44,Downgrade
+Swiggy One,Food/Lifestyle,Quarterly,367.3,366.75,2,1,60000.0,122.43,61.22,0.15,0.2,Keep
+Amazon Prime,OTT,Yearly,1462.76,1408.52,13,1,45000.0,121.9,9.38,3.85,0.27,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,259.6,270.45,28,1,15000.0,86.53,3.09,-4.01,0.58,Keep
+JioFiber Broadband,Telecom,Monthly,802.12,767.83,24,0,60000.0,802.12,33.42,4.47,1.34,Keep
+YouTube Premium,OTT,Monthly,152.33,155.2,3,1,85000.0,152.33,50.78,-1.85,0.18,Keep
+Swiggy One,Food/Lifestyle,Quarterly,316.46,318.56,2,1,85000.0,105.49,52.74,-0.66,0.12,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,1960.37,1913.11,4,1,15000.0,1960.37,490.09,2.47,13.07,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5317.79,4413.96,0,1,60000.0,443.15,443.15,20.48,0.74,Cancel
+BESCOM Electricity,Utility,Monthly,1922.73,1311.42,29,0,85000.0,1922.73,66.3,46.61,2.26,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,303.48,287.68,3,0,60000.0,101.16,33.72,5.49,0.17,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4366.65,4369.61,27,1,60000.0,1455.55,53.91,-0.07,2.43,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4989.71,5251.29,11,1,22000.0,415.81,37.8,-4.98,1.89,Keep
+BESCOM Electricity,Utility,Monthly,1492.49,1426.8,25,1,110000.0,1492.49,59.7,4.6,1.36,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,229.92,232.59,6,1,45000.0,229.92,38.32,-1.15,0.51,Keep
+Netflix Premium 4K,OTT,Monthly,855.38,653.45,21,1,30000.0,855.38,40.73,30.9,2.85,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,614.67,586.29,30,1,22000.0,614.67,20.49,4.84,2.79,Keep
+Netflix Standard,OTT,Monthly,591.49,500.94,13,1,110000.0,591.49,45.5,18.08,0.54,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,797.62,620.41,27,1,85000.0,797.62,29.54,28.56,0.94,Keep
+Netflix Premium 4K,OTT,Monthly,662.86,636.68,1,1,30000.0,662.86,662.86,4.11,2.21,Cancel
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1481.63,1489.16,0,1,85000.0,1481.63,1481.63,-0.51,1.74,Cancel
+Netflix Standard,OTT,Monthly,540.58,534.13,3,1,15000.0,540.58,180.19,1.21,3.6,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,464.49,458.2,26,1,15000.0,464.49,17.87,1.37,3.1,Keep
+BESCOM Electricity,Utility,Monthly,1471.27,1451.2,25,0,60000.0,1471.27,58.85,1.38,2.45,Keep
+Canva Pro,SaaS/Cloud,Monthly,620.61,463.47,2,0,30000.0,620.61,310.31,33.91,2.07,Cancel
+Amazon Prime,OTT,Yearly,1455.01,1450.23,23,1,22000.0,121.25,5.27,0.33,0.55,Keep
+Local Gym Membership,Fitness,Monthly,1153.47,1164.13,9,1,85000.0,1153.47,128.16,-0.92,1.36,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4593.25,4626.83,27,0,85000.0,382.77,14.18,-0.73,0.45,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4341.15,4268.9,4,1,110000.0,1447.05,361.76,1.69,1.32,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5354.44,5129.33,6,1,110000.0,446.2,74.37,4.39,0.41,Keep
+Indane LPG Refill,Utility,Monthly,1565.89,845.87,26,1,60000.0,1565.89,60.23,85.12,2.61,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,585.84,606.66,28,0,22000.0,585.84,20.92,-3.43,2.66,Keep
+JioFiber Broadband,Telecom,Monthly,877.57,872.75,25,1,15000.0,877.57,35.1,0.55,5.85,Downgrade
+YouTube Premium,OTT,Monthly,148.55,148.11,13,1,85000.0,148.55,11.43,0.3,0.17,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,590.57,578.44,28,1,85000.0,590.57,21.09,2.1,0.69,Keep
+Google One 100GB,SaaS/Cloud,Monthly,115.41,117.07,3,1,45000.0,115.41,38.47,-1.42,0.26,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4724.94,4961.64,1,0,110000.0,393.74,393.74,-4.77,0.36,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,2072.66,1977.02,3,0,22000.0,2072.66,690.89,4.84,9.42,Cancel
+Local Gym Membership,Fitness,Monthly,1359.55,1295.53,3,0,30000.0,1359.55,453.18,4.94,4.53,Cancel
+Amazon Prime,OTT,Yearly,1893.31,1367.73,23,1,15000.0,157.78,6.86,38.43,1.05,Downgrade
+Netflix Premium 4K,OTT,Monthly,570.27,594.45,2,0,110000.0,570.27,285.13,-4.07,0.52,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,229.51,222.02,1,1,30000.0,229.51,229.51,3.37,0.77,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,224.39,216.83,0,1,15000.0,224.39,224.39,3.49,1.5,Cancel
+Netflix Premium 4K,OTT,Monthly,610.97,630.98,2,1,110000.0,610.97,305.49,-3.17,0.56,Cancel
+Netflix Standard,OTT,Monthly,517.99,506.63,1,1,15000.0,517.99,517.99,2.24,3.45,Cancel
+Swiggy One,Food/Lifestyle,Quarterly,386.46,368.56,8,1,110000.0,128.82,16.1,4.86,0.12,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4371.17,4295.59,1,1,45000.0,1457.06,1457.06,1.76,3.24,Cancel
+Swiggy One,Food/Lifestyle,Quarterly,340.44,331.96,0,1,110000.0,113.48,113.48,2.55,0.1,Downgrade
+BWSSB Water Supply,Utility,Monthly,794.88,431.45,30,1,85000.0,794.88,26.5,84.23,0.94,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,506.07,481.46,4,1,15000.0,506.07,126.52,5.11,3.37,Downgrade
+Indane LPG Refill,Utility,Monthly,765.06,793.69,28,1,15000.0,765.06,27.32,-3.61,5.1,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1352.59,1306.14,5,0,110000.0,1352.59,270.52,3.56,1.23,Downgrade
+YouTube Premium,OTT,Monthly,160.54,159.42,9,0,110000.0,160.54,17.84,0.7,0.15,Keep
+Headspace Meditation,Fitness,Monthly,297.49,296.03,0,1,110000.0,297.49,297.49,0.49,0.27,Cancel
+Google One 100GB,SaaS/Cloud,Monthly,133.35,126.75,0,1,60000.0,133.35,133.35,5.21,0.22,Cancel
+ACT Fibernet,Telecom,Monthly,1228.52,983.85,29,1,15000.0,1228.52,42.36,24.87,8.19,Downgrade
+Disney+ Hotstar Super,OTT,Yearly,822.6,817.55,9,1,45000.0,68.55,7.62,0.62,0.15,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1310.23,1334.1,28,0,15000.0,1310.23,46.79,-1.79,8.73,Downgrade
+Netflix Premium 4K,OTT,Monthly,636.14,666.97,10,1,85000.0,636.14,63.61,-4.62,0.75,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,297.69,294.08,8,1,60000.0,99.23,12.4,1.23,0.17,Keep
+BESCOM Electricity,Utility,Monthly,1875.27,1452.17,30,0,45000.0,1875.27,62.51,29.14,4.17,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,608.77,612.07,26,1,15000.0,608.77,23.41,-0.54,4.06,Keep
+Local Gym Membership,Fitness,Monthly,1132.83,1085.1,12,0,30000.0,1132.83,94.4,4.4,3.78,Downgrade
+iCloud+ 200GB,SaaS/Cloud,Monthly,230.13,225.09,4,1,30000.0,230.13,57.53,2.24,0.77,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,212.34,206.53,10,1,15000.0,212.34,21.23,2.81,1.42,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1617.77,1549.95,9,1,110000.0,1617.77,179.75,4.38,1.47,Keep
+Canva Pro,SaaS/Cloud,Monthly,516.87,521.84,13,1,30000.0,516.87,39.76,-0.95,1.72,Keep
+BWSSB Water Supply,Utility,Monthly,662.6,389.14,29,0,22000.0,662.6,22.85,70.27,3.01,Downgrade
+Netflix Premium 4K,OTT,Monthly,666.45,625.49,10,1,110000.0,666.45,66.65,6.55,0.61,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4658.78,4421.46,1,0,60000.0,1552.93,1552.93,5.37,2.59,Cancel
+Headspace Meditation,Fitness,Monthly,305.25,311.79,30,1,30000.0,305.25,10.18,-2.1,1.02,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,315.84,321.91,3,0,30000.0,105.28,35.09,-1.89,0.35,Keep
+BWSSB Water Supply,Utility,Monthly,376.27,379.07,22,1,22000.0,376.27,17.1,-0.74,1.71,Keep
+Netflix Premium 4K,OTT,Monthly,677.43,672.57,5,1,22000.0,677.43,135.49,0.72,3.08,Downgrade
+JioFiber Broadband,Telecom,Monthly,987.59,857.09,26,1,22000.0,987.59,37.98,15.23,4.49,Keep
+Canva Pro,SaaS/Cloud,Monthly,493.33,469.05,10,1,60000.0,493.33,49.33,5.18,0.82,Cancel
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1460.07,1507.63,16,1,60000.0,1460.07,91.25,-3.15,2.43,Keep
+SonyLIV Premium,OTT,Yearly,1173.64,1013.37,1,1,15000.0,97.8,97.8,15.82,0.65,Keep
+BWSSB Water Supply,Utility,Monthly,408.41,396.98,23,1,60000.0,408.41,17.76,2.88,0.68,Keep
+JioFiber Broadband,Telecom,Monthly,729.75,746.59,22,0,45000.0,729.75,33.17,-2.26,1.62,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5259.79,5247.23,7,1,15000.0,438.32,62.62,0.24,2.92,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5034.98,4788.37,2,1,45000.0,419.58,209.79,5.15,0.93,Downgrade
+Local Gym Membership,Fitness,Monthly,1093.11,1124.21,3,0,22000.0,1093.11,364.37,-2.77,4.97,Cancel
+YouTube Premium,OTT,Monthly,159.19,159.33,22,0,22000.0,159.19,7.24,-0.09,0.72,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,315.24,313.49,1,1,22000.0,105.08,105.08,0.56,0.48,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,727.58,586.5,30,1,85000.0,727.58,24.25,24.05,0.86,Keep
+Disney+ Hotstar Super,OTT,Yearly,815.52,858.28,10,1,60000.0,67.96,6.8,-4.98,0.11,Keep
+Google One 100GB,SaaS/Cloud,Monthly,142.51,134.76,30,1,60000.0,142.51,4.75,5.75,0.24,Keep
+Headspace Meditation,Fitness,Monthly,315.3,322.9,10,1,30000.0,315.3,31.53,-2.35,1.05,Keep
+Swiggy One,Food/Lifestyle,Quarterly,439.99,361.46,5,1,110000.0,146.66,29.33,21.73,0.13,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1514.25,1462.01,10,1,15000.0,1514.25,151.43,3.57,10.1,Downgrade
+Indane LPG Refill,Utility,Monthly,856.52,881.53,28,1,45000.0,856.52,30.59,-2.84,1.9,Keep
+Swiggy One,Food/Lifestyle,Quarterly,353.73,359.89,23,1,22000.0,117.91,5.13,-1.71,0.54,Keep
+JioFiber Broadband,Telecom,Monthly,884.88,869.7,28,1,60000.0,884.88,31.6,1.75,1.47,Keep
+Local Gym Membership,Fitness,Monthly,1244.97,1249.82,1,0,45000.0,1244.97,1244.97,-0.39,2.77,Cancel
+Cult.fit Elite Gym,Fitness,Quarterly,4556.84,4404.51,15,1,22000.0,1518.95,101.26,3.46,6.9,Downgrade
+Netflix Standard,OTT,Monthly,499.0,513.63,17,1,60000.0,499.0,29.35,-2.85,0.83,Keep
+Canva Pro,SaaS/Cloud,Monthly,534.8,521.75,2,1,22000.0,534.8,267.4,2.5,2.43,Downgrade
+SonyLIV Premium,OTT,Yearly,1061.97,1011.46,32,0,85000.0,88.5,2.77,4.99,0.1,Keep
+Netflix Standard,OTT,Monthly,438.69,450.88,2,1,15000.0,438.69,219.34,-2.7,2.92,Downgrade
+Cult.fit Elite Gym,Fitness,Quarterly,4040.88,4105.37,3,1,60000.0,1346.96,448.99,-1.57,2.24,Cancel
+Local Gym Membership,Fitness,Monthly,1323.26,1284.0,11,1,110000.0,1323.26,120.3,3.06,1.2,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,284.57,284.05,24,0,45000.0,94.86,3.95,0.18,0.21,Keep
+Amazon Prime,OTT,Yearly,1508.37,1458.0,3,1,45000.0,125.7,41.9,3.45,0.28,Keep
+Spotify Premium,OTT,Monthly,121.21,118.17,10,1,22000.0,121.21,12.12,2.57,0.55,Keep
+SonyLIV Premium,OTT,Yearly,899.62,912.69,1,1,30000.0,74.97,74.97,-1.43,0.25,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,607.19,604.72,27,1,22000.0,607.19,22.49,0.41,2.76,Keep
+Netflix Premium 4K,OTT,Monthly,762.97,604.44,10,1,60000.0,762.97,76.3,26.23,1.27,Downgrade
+YouTube Premium,OTT,Monthly,188.35,144.12,3,0,22000.0,188.35,62.78,30.69,0.86,Downgrade
+Netflix Standard,OTT,Monthly,471.66,484.94,10,0,22000.0,471.66,47.17,-2.74,2.14,Downgrade
+BWSSB Water Supply,Utility,Monthly,810.79,445.29,25,1,30000.0,810.79,32.43,82.08,2.7,Downgrade
+Indane LPG Refill,Utility,Monthly,858.09,828.52,29,1,45000.0,858.09,29.59,3.57,1.91,Keep
+Local Gym Membership,Fitness,Monthly,1056.68,1082.97,4,1,45000.0,1056.68,264.17,-2.43,2.35,Downgrade
+BWSSB Water Supply,Utility,Monthly,392.18,394.28,28,1,30000.0,392.18,14.01,-0.53,1.31,Keep
+Indane LPG Refill,Utility,Monthly,896.7,875.67,22,0,45000.0,896.7,40.76,2.4,1.99,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,221.74,227.48,11,0,30000.0,221.74,20.16,-2.52,0.74,Keep
+ACT Fibernet,Telecom,Monthly,986.48,961.83,27,1,60000.0,986.48,36.54,2.56,1.64,Keep
+Canva Pro,SaaS/Cloud,Monthly,524.72,519.52,14,0,60000.0,524.72,37.48,1.0,0.87,Keep
+SonyLIV Premium,OTT,Yearly,1182.7,983.53,3,1,60000.0,98.56,32.85,20.25,0.16,Keep
+Netflix Standard,OTT,Monthly,444.18,463.43,0,1,85000.0,444.18,444.18,-4.15,0.52,Cancel
+Local Gym Membership,Fitness,Monthly,1118.69,1176.38,24,1,45000.0,1118.69,46.61,-4.9,2.49,Keep
+JioFiber Broadband,Telecom,Monthly,1577.12,865.48,26,1,15000.0,1577.12,60.66,82.22,10.51,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,2006.73,2085.33,3,1,22000.0,2006.73,668.91,-3.77,9.12,Cancel
+Google One 100GB,SaaS/Cloud,Monthly,134.42,135.59,2,1,85000.0,134.42,67.21,-0.86,0.16,Keep
+Local Gym Membership,Fitness,Monthly,1164.33,1168.8,1,0,60000.0,1164.33,1164.33,-0.38,1.94,Downgrade
+Amazon Prime,OTT,Yearly,1585.48,1562.1,2,0,85000.0,132.12,66.06,1.5,0.16,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,5228.6,4336.96,11,0,22000.0,1742.87,158.44,20.56,7.92,Downgrade
+Indane LPG Refill,Utility,Monthly,783.37,770.41,22,1,85000.0,783.37,35.61,1.68,0.92,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,1997.91,2019.51,5,1,110000.0,1997.91,399.58,-1.07,1.82,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4859.26,4846.22,31,0,15000.0,404.94,13.06,0.27,2.7,Keep
+BESCOM Electricity,Utility,Monthly,1204.17,1264.65,22,1,30000.0,1204.17,54.74,-4.78,4.01,Keep
+Spotify Premium,OTT,Monthly,130.58,126.07,23,1,110000.0,130.58,5.68,3.58,0.12,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1509.91,1525.11,7,1,85000.0,1509.91,215.7,-1.0,1.78,Keep
+Local Gym Membership,Fitness,Monthly,1112.92,1082.89,0,0,30000.0,1112.92,1112.92,2.77,3.71,Cancel
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1600.64,1670.84,6,1,110000.0,1600.64,266.77,-4.2,1.46,Keep
+Local Gym Membership,Fitness,Monthly,1280.54,1295.39,2,1,45000.0,1280.54,640.27,-1.15,2.85,Cancel
+Swiggy One,Food/Lifestyle,Quarterly,322.58,337.62,4,0,85000.0,107.53,26.88,-4.45,0.13,Keep
+BESCOM Electricity,Utility,Monthly,1235.52,1216.29,30,1,15000.0,1235.52,41.18,1.58,8.24,Downgrade
+Amazon Prime,OTT,Yearly,1502.81,1443.59,1,1,60000.0,125.23,125.23,4.1,0.21,Cancel
+SonyLIV Premium,OTT,Yearly,971.52,934.16,17,1,45000.0,80.96,4.76,4.0,0.18,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,1919.5,1945.12,3,0,60000.0,1919.5,639.83,-1.32,3.2,Cancel
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1441.31,1361.09,5,1,60000.0,1441.31,288.26,5.89,2.4,Downgrade
+Indane LPG Refill,Utility,Monthly,817.34,804.53,30,0,22000.0,817.34,27.24,1.59,3.72,Keep
+Netflix Standard,OTT,Monthly,489.1,473.31,1,0,85000.0,489.1,489.1,3.34,0.58,Cancel
+Local Gym Membership,Fitness,Monthly,1213.76,1248.05,0,1,110000.0,1213.76,1213.76,-2.75,1.1,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,215.35,215.39,29,1,15000.0,215.35,7.43,-0.02,1.44,Keep
+BWSSB Water Supply,Utility,Monthly,666.75,410.43,28,1,85000.0,666.75,23.81,62.45,0.78,Downgrade
+Netflix Premium 4K,OTT,Monthly,723.91,679.04,26,1,30000.0,723.91,27.84,6.61,2.41,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,2010.1,2105.17,1,1,30000.0,2010.1,2010.1,-4.52,6.7,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,764.44,573.15,26,0,30000.0,764.44,29.4,33.38,2.55,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,296.64,307.11,14,1,22000.0,98.88,7.06,-3.41,0.45,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,616.5,592.33,23,1,60000.0,616.5,26.8,4.08,1.03,Keep
+JioFiber Broadband,Telecom,Monthly,892.57,871.46,26,1,30000.0,892.57,34.33,2.42,2.98,Keep
+YouTube Premium,OTT,Monthly,158.97,155.67,1,1,85000.0,158.97,158.97,2.12,0.19,Cancel
+ACT Fibernet,Telecom,Monthly,829.67,867.38,30,1,22000.0,829.67,27.66,-4.35,3.77,Keep
+Indane LPG Refill,Utility,Monthly,860.66,831.86,27,1,15000.0,860.66,31.88,3.46,5.74,Downgrade
+Cult.fit Elite Gym,Fitness,Quarterly,3906.42,4099.09,1,1,85000.0,1302.14,1302.14,-4.7,1.53,Cancel
+Disney+ Hotstar Super,OTT,Yearly,963.42,912.51,5,0,30000.0,80.28,16.06,5.58,0.27,Keep
+Canva Pro,SaaS/Cloud,Monthly,556.94,480.98,2,1,45000.0,556.94,278.47,15.79,1.24,Downgrade
+Swiggy One,Food/Lifestyle,Quarterly,374.54,355.5,30,1,85000.0,124.85,4.16,5.36,0.15,Keep
+Google One 100GB,SaaS/Cloud,Monthly,125.7,121.69,13,1,30000.0,125.7,9.67,3.3,0.42,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4320.72,4331.48,14,1,45000.0,1440.24,102.87,-0.25,3.2,Keep
+Canva Pro,SaaS/Cloud,Monthly,445.24,455.48,2,1,22000.0,445.24,222.62,-2.25,2.02,Downgrade
+Local Gym Membership,Fitness,Monthly,1158.52,1194.45,1,1,60000.0,1158.52,1158.52,-3.01,1.93,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,202.3,206.27,1,1,60000.0,202.3,202.3,-1.92,0.34,Cancel
+ACT Fibernet,Telecom,Monthly,846.2,873.64,28,0,45000.0,846.2,30.22,-3.14,1.88,Keep
+Canva Pro,SaaS/Cloud,Monthly,508.28,504.54,12,1,45000.0,508.28,42.36,0.74,1.13,Keep
+Swiggy One,Food/Lifestyle,Quarterly,340.99,341.85,9,1,15000.0,113.66,12.63,-0.25,0.76,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5128.1,4915.52,29,0,15000.0,427.34,14.74,4.32,2.85,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4839.29,5083.83,13,1,15000.0,403.27,31.02,-4.81,2.69,Keep
+Indane LPG Refill,Utility,Monthly,782.94,791.34,25,1,45000.0,782.94,31.32,-1.06,1.74,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,234.78,232.18,14,1,60000.0,234.78,16.77,1.12,0.39,Keep
+SonyLIV Premium,OTT,Yearly,997.14,1032.45,17,0,15000.0,83.09,4.89,-3.42,0.55,Keep
+Netflix Premium 4K,OTT,Monthly,665.8,654.64,2,1,85000.0,665.8,332.9,1.7,0.78,Cancel
+Spotify Premium,OTT,Monthly,116.48,114.33,4,1,30000.0,116.48,29.12,1.88,0.39,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,599.97,585.44,23,0,22000.0,599.97,26.09,2.48,2.73,Keep
+BESCOM Electricity,Utility,Monthly,1260.64,1279.48,29,1,85000.0,1260.64,43.47,-1.47,1.48,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4269.07,4242.9,1,1,30000.0,1423.02,1423.02,0.62,4.74,Cancel
+ACT Fibernet,Telecom,Monthly,931.17,935.76,23,0,22000.0,931.17,40.49,-0.49,4.23,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,602.36,598.65,26,0,110000.0,602.36,23.17,0.62,0.55,Keep
+Netflix Standard,OTT,Monthly,473.46,488.46,0,0,15000.0,473.46,473.46,-3.07,3.16,Cancel
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1693.14,1740.67,26,1,15000.0,1693.14,65.12,-2.73,11.29,Downgrade
+Indane LPG Refill,Utility,Monthly,835.7,821.91,26,1,30000.0,835.7,32.14,1.68,2.79,Keep
+Disney+ Hotstar Super,OTT,Yearly,1112.25,819.81,13,1,85000.0,92.69,7.13,35.67,0.11,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,274.06,286.98,5,1,15000.0,91.35,18.27,-4.5,0.61,Keep
+Netflix Premium 4K,OTT,Monthly,721.63,694.75,3,1,85000.0,721.63,240.54,3.87,0.85,Downgrade
+BESCOM Electricity,Utility,Monthly,1277.69,1299.29,29,1,15000.0,1277.69,44.06,-1.66,8.52,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,2246.48,2103.09,32,1,22000.0,2246.48,70.2,6.82,10.21,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,116.95,120.81,16,0,110000.0,116.95,7.31,-3.2,0.11,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,2057.71,2018.66,19,0,15000.0,2057.71,108.3,1.93,13.72,Downgrade
+BESCOM Electricity,Utility,Monthly,1375.22,1327.36,28,1,110000.0,1375.22,49.12,3.61,1.25,Keep
+Swiggy One,Food/Lifestyle,Quarterly,328.01,333.82,0,1,45000.0,109.34,109.34,-1.74,0.24,Cancel
+JioFiber Broadband,Telecom,Monthly,1388.18,864.64,25,1,15000.0,1388.18,55.53,60.55,9.25,Downgrade
+Cult.fit Elite Gym,Fitness,Quarterly,4737.49,4644.45,2,1,45000.0,1579.16,789.58,2.0,3.51,Cancel
+Local Gym Membership,Fitness,Monthly,1281.57,1222.27,11,1,110000.0,1281.57,116.51,4.85,1.17,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,2531.17,2085.87,14,1,15000.0,2531.17,180.8,21.35,16.87,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,308.37,321.87,5,1,30000.0,102.79,20.56,-4.19,0.34,Keep
+Canva Pro,SaaS/Cloud,Monthly,490.13,469.14,10,1,45000.0,490.13,49.01,4.47,1.09,Keep
+SonyLIV Premium,OTT,Yearly,1005.75,1039.73,0,1,110000.0,83.81,83.81,-3.27,0.08,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,225.57,221.3,1,1,60000.0,225.57,225.57,1.93,0.38,Cancel
+Spotify Premium,OTT,Monthly,118.68,124.11,5,1,60000.0,118.68,23.74,-4.38,0.2,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4744.76,4907.94,5,0,85000.0,395.4,79.08,-3.32,0.47,Downgrade
+Disney+ Hotstar Super,OTT,Yearly,973.44,960.2,0,1,60000.0,81.12,81.12,1.38,0.14,Cancel
+BWSSB Water Supply,Utility,Monthly,393.79,403.11,28,1,22000.0,393.79,14.06,-2.31,1.79,Keep
+Local Gym Membership,Fitness,Monthly,1202.43,1229.76,14,1,45000.0,1202.43,85.89,-2.22,2.67,Keep
+BESCOM Electricity,Utility,Monthly,1938.28,1277.05,27,1,110000.0,1938.28,71.79,51.78,1.76,Downgrade
+Headspace Meditation,Fitness,Monthly,281.32,290.37,18,1,110000.0,281.32,15.63,-3.12,0.26,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4950.74,4900.31,13,1,22000.0,412.56,31.74,1.03,1.88,Keep
+SonyLIV Premium,OTT,Yearly,1091.1,1063.89,2,1,45000.0,90.92,45.46,2.56,0.2,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,588.9,572.32,27,1,60000.0,588.9,21.81,2.9,0.98,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1742.66,1739.09,2,1,45000.0,1742.66,871.33,0.21,3.87,Cancel
+JioFiber Broadband,Telecom,Monthly,1156.32,790.79,22,1,85000.0,1156.32,52.56,46.22,1.36,Downgrade
+BESCOM Electricity,Utility,Monthly,1269.88,1266.25,22,1,15000.0,1269.88,57.72,0.29,8.47,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,699.94,538.05,5,1,60000.0,699.94,139.99,30.09,1.17,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,118.59,118.54,3,1,110000.0,118.59,39.53,0.04,0.11,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4874.3,5076.89,3,1,110000.0,406.19,135.4,-3.99,0.37,Downgrade
+Spotify Premium,OTT,Monthly,138.15,114.29,27,1,45000.0,138.15,5.12,20.88,0.31,Keep
+Netflix Premium 4K,OTT,Monthly,573.97,588.3,3,1,45000.0,573.97,191.32,-2.44,1.28,Downgrade
+Headspace Meditation,Fitness,Monthly,304.87,311.17,8,1,85000.0,304.87,38.11,-2.02,0.36,Keep
+Local Gym Membership,Fitness,Monthly,1256.7,1242.31,0,1,110000.0,1256.7,1256.7,1.16,1.14,Cancel
+BESCOM Electricity,Utility,Monthly,1784.7,1413.61,26,0,45000.0,1784.7,68.64,26.25,3.97,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,1778.41,1773.0,4,1,110000.0,1778.41,444.6,0.31,1.62,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4865.39,4593.04,13,0,22000.0,405.45,31.19,5.93,1.84,Keep
+ACT Fibernet,Telecom,Monthly,1324.03,858.32,28,1,22000.0,1324.03,47.29,54.26,6.02,Downgrade
+ACT Fibernet,Telecom,Monthly,875.16,907.23,24,1,60000.0,875.16,36.46,-3.53,1.46,Keep
+Local Gym Membership,Fitness,Monthly,1319.99,1258.43,4,1,110000.0,1319.99,330.0,4.89,1.2,Downgrade
+ACT Fibernet,Telecom,Monthly,1077.8,854.63,28,0,22000.0,1077.8,38.49,26.11,4.9,Downgrade
+Spotify Premium,OTT,Monthly,126.01,117.96,8,1,15000.0,126.01,15.75,6.82,0.84,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,282.08,296.05,4,1,15000.0,94.03,23.51,-4.72,0.63,Keep
+YouTube Premium,OTT,Monthly,128.45,134.53,15,1,110000.0,128.45,8.56,-4.52,0.12,Keep
+SonyLIV Premium,OTT,Yearly,964.44,1007.44,2,1,22000.0,80.37,40.19,-4.27,0.37,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1749.76,1711.46,10,1,30000.0,1749.76,174.98,2.24,5.83,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1410.23,1426.12,10,0,60000.0,1410.23,141.02,-1.11,2.35,Keep
+Headspace Meditation,Fitness,Monthly,288.25,301.71,6,0,60000.0,288.25,48.04,-4.46,0.48,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1928.58,1647.8,4,1,15000.0,1928.58,482.14,17.04,12.86,Downgrade
+Indane LPG Refill,Utility,Monthly,884.33,844.9,23,0,45000.0,884.33,38.45,4.67,1.97,Keep
+JioFiber Broadband,Telecom,Monthly,784.06,746.17,29,1,60000.0,784.06,27.04,5.08,1.31,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1527.75,1550.7,8,1,85000.0,1527.75,190.97,-1.48,1.8,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4854.11,4950.97,9,1,45000.0,404.51,44.95,-1.96,0.9,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4017.75,4063.16,11,0,110000.0,1339.25,121.75,-1.12,1.22,Keep
+BESCOM Electricity,Utility,Monthly,1402.99,1326.94,28,1,15000.0,1402.99,50.11,5.73,9.35,Downgrade
+Local Gym Membership,Fitness,Monthly,1072.22,1080.01,2,0,30000.0,1072.22,536.11,-0.72,3.57,Cancel
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5219.45,5135.37,16,1,30000.0,434.95,27.18,1.64,1.45,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1372.68,1430.29,25,1,110000.0,1372.68,54.91,-4.03,1.25,Keep
+Spotify Premium,OTT,Monthly,118.29,119.58,1,1,45000.0,118.29,118.29,-1.08,0.26,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,233.15,224.48,8,1,60000.0,233.15,29.14,3.86,0.39,Keep
+YouTube Premium,OTT,Monthly,151.09,147.51,0,1,30000.0,151.09,151.09,2.43,0.5,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,846.04,620.21,24,1,60000.0,846.04,35.25,36.41,1.41,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,141.12,132.25,3,0,45000.0,141.12,47.04,6.71,0.31,Keep
+Canva Pro,SaaS/Cloud,Monthly,495.05,496.09,5,1,85000.0,495.05,99.01,-0.21,0.58,Downgrade
+iCloud+ 200GB,SaaS/Cloud,Monthly,194.14,202.45,18,0,30000.0,194.14,10.79,-4.1,0.65,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4134.36,4340.48,1,1,45000.0,1378.12,1378.12,-4.75,3.06,Cancel
+ACT Fibernet,Telecom,Monthly,1044.29,1012.76,27,1,15000.0,1044.29,38.68,3.11,6.96,Downgrade
+BWSSB Water Supply,Utility,Monthly,424.36,421.83,22,1,45000.0,424.36,19.29,0.6,0.94,Keep
+BESCOM Electricity,Utility,Monthly,1276.84,1324.77,29,1,30000.0,1276.84,44.03,-3.62,4.26,Cancel
+Local Gym Membership,Fitness,Monthly,1125.37,1175.48,24,1,60000.0,1125.37,46.89,-4.26,1.88,Keep
+BESCOM Electricity,Utility,Monthly,1212.73,1258.87,25,1,15000.0,1212.73,48.51,-3.67,8.08,Downgrade
+Netflix Premium 4K,OTT,Monthly,641.1,669.89,6,1,45000.0,641.1,106.85,-4.3,1.42,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,293.95,285.0,13,1,30000.0,97.98,7.54,3.14,0.33,Keep
+Headspace Meditation,Fitness,Monthly,283.21,277.25,0,1,30000.0,283.21,283.21,2.15,0.94,Cancel
+YouTube Premium,OTT,Monthly,139.74,136.25,32,1,85000.0,139.74,4.37,2.56,0.16,Keep
+Netflix Standard,OTT,Monthly,512.53,527.7,12,1,110000.0,512.53,42.71,-2.87,0.47,Keep
+BWSSB Water Supply,Utility,Monthly,852.01,453.27,26,1,110000.0,852.01,32.77,87.97,0.77,Downgrade
+SonyLIV Premium,OTT,Yearly,1274.54,1056.24,9,1,15000.0,106.21,11.8,20.67,0.71,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,533.74,535.89,26,1,45000.0,533.74,20.53,-0.4,1.19,Keep
+Canva Pro,SaaS/Cloud,Monthly,471.88,467.01,0,1,45000.0,471.88,471.88,1.04,1.05,Cancel
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1556.13,1461.22,7,1,110000.0,1556.13,222.3,6.5,1.41,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4647.45,4461.65,14,1,85000.0,387.29,27.66,4.16,0.46,Keep
+SonyLIV Premium,OTT,Yearly,936.54,901.32,3,0,60000.0,78.05,26.02,3.91,0.13,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5080.42,4835.28,1,0,60000.0,423.37,423.37,5.07,0.71,Cancel
+Swiggy One,Food/Lifestyle,Quarterly,369.41,376.58,1,0,60000.0,123.14,123.14,-1.9,0.21,Cancel
+Google One 100GB,SaaS/Cloud,Monthly,123.9,129.67,28,1,85000.0,123.9,4.42,-4.45,0.15,Keep
+BWSSB Water Supply,Utility,Monthly,466.72,452.39,25,1,45000.0,466.72,18.67,3.17,1.04,Keep
+Local Gym Membership,Fitness,Monthly,1279.66,1284.98,6,1,60000.0,1279.66,213.28,-0.41,2.13,Keep
+Indane LPG Refill,Utility,Monthly,867.7,851.06,25,0,30000.0,867.7,34.71,1.96,2.89,Keep
+Spotify Premium,OTT,Monthly,118.48,119.94,1,0,22000.0,118.48,118.48,-1.22,0.54,Cancel
+BWSSB Water Supply,Utility,Monthly,485.44,393.71,23,1,110000.0,485.44,21.11,23.3,0.44,Keep
+Indane LPG Refill,Utility,Monthly,815.54,785.96,29,1,30000.0,815.54,28.12,3.76,2.72,Keep
+Swiggy One,Food/Lifestyle,Quarterly,322.24,325.46,5,1,85000.0,107.41,21.48,-0.99,0.13,Keep
+BESCOM Electricity,Utility,Monthly,2155.81,1383.17,27,1,60000.0,2155.81,79.84,55.86,3.59,Downgrade
+ACT Fibernet,Telecom,Monthly,841.98,871.65,28,1,85000.0,841.98,30.07,-3.4,0.99,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,234.45,236.19,11,1,60000.0,234.45,21.31,-0.74,0.39,Keep
+BWSSB Water Supply,Utility,Monthly,391.59,396.43,23,0,110000.0,391.59,17.03,-1.22,0.36,Keep
+Indane LPG Refill,Utility,Monthly,1412.52,807.82,30,1,22000.0,1412.52,47.08,74.86,6.42,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,920.7,584.51,25,0,22000.0,920.7,36.83,57.52,4.19,Downgrade
+BESCOM Electricity,Utility,Monthly,1707.02,1339.83,30,0,45000.0,1707.02,56.9,27.41,3.79,Keep
+Canva Pro,SaaS/Cloud,Monthly,467.15,458.5,1,1,85000.0,467.15,467.15,1.89,0.55,Cancel
+Zomato Gold,Food/Lifestyle,Quarterly,277.96,282.75,2,1,60000.0,92.65,46.33,-1.69,0.15,Keep
+Netflix Premium 4K,OTT,Monthly,705.88,678.74,15,1,60000.0,705.88,47.06,4.0,1.18,Keep
+Headspace Meditation,Fitness,Monthly,312.37,311.65,9,1,45000.0,312.37,34.71,0.23,0.69,Keep
+Headspace Meditation,Fitness,Monthly,277.15,273.82,0,1,30000.0,277.15,277.15,1.22,0.92,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,205.49,209.27,1,1,15000.0,205.49,205.49,-1.81,1.37,Cancel
+JioFiber Broadband,Telecom,Monthly,899.52,840.96,30,1,110000.0,899.52,29.98,6.96,0.82,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,5725.39,4161.48,0,1,15000.0,1908.46,1908.46,37.58,12.72,Cancel
+Zomato Gold,Food/Lifestyle,Quarterly,309.78,310.0,1,0,15000.0,103.26,103.26,-0.07,0.69,Keep
+Indane LPG Refill,Utility,Monthly,848.68,851.04,22,0,60000.0,848.68,38.58,-0.28,1.41,Keep
+SonyLIV Premium,OTT,Yearly,924.55,936.29,2,1,45000.0,77.05,38.52,-1.25,0.17,Keep
+ACT Fibernet,Telecom,Monthly,890.19,849.86,30,1,30000.0,890.19,29.67,4.75,2.97,Keep
+Swiggy One,Food/Lifestyle,Quarterly,391.03,367.25,3,1,30000.0,130.34,43.45,6.48,0.43,Keep
+ACT Fibernet,Telecom,Monthly,939.94,890.89,28,1,30000.0,939.94,33.57,5.51,3.13,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1532.55,1485.17,1,1,85000.0,1532.55,1532.55,3.19,1.8,Cancel
+Indane LPG Refill,Utility,Monthly,757.78,784.06,26,1,85000.0,757.78,29.15,-3.35,0.89,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,246.81,234.38,0,1,30000.0,246.81,246.81,5.3,0.82,Cancel
+ACT Fibernet,Telecom,Monthly,1005.54,954.78,22,1,45000.0,1005.54,45.71,5.32,2.23,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1582.97,1558.24,0,1,110000.0,1582.97,1582.97,1.59,1.44,Cancel
+Spotify Premium,OTT,Monthly,136.07,128.12,2,1,60000.0,136.07,68.03,6.21,0.23,Keep
+BESCOM Electricity,Utility,Monthly,2160.94,1391.27,23,0,45000.0,2160.94,93.95,55.32,4.8,Downgrade
+Local Gym Membership,Fitness,Monthly,1191.88,1216.38,23,0,22000.0,1191.88,51.82,-2.01,5.42,Downgrade
+JioFiber Broadband,Telecom,Monthly,1125.32,775.4,30,0,15000.0,1125.32,37.51,45.13,7.5,Downgrade
+SonyLIV Premium,OTT,Yearly,904.99,905.08,1,0,60000.0,75.42,75.42,-0.01,0.13,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4535.26,4532.25,7,1,15000.0,1511.75,215.96,0.07,10.08,Downgrade
+BESCOM Electricity,Utility,Monthly,1341.61,1326.3,23,1,30000.0,1341.61,58.33,1.15,4.47,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1707.86,1372.76,13,1,60000.0,1707.86,131.37,24.41,2.85,Keep
+Google One 100GB,SaaS/Cloud,Monthly,143.82,138.41,0,1,30000.0,143.82,143.82,3.91,0.48,Cancel
+SonyLIV Premium,OTT,Yearly,928.49,940.79,3,1,15000.0,77.37,25.79,-1.31,0.52,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,1943.29,2018.03,2,0,15000.0,1943.29,971.64,-3.7,12.96,Cancel
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4963.55,4807.86,31,1,22000.0,413.63,13.34,3.24,1.88,Keep
+Indane LPG Refill,Utility,Monthly,859.65,852.84,28,1,85000.0,859.65,30.7,0.8,1.01,Keep
+Netflix Standard,OTT,Monthly,517.59,538.21,13,0,45000.0,517.59,39.81,-3.83,1.15,Keep
+Indane LPG Refill,Utility,Monthly,1035.48,740.7,27,0,30000.0,1035.48,38.35,39.8,3.45,Downgrade
+Local Gym Membership,Fitness,Monthly,1103.57,1120.42,2,1,110000.0,1103.57,551.78,-1.5,1.0,Cancel
+Indane LPG Refill,Utility,Monthly,845.93,817.27,22,1,15000.0,845.93,38.45,3.51,5.64,Downgrade
+Local Gym Membership,Fitness,Monthly,1257.41,1277.81,2,1,85000.0,1257.41,628.71,-1.6,1.48,Cancel
+JioFiber Broadband,Telecom,Monthly,1581.01,823.38,26,1,60000.0,1581.01,60.81,92.01,2.64,Downgrade
+ACT Fibernet,Telecom,Monthly,990.87,935.57,30,1,22000.0,990.87,33.03,5.91,4.5,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,607.16,583.5,28,1,110000.0,607.16,21.68,4.05,0.55,Keep
+BWSSB Water Supply,Utility,Monthly,411.54,411.81,22,0,60000.0,411.54,18.71,-0.07,0.69,Keep
+Disney+ Hotstar Super,OTT,Yearly,830.81,870.16,3,0,30000.0,69.23,23.08,-4.52,0.23,Keep
+Netflix Standard,OTT,Monthly,493.46,511.94,6,1,110000.0,493.46,82.24,-3.61,0.45,Keep
+Swiggy One,Food/Lifestyle,Quarterly,335.06,338.07,11,1,85000.0,111.69,10.15,-0.89,0.13,Keep
+Google One 100GB,SaaS/Cloud,Monthly,138.97,134.45,23,1,110000.0,138.97,6.04,3.36,0.13,Keep
+Disney+ Hotstar Super,OTT,Yearly,938.98,909.29,5,1,110000.0,78.25,15.65,3.27,0.07,Keep
+Local Gym Membership,Fitness,Monthly,1226.41,1201.91,5,0,22000.0,1226.41,245.28,2.04,5.57,Downgrade
+Netflix Premium 4K,OTT,Monthly,591.65,596.93,10,0,110000.0,591.65,59.16,-0.88,0.54,Keep
+Canva Pro,SaaS/Cloud,Monthly,493.91,514.25,0,1,22000.0,493.91,493.91,-3.96,2.25,Cancel
+Amazon Prime,OTT,Yearly,1303.17,1350.73,1,0,15000.0,108.6,108.6,-3.52,0.72,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,239.04,226.33,5,0,22000.0,239.04,47.81,5.62,1.09,Keep
+Amazon Prime,OTT,Yearly,1496.76,1437.56,2,1,60000.0,124.73,62.37,4.12,0.21,Keep
+Local Gym Membership,Fitness,Monthly,1102.58,1091.77,1,1,30000.0,1102.58,1102.58,0.99,3.68,Cancel
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1399.02,1394.3,2,1,22000.0,1399.02,699.51,0.34,6.36,Cancel
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1698.01,1637.4,14,1,15000.0,1698.01,121.29,3.7,11.32,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,626.82,596.17,22,0,85000.0,626.82,28.49,5.14,0.74,Keep
+Headspace Meditation,Fitness,Monthly,307.8,300.5,3,1,22000.0,307.8,102.6,2.43,1.4,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,5531.57,4442.6,0,1,110000.0,1843.86,1843.86,24.51,1.68,Cancel
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1620.66,1597.85,6,1,85000.0,1620.66,270.11,1.43,1.91,Keep
+Headspace Meditation,Fitness,Monthly,337.13,271.99,1,1,45000.0,337.13,337.13,23.95,0.75,Cancel
+JioFiber Broadband,Telecom,Monthly,886.67,850.63,25,1,45000.0,886.67,35.47,4.24,1.97,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1615.44,1662.98,1,1,60000.0,1615.44,1615.44,-2.86,2.69,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,213.49,219.0,19,1,110000.0,213.49,11.24,-2.52,0.19,Keep
+Canva Pro,SaaS/Cloud,Monthly,504.72,487.75,7,0,110000.0,504.72,72.1,3.48,0.46,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,642.71,618.79,28,1,60000.0,642.71,22.95,3.87,1.07,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1593.81,1666.57,5,1,85000.0,1593.81,318.76,-4.37,1.88,Downgrade
+Netflix Standard,OTT,Monthly,470.1,454.25,13,1,45000.0,470.1,36.16,3.49,1.04,Keep
+Netflix Premium 4K,OTT,Monthly,654.99,673.14,13,1,45000.0,654.99,50.38,-2.7,1.46,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,204.75,210.28,22,1,22000.0,204.75,9.31,-2.63,0.93,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4501.07,4657.46,1,1,85000.0,1500.36,1500.36,-3.36,1.77,Cancel
+Disney+ Hotstar Super,OTT,Yearly,807.18,815.04,20,1,85000.0,67.27,3.36,-0.96,0.08,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,277.03,273.7,11,1,30000.0,92.34,8.39,1.22,0.31,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,268.98,274.81,0,1,45000.0,89.66,89.66,-2.12,0.2,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,1915.34,1918.65,3,0,22000.0,1915.34,638.45,-0.17,8.71,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,230.51,230.37,1,1,15000.0,230.51,230.51,0.06,1.54,Cancel
+BWSSB Water Supply,Utility,Monthly,395.49,404.48,28,1,85000.0,395.49,14.12,-2.22,0.47,Keep
+YouTube Premium,OTT,Monthly,147.84,150.21,9,1,15000.0,147.84,16.43,-1.58,0.99,Keep
+ACT Fibernet,Telecom,Monthly,1031.84,864.93,26,0,15000.0,1031.84,39.69,19.3,6.88,Downgrade
+Indane LPG Refill,Utility,Monthly,1030.91,770.52,23,0,60000.0,1030.91,44.82,33.79,1.72,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,6526.01,4941.03,26,0,60000.0,543.83,20.92,32.08,0.91,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,145.56,137.59,9,1,110000.0,145.56,16.17,5.79,0.13,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,300.8,305.15,8,1,110000.0,100.27,12.53,-1.43,0.09,Keep
+Canva Pro,SaaS/Cloud,Monthly,621.29,504.48,1,1,45000.0,621.29,621.29,23.15,1.38,Cancel
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5607.15,5248.68,24,0,110000.0,467.26,19.47,6.83,0.42,Keep
+Amazon Prime,OTT,Yearly,1454.28,1372.5,4,0,15000.0,121.19,30.3,5.96,0.81,Keep
+Netflix Premium 4K,OTT,Monthly,666.38,636.12,0,0,60000.0,666.38,666.38,4.76,1.11,Cancel
+Zomato Gold,Food/Lifestyle,Quarterly,302.4,310.29,10,1,15000.0,100.8,10.08,-2.54,0.67,Keep
+ACT Fibernet,Telecom,Monthly,844.06,883.24,25,1,30000.0,844.06,33.76,-4.44,2.81,Keep
+YouTube Premium,OTT,Monthly,141.62,145.75,16,1,60000.0,141.62,8.85,-2.83,0.24,Keep
+Google One 100GB,SaaS/Cloud,Monthly,124.52,127.4,0,1,110000.0,124.52,124.52,-2.26,0.11,Cancel
+BESCOM Electricity,Utility,Monthly,1189.88,1228.95,22,1,30000.0,1189.88,54.09,-3.18,3.97,Keep
+YouTube Premium,OTT,Monthly,138.95,141.67,22,1,15000.0,138.95,6.32,-1.92,0.93,Keep
+Local Gym Membership,Fitness,Monthly,1198.31,1191.13,1,1,30000.0,1198.31,1198.31,0.6,3.99,Cancel
+YouTube Premium,OTT,Monthly,149.31,144.45,0,1,85000.0,149.31,149.31,3.36,0.18,Cancel
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1599.91,1516.67,2,1,110000.0,1599.91,799.96,5.49,1.45,Cancel
+Headspace Meditation,Fitness,Monthly,305.47,290.72,6,0,60000.0,305.47,50.91,5.07,0.51,Keep
+JioFiber Broadband,Telecom,Monthly,1141.07,887.03,26,1,45000.0,1141.07,43.89,28.64,2.54,Keep
+Amazon Prime,OTT,Yearly,1569.67,1615.72,24,0,110000.0,130.81,5.45,-2.85,0.12,Keep
+Indane LPG Refill,Utility,Monthly,731.29,752.27,26,0,60000.0,731.29,28.13,-2.79,1.22,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1429.08,1427.08,0,0,85000.0,1429.08,1429.08,0.14,1.68,Cancel
+Netflix Standard,OTT,Monthly,491.51,487.98,2,1,85000.0,491.51,245.75,0.72,0.58,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,631.1,628.37,27,1,45000.0,631.1,23.37,0.43,1.4,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,584.29,564.49,24,1,22000.0,584.29,24.35,3.51,2.66,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,216.32,225.88,0,1,30000.0,216.32,216.32,-4.23,0.72,Cancel
+Headspace Meditation,Fitness,Monthly,287.83,290.25,6,1,110000.0,287.83,47.97,-0.83,0.26,Keep
+ACT Fibernet,Telecom,Monthly,907.4,952.27,23,1,110000.0,907.4,39.45,-4.71,0.82,Keep
+BESCOM Electricity,Utility,Monthly,1477.28,1456.89,25,0,60000.0,1477.28,59.09,1.4,2.46,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1263.42,1320.07,4,1,60000.0,1263.42,315.86,-4.29,2.11,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1527.04,1464.56,0,1,30000.0,1527.04,1527.04,4.27,5.09,Keep
+Local Gym Membership,Fitness,Monthly,1207.3,1184.58,4,1,45000.0,1207.3,301.82,1.92,2.68,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4489.08,4617.21,0,1,15000.0,374.09,374.09,-2.78,2.49,Cancel
+BWSSB Water Supply,Utility,Monthly,396.3,388.54,23,1,30000.0,396.3,17.23,2.0,1.32,Keep
+Disney+ Hotstar Super,OTT,Yearly,854.84,872.93,17,1,30000.0,71.24,4.19,-2.07,0.24,Keep
+YouTube Premium,OTT,Monthly,158.18,160.02,10,0,110000.0,158.18,15.82,-1.15,0.14,Keep
+Disney+ Hotstar Super,OTT,Yearly,810.88,817.08,4,1,110000.0,67.57,16.89,-0.76,0.06,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,2111.16,2023.11,14,1,85000.0,2111.16,150.8,4.35,2.48,Keep
+Google One 100GB,SaaS/Cloud,Monthly,138.19,136.89,0,1,110000.0,138.19,138.19,0.95,0.13,Cancel
+Netflix Premium 4K,OTT,Monthly,664.44,664.38,3,0,45000.0,664.44,221.48,0.01,1.48,Downgrade
+Spotify Premium,OTT,Monthly,114.08,111.36,8,0,60000.0,114.08,14.26,2.44,0.19,Keep
+JioFiber Broadband,Telecom,Monthly,1092.6,855.41,26,1,85000.0,1092.6,42.02,27.73,1.29,Keep
+Spotify Premium,OTT,Monthly,120.82,116.62,4,1,30000.0,120.82,30.2,3.6,0.4,Keep
+YouTube Premium,OTT,Monthly,161.85,156.76,3,1,85000.0,161.85,53.95,3.25,0.19,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4856.86,4608.25,3,1,45000.0,404.74,134.91,5.39,0.9,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1676.98,1716.42,12,1,60000.0,1676.98,139.75,-2.3,2.79,Keep
+ACT Fibernet,Telecom,Monthly,880.18,849.05,26,1,60000.0,880.18,33.85,3.67,1.47,Keep
+Netflix Premium 4K,OTT,Monthly,595.41,590.08,1,0,30000.0,595.41,595.41,0.9,1.98,Cancel
+Netflix Premium 4K,OTT,Monthly,627.16,636.22,2,1,22000.0,627.16,313.58,-1.42,2.85,Cancel
+Disney+ Hotstar Super,OTT,Yearly,905.7,939.84,12,1,85000.0,75.48,6.29,-3.63,0.09,Keep
+ACT Fibernet,Telecom,Monthly,1602.95,938.44,26,1,22000.0,1602.95,61.65,70.81,7.29,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,1883.64,1801.83,0,1,110000.0,1883.64,1883.64,4.54,1.71,Cancel
+Netflix Premium 4K,OTT,Monthly,701.25,662.01,3,1,85000.0,701.25,233.75,5.93,0.83,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4869.63,4602.98,0,1,30000.0,405.8,405.8,5.79,1.35,Cancel
+Local Gym Membership,Fitness,Monthly,1263.12,1189.51,33,1,22000.0,1263.12,38.28,6.19,5.74,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,422.66,319.19,9,1,60000.0,140.89,15.65,32.42,0.23,Downgrade
+Netflix Premium 4K,OTT,Monthly,627.84,594.82,7,1,30000.0,627.84,89.69,5.55,2.09,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1761.13,1419.61,26,1,30000.0,1761.13,67.74,24.06,5.87,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,135.98,127.85,4,1,22000.0,135.98,33.99,6.36,0.62,Keep
+Disney+ Hotstar Super,OTT,Yearly,1014.33,967.85,14,1,15000.0,84.53,6.04,4.8,0.56,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,192.9,202.04,8,1,60000.0,192.9,24.11,-4.52,0.32,Keep
+Headspace Meditation,Fitness,Monthly,307.05,295.69,10,1,110000.0,307.05,30.71,3.84,0.28,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,210.53,218.8,34,1,15000.0,210.53,6.19,-3.78,1.4,Keep
+BWSSB Water Supply,Utility,Monthly,434.71,417.84,27,0,15000.0,434.71,16.1,4.04,2.9,Keep
+ACT Fibernet,Telecom,Monthly,817.26,858.38,27,0,60000.0,817.26,30.27,-4.79,1.36,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1470.15,1379.14,1,1,15000.0,1470.15,1470.15,6.6,9.8,Cancel
+Swiggy One,Food/Lifestyle,Quarterly,353.77,356.52,0,1,60000.0,117.92,117.92,-0.77,0.2,Cancel
+Netflix Standard,OTT,Monthly,486.67,505.54,20,1,110000.0,486.67,24.33,-3.73,0.44,Keep
+BWSSB Water Supply,Utility,Monthly,467.3,439.18,25,1,110000.0,467.3,18.69,6.4,0.42,Keep
+Netflix Standard,OTT,Monthly,438.53,452.1,12,0,60000.0,438.53,36.54,-3.0,0.73,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4718.87,4422.02,4,0,15000.0,393.24,98.31,6.71,2.62,Downgrade
+ACT Fibernet,Telecom,Monthly,910.83,875.31,24,1,110000.0,910.83,37.95,4.06,0.83,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4670.25,4411.15,1,0,22000.0,389.19,389.19,5.87,1.77,Cancel
+SonyLIV Premium,OTT,Yearly,1393.24,1060.19,21,0,15000.0,116.1,5.53,31.41,0.77,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,527.45,550.27,27,1,45000.0,527.45,19.54,-4.15,1.17,Keep
+Headspace Meditation,Fitness,Monthly,372.64,296.72,1,0,22000.0,372.64,372.64,25.59,1.69,Cancel
+YouTube Premium,OTT,Monthly,157.68,158.87,10,0,45000.0,157.68,15.77,-0.75,0.35,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1804.88,1512.83,4,1,110000.0,1804.88,451.22,19.3,1.64,Downgrade
+Cult.fit Elite Gym,Fitness,Quarterly,4311.83,4182.53,17,0,15000.0,1437.28,84.55,3.09,9.58,Downgrade
+Indane LPG Refill,Utility,Monthly,816.0,778.59,25,1,45000.0,816.0,32.64,4.8,1.81,Keep
+Swiggy One,Food/Lifestyle,Quarterly,354.4,333.6,31,1,45000.0,118.13,3.81,6.24,0.26,Keep
+BESCOM Electricity,Utility,Monthly,1264.28,1330.2,23,1,15000.0,1264.28,54.97,-4.96,8.43,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,277.43,270.61,1,0,22000.0,92.48,92.48,2.52,0.42,Keep
+Indane LPG Refill,Utility,Monthly,1066.61,825.98,23,1,22000.0,1066.61,46.37,29.13,4.85,Downgrade
+Headspace Meditation,Fitness,Monthly,391.63,312.45,8,1,15000.0,391.63,48.95,25.34,2.61,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1650.2,1548.43,0,1,60000.0,1650.2,1650.2,6.57,2.75,Cancel
+Spotify Premium,OTT,Monthly,142.34,115.2,28,1,22000.0,142.34,5.08,23.56,0.65,Keep
+SonyLIV Premium,OTT,Yearly,1066.73,923.87,1,1,45000.0,88.89,88.89,15.46,0.2,Keep
+BWSSB Water Supply,Utility,Monthly,458.44,441.73,30,1,60000.0,458.44,15.28,3.78,0.76,Keep
+Disney+ Hotstar Super,OTT,Yearly,901.86,895.64,20,1,85000.0,75.16,3.76,0.69,0.09,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,1947.86,1899.24,1,1,45000.0,1947.86,1947.86,2.56,4.33,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,592.0,577.77,23,0,30000.0,592.0,25.74,2.46,1.97,Keep
+JioFiber Broadband,Telecom,Monthly,1112.38,841.15,29,1,15000.0,1112.38,38.36,32.25,7.42,Downgrade
+Indane LPG Refill,Utility,Monthly,741.41,739.1,24,0,22000.0,741.41,30.89,0.31,3.37,Keep
+SonyLIV Premium,OTT,Yearly,933.72,931.09,0,1,22000.0,77.81,77.81,0.28,0.35,Cancel
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5042.0,4999.27,0,1,45000.0,420.17,420.17,0.85,0.93,Cancel
+Netflix Standard,OTT,Monthly,481.39,488.76,32,1,22000.0,481.39,15.04,-1.51,2.19,Keep
+Google One 100GB,SaaS/Cloud,Monthly,119.01,121.5,20,1,45000.0,119.01,5.95,-2.05,0.26,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4624.7,4777.92,23,0,85000.0,1541.57,67.02,-3.21,1.81,Keep
+Google One 100GB,SaaS/Cloud,Monthly,135.9,127.96,17,1,110000.0,135.9,7.99,6.21,0.12,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,311.16,304.97,1,1,30000.0,103.72,103.72,2.03,0.35,Keep
+Spotify Premium,OTT,Monthly,120.86,113.3,0,1,30000.0,120.86,120.86,6.67,0.4,Cancel
+Netflix Premium 4K,OTT,Monthly,611.09,613.1,11,1,60000.0,611.09,55.55,-0.33,1.02,Keep
+Headspace Meditation,Fitness,Monthly,287.89,271.34,1,1,85000.0,287.89,287.89,6.1,0.34,Cancel
+Netflix Premium 4K,OTT,Monthly,699.95,700.68,28,1,110000.0,699.95,25.0,-0.1,0.64,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,576.96,597.22,22,1,30000.0,576.96,26.23,-3.39,1.92,Keep
+Disney+ Hotstar Super,OTT,Yearly,987.9,934.0,22,1,110000.0,82.33,3.74,5.77,0.07,Keep
+SonyLIV Premium,OTT,Yearly,1000.23,938.14,0,1,45000.0,83.35,83.35,6.62,0.19,Cancel
+BESCOM Electricity,Utility,Monthly,1281.09,1345.63,28,0,22000.0,1281.09,45.75,-4.8,5.82,Downgrade
+Spotify Premium,OTT,Monthly,115.49,121.36,8,1,22000.0,115.49,14.44,-4.84,0.52,Keep
+BWSSB Water Supply,Utility,Monthly,402.7,416.04,22,1,15000.0,402.7,18.3,-3.21,2.68,Keep
+Indane LPG Refill,Utility,Monthly,1416.09,827.71,26,1,45000.0,1416.09,54.46,71.09,3.15,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1419.2,1336.18,0,1,110000.0,1419.2,1419.2,6.21,1.29,Cancel
+JioFiber Broadband,Telecom,Monthly,820.42,863.53,30,0,45000.0,820.42,27.35,-4.99,1.82,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,338.32,293.18,6,1,110000.0,112.77,18.79,15.4,0.1,Keep
+Amazon Prime,OTT,Yearly,1501.88,1435.46,4,1,85000.0,125.16,31.29,4.63,0.15,Keep
+Headspace Meditation,Fitness,Monthly,289.17,277.76,0,0,30000.0,289.17,289.17,4.11,0.96,Cancel
+Swiggy One,Food/Lifestyle,Quarterly,341.36,336.81,9,1,15000.0,113.79,12.64,1.35,0.76,Keep
+Swiggy One,Food/Lifestyle,Quarterly,366.72,367.3,1,1,85000.0,122.24,122.24,-0.16,0.14,Cancel
+Disney+ Hotstar Super,OTT,Yearly,922.25,906.93,25,1,30000.0,76.85,3.07,1.69,0.26,Keep
+BESCOM Electricity,Utility,Monthly,1284.19,1293.52,22,1,110000.0,1284.19,58.37,-0.72,1.17,Keep
+Headspace Meditation,Fitness,Monthly,274.32,279.03,13,1,15000.0,274.32,21.1,-1.69,1.83,Cancel
+JioFiber Broadband,Telecom,Monthly,832.12,784.98,30,0,85000.0,832.12,27.74,6.01,0.98,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4907.51,4635.37,0,1,110000.0,1635.84,1635.84,5.87,1.49,Cancel
+Headspace Meditation,Fitness,Monthly,297.06,300.49,0,0,60000.0,297.06,297.06,-1.14,0.5,Cancel
+Spotify Premium,OTT,Monthly,119.55,122.71,1,1,45000.0,119.55,119.55,-2.58,0.27,Cancel
+Headspace Meditation,Fitness,Monthly,287.09,296.53,1,0,110000.0,287.09,287.09,-3.18,0.26,Cancel
+Canva Pro,SaaS/Cloud,Monthly,489.96,477.26,10,1,22000.0,489.96,49.0,2.66,2.23,Keep
+Canva Pro,SaaS/Cloud,Monthly,659.27,481.58,11,0,45000.0,659.27,59.93,36.9,1.47,Downgrade
+Spotify Premium,OTT,Monthly,129.26,127.37,0,1,15000.0,129.26,129.26,1.48,0.86,Cancel
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1544.42,1499.61,4,1,60000.0,1544.42,386.11,2.99,2.57,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4628.52,4633.67,19,1,60000.0,385.71,20.3,-0.11,0.64,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,201.69,208.11,28,1,30000.0,201.69,7.2,-3.08,0.67,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4573.99,4690.24,0,0,22000.0,381.17,381.17,-2.48,1.73,Cancel
+Cult.fit Elite Gym,Fitness,Quarterly,4151.19,4290.74,12,0,85000.0,1383.73,115.31,-3.25,1.63,Keep
+Local Gym Membership,Fitness,Monthly,1291.61,1217.95,1,0,30000.0,1291.61,1291.61,6.05,4.31,Cancel
+Swiggy One,Food/Lifestyle,Quarterly,357.34,371.9,32,1,60000.0,119.11,3.72,-3.92,0.2,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,227.31,232.13,15,1,22000.0,227.31,15.15,-2.08,1.03,Keep
+SonyLIV Premium,OTT,Yearly,1010.51,966.24,11,1,110000.0,84.21,7.66,4.58,0.08,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4329.52,4148.31,3,1,60000.0,1443.17,481.06,4.37,2.41,Cancel
+Local Gym Membership,Fitness,Monthly,1280.29,1289.97,3,1,22000.0,1280.29,426.76,-0.75,5.82,Cancel
+Cult.fit Elite Gym,Fitness,Quarterly,4674.1,4490.74,14,0,22000.0,1558.03,111.29,4.08,7.08,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1521.37,1537.78,1,0,30000.0,1521.37,1521.37,-1.07,5.07,Cancel
+Local Gym Membership,Fitness,Monthly,1185.33,1126.54,0,1,85000.0,1185.33,1185.33,5.22,1.39,Cancel
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1870.29,1767.86,16,1,85000.0,1870.29,116.89,5.79,2.2,Keep
+Netflix Standard,OTT,Monthly,492.47,502.17,3,1,22000.0,492.47,164.16,-1.93,2.24,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,6052.82,4857.85,4,1,30000.0,504.4,126.1,24.6,1.68,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1418.38,1423.03,34,1,22000.0,1418.38,41.72,-0.33,6.45,Downgrade
+Swiggy One,Food/Lifestyle,Quarterly,375.43,359.62,3,1,85000.0,125.14,41.71,4.4,0.15,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,269.19,216.96,5,1,85000.0,269.19,53.84,24.07,0.32,Keep
+ACT Fibernet,Telecom,Monthly,913.07,895.81,26,0,60000.0,913.07,35.12,1.93,1.52,Keep
+Indane LPG Refill,Utility,Monthly,1238.61,791.13,29,0,15000.0,1238.61,42.71,56.56,8.26,Downgrade
+Spotify Premium,OTT,Monthly,135.76,117.1,10,0,30000.0,135.76,13.58,15.94,0.45,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4324.09,4151.82,26,0,110000.0,1441.36,55.44,4.15,1.31,Keep
+Disney+ Hotstar Super,OTT,Yearly,990.4,939.49,4,1,30000.0,82.53,20.63,5.42,0.28,Keep
+SonyLIV Premium,OTT,Yearly,939.75,900.92,2,1,45000.0,78.31,39.16,4.31,0.17,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,6336.08,5003.1,1,1,60000.0,528.01,528.01,26.64,0.88,Cancel
+Local Gym Membership,Fitness,Monthly,1639.28,1188.76,11,1,110000.0,1639.28,149.03,37.9,1.49,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1587.54,1492.42,0,1,60000.0,1587.54,1587.54,6.37,2.65,Cancel
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1404.19,1369.38,11,0,30000.0,1404.19,127.65,2.54,4.68,Downgrade
+iCloud+ 200GB,SaaS/Cloud,Monthly,218.29,225.77,2,1,15000.0,218.29,109.14,-3.31,1.46,Keep
+Swiggy One,Food/Lifestyle,Quarterly,388.49,367.93,0,1,45000.0,129.5,129.5,5.59,0.29,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,221.9,213.41,1,1,85000.0,221.9,221.9,3.98,0.26,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,2119.59,2027.0,4,1,45000.0,2119.59,529.9,4.57,4.71,Downgrade
+Disney+ Hotstar Super,OTT,Yearly,822.83,825.75,14,0,85000.0,68.57,4.9,-0.35,0.08,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,1969.62,1935.83,13,1,15000.0,1969.62,151.51,1.75,13.13,Downgrade
+ACT Fibernet,Telecom,Monthly,944.42,969.84,26,1,85000.0,944.42,36.32,-2.62,1.11,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,209.78,199.61,31,0,15000.0,209.78,6.77,5.09,1.4,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,266.37,272.46,5,0,110000.0,88.79,17.76,-2.24,0.08,Keep
+BESCOM Electricity,Utility,Monthly,1644.38,1280.14,22,1,30000.0,1644.38,74.74,28.45,5.48,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,2053.0,1982.28,19,1,30000.0,2053.0,108.05,3.57,6.84,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1715.07,1726.86,3,0,60000.0,1715.07,571.69,-0.68,2.86,Cancel
+BWSSB Water Supply,Utility,Monthly,416.14,407.0,28,1,45000.0,416.14,14.86,2.25,0.92,Keep
+YouTube Premium,OTT,Monthly,131.15,137.6,1,1,60000.0,131.15,131.15,-4.69,0.22,Cancel
+SonyLIV Premium,OTT,Yearly,1380.79,1050.35,4,1,22000.0,115.07,28.77,31.46,0.52,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,1864.63,1773.37,6,0,60000.0,1864.63,310.77,5.15,3.11,Keep
+Netflix Premium 4K,OTT,Monthly,700.22,657.38,9,1,110000.0,700.22,77.8,6.52,0.64,Cancel
+SonyLIV Premium,OTT,Yearly,942.45,963.74,0,0,85000.0,78.54,78.54,-2.21,0.09,Cancel
+SonyLIV Premium,OTT,Yearly,1024.75,1019.46,14,1,30000.0,85.4,6.1,0.52,0.28,Keep
+SonyLIV Premium,OTT,Yearly,924.04,914.59,1,1,15000.0,77.0,77.0,1.03,0.51,Keep
+JioFiber Broadband,Telecom,Monthly,739.26,743.76,28,0,15000.0,739.26,26.4,-0.61,4.93,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,940.6,564.4,26,0,15000.0,940.6,36.18,66.65,6.27,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,609.23,599.65,22,0,60000.0,609.23,27.69,1.6,1.02,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,601.69,605.04,29,1,85000.0,601.69,20.75,-0.55,0.71,Keep
+Netflix Premium 4K,OTT,Monthly,687.91,686.18,1,0,110000.0,687.91,687.91,0.25,0.63,Cancel
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1456.41,1383.73,5,1,85000.0,1456.41,291.28,5.25,1.71,Downgrade
+Swiggy One,Food/Lifestyle,Quarterly,329.72,327.44,4,1,45000.0,109.91,27.48,0.7,0.24,Keep
+Canva Pro,SaaS/Cloud,Monthly,516.52,527.2,0,1,110000.0,516.52,516.52,-2.03,0.47,Cancel
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1396.48,1415.33,10,1,60000.0,1396.48,139.65,-1.33,2.33,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,5293.74,4281.53,11,1,45000.0,1764.58,160.42,23.64,3.92,Downgrade
+Netflix Standard,OTT,Monthly,491.55,496.23,23,1,60000.0,491.55,21.37,-0.94,0.82,Keep
+Local Gym Membership,Fitness,Monthly,1162.67,1210.03,1,1,30000.0,1162.67,1162.67,-3.91,3.88,Cancel
+Local Gym Membership,Fitness,Monthly,1729.04,1265.54,4,1,15000.0,1729.04,432.26,36.62,11.53,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,616.28,462.55,12,1,22000.0,616.28,51.36,33.24,2.8,Downgrade
+JioFiber Broadband,Telecom,Monthly,909.61,875.19,23,1,60000.0,909.61,39.55,3.93,1.52,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,429.16,316.1,12,1,85000.0,143.05,11.92,35.77,0.17,Downgrade
+Netflix Premium 4K,OTT,Monthly,696.17,660.67,1,1,85000.0,696.17,696.17,5.37,0.82,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,2085.78,1994.29,26,1,45000.0,2085.78,80.22,4.59,4.64,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,2080.84,1987.31,2,0,22000.0,2080.84,1040.42,4.71,9.46,Cancel
+Google One 100GB,SaaS/Cloud,Monthly,135.62,127.75,8,0,85000.0,135.62,16.95,6.16,0.16,Keep
+Google One 100GB,SaaS/Cloud,Monthly,122.89,127.26,0,0,15000.0,122.89,122.89,-3.43,0.82,Cancel
+SonyLIV Premium,OTT,Yearly,1062.4,1005.43,5,1,60000.0,88.53,17.71,5.67,0.15,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,220.28,218.77,1,1,60000.0,220.28,220.28,0.69,0.37,Cancel
+YouTube Premium,OTT,Monthly,141.81,149.2,2,0,60000.0,141.81,70.91,-4.95,0.24,Keep
+Google One 100GB,SaaS/Cloud,Monthly,137.04,131.96,23,0,45000.0,137.04,5.96,3.85,0.3,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1361.4,1380.01,1,1,60000.0,1361.4,1361.4,-1.35,2.27,Cancel
+Disney+ Hotstar Super,OTT,Yearly,916.59,957.19,10,0,110000.0,76.38,7.64,-4.24,0.07,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4193.19,4238.15,0,0,45000.0,1397.73,1397.73,-1.06,3.11,Cancel
+Indane LPG Refill,Utility,Monthly,809.98,846.75,23,1,85000.0,809.98,35.22,-4.34,0.95,Keep
+Local Gym Membership,Fitness,Monthly,1188.72,1139.27,28,1,45000.0,1188.72,42.45,4.34,2.64,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,2378.25,1798.86,4,1,85000.0,2378.25,594.56,32.21,2.8,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,584.6,496.42,1,1,15000.0,584.6,584.6,17.76,3.9,Cancel
+BESCOM Electricity,Utility,Monthly,1406.59,1447.77,27,0,110000.0,1406.59,52.1,-2.84,1.28,Keep
+Netflix Premium 4K,OTT,Monthly,627.27,590.49,10,1,60000.0,627.27,62.73,6.23,1.05,Keep
+Canva Pro,SaaS/Cloud,Monthly,561.21,535.85,0,0,22000.0,561.21,561.21,4.73,2.55,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,212.69,200.61,32,1,22000.0,212.69,6.65,6.02,0.97,Keep
+Canva Pro,SaaS/Cloud,Monthly,485.0,475.04,6,0,60000.0,485.0,80.83,2.1,0.81,Keep
+Indane LPG Refill,Utility,Monthly,766.35,799.44,28,1,110000.0,766.35,27.37,-4.14,0.7,Keep
+BESCOM Electricity,Utility,Monthly,1371.03,1294.46,28,0,85000.0,1371.03,48.97,5.92,1.61,Keep
+Indane LPG Refill,Utility,Monthly,747.33,749.47,23,1,110000.0,747.33,32.49,-0.29,0.68,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4739.93,4786.08,3,1,30000.0,394.99,131.66,-0.96,1.32,Downgrade
+ACT Fibernet,Telecom,Monthly,883.59,893.78,24,1,22000.0,883.59,36.82,-1.14,4.02,Downgrade
+Disney+ Hotstar Super,OTT,Yearly,876.78,867.07,3,1,45000.0,73.06,24.35,1.12,0.16,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,5235.94,4441.56,32,1,22000.0,1745.31,54.54,17.89,7.93,Downgrade
+Indane LPG Refill,Utility,Monthly,824.8,830.82,25,1,45000.0,824.8,32.99,-0.72,1.83,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,902.67,633.77,25,1,45000.0,902.67,36.11,42.43,2.01,Downgrade
+iCloud+ 200GB,SaaS/Cloud,Monthly,203.91,213.34,1,0,85000.0,203.91,203.91,-4.42,0.24,Cancel
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1698.16,1717.97,0,0,15000.0,1698.16,1698.16,-1.15,11.32,Cancel
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4734.6,4688.87,2,1,60000.0,394.55,197.28,0.98,0.66,Downgrade
+Headspace Meditation,Fitness,Monthly,288.25,273.0,0,1,45000.0,288.25,288.25,5.59,0.64,Downgrade
+BESCOM Electricity,Utility,Monthly,2420.81,1323.57,26,1,30000.0,2420.81,93.11,82.9,8.07,Downgrade
+BESCOM Electricity,Utility,Monthly,1362.95,1292.53,28,1,30000.0,1362.95,48.68,5.45,4.54,Downgrade
+Local Gym Membership,Fitness,Monthly,1429.23,1104.28,13,1,110000.0,1429.23,109.94,29.43,1.3,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1805.34,1506.29,12,1,45000.0,1805.34,150.44,19.85,4.01,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,2072.75,1534.0,1,1,110000.0,2072.75,2072.75,35.12,1.88,Cancel
+ACT Fibernet,Telecom,Monthly,888.77,862.85,24,1,30000.0,888.77,37.03,3.0,2.96,Keep
+Netflix Standard,OTT,Monthly,505.57,508.5,12,1,30000.0,505.57,42.13,-0.58,1.69,Keep
+Amazon Prime,OTT,Yearly,1385.99,1414.19,21,1,110000.0,115.5,5.5,-1.99,0.1,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,1175.92,625.79,22,1,15000.0,1175.92,53.45,87.91,7.84,Downgrade
+Indane LPG Refill,Utility,Monthly,1121.72,841.39,25,1,15000.0,1121.72,44.87,33.32,7.48,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,123.62,123.07,32,1,22000.0,123.62,3.86,0.45,0.56,Keep
+JioFiber Broadband,Telecom,Monthly,831.5,858.92,30,1,15000.0,831.5,27.72,-3.19,5.54,Downgrade
+Cult.fit Elite Gym,Fitness,Quarterly,4365.79,4159.75,3,1,15000.0,1455.26,485.09,4.95,9.7,Cancel
+BWSSB Water Supply,Utility,Monthly,414.56,412.41,29,1,15000.0,414.56,14.3,0.52,2.76,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,209.26,206.65,1,1,22000.0,209.26,209.26,1.26,0.95,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,1867.29,1819.1,5,0,60000.0,1867.29,373.46,2.65,3.11,Downgrade
+JioFiber Broadband,Telecom,Monthly,1052.06,810.82,27,1,110000.0,1052.06,38.97,29.75,0.96,Keep
+Google One 100GB,SaaS/Cloud,Monthly,128.65,134.69,1,1,45000.0,128.65,128.65,-4.48,0.29,Cancel
+Disney+ Hotstar Super,OTT,Yearly,1144.03,953.08,24,0,110000.0,95.34,3.97,20.04,0.09,Keep
+SonyLIV Premium,OTT,Yearly,1086.08,1018.52,9,1,22000.0,90.51,10.06,6.63,0.41,Keep
+Local Gym Membership,Fitness,Monthly,1247.14,1191.7,0,1,60000.0,1247.14,1247.14,4.65,2.08,Cancel
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4940.04,4842.84,0,0,60000.0,411.67,411.67,2.01,0.69,Cancel
+BWSSB Water Supply,Utility,Monthly,440.65,434.88,28,1,30000.0,440.65,15.74,1.33,1.47,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1417.28,1468.45,15,1,60000.0,1417.28,94.49,-3.48,2.36,Keep
+Netflix Premium 4K,OTT,Monthly,652.36,668.21,1,1,15000.0,652.36,652.36,-2.37,4.35,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,609.82,617.09,27,1,85000.0,609.82,22.59,-1.18,0.72,Keep
+Netflix Premium 4K,OTT,Monthly,653.55,632.11,9,1,85000.0,653.55,72.62,3.39,0.77,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,293.74,295.1,7,0,60000.0,97.91,13.99,-0.46,0.16,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4127.83,4220.53,1,1,22000.0,1375.94,1375.94,-2.2,6.25,Cancel
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1381.46,1428.03,4,1,110000.0,1381.46,345.37,-3.26,1.26,Downgrade
+ACT Fibernet,Telecom,Monthly,848.53,878.64,24,1,15000.0,848.53,35.36,-3.43,5.66,Downgrade
+Indane LPG Refill,Utility,Monthly,1048.69,758.0,26,0,110000.0,1048.69,40.33,38.35,0.95,Downgrade
+JioFiber Broadband,Telecom,Monthly,846.04,882.62,27,0,22000.0,846.04,31.33,-4.14,3.85,Keep
+Canva Pro,SaaS/Cloud,Monthly,543.82,513.29,28,1,60000.0,543.82,19.42,5.95,0.91,Keep
+ACT Fibernet,Telecom,Monthly,1405.86,1013.7,23,1,45000.0,1405.86,61.12,38.69,3.12,Downgrade
+SonyLIV Premium,OTT,Yearly,944.72,950.29,0,1,45000.0,78.73,78.73,-0.59,0.17,Cancel
+Local Gym Membership,Fitness,Monthly,1212.21,1257.0,9,0,22000.0,1212.21,134.69,-3.56,5.51,Downgrade
+Local Gym Membership,Fitness,Monthly,1119.69,1116.53,28,1,22000.0,1119.69,39.99,0.28,5.09,Downgrade
+BESCOM Electricity,Utility,Monthly,1518.03,1453.66,27,1,45000.0,1518.03,56.22,4.43,3.37,Keep
+ACT Fibernet,Telecom,Monthly,1326.66,862.15,26,0,110000.0,1326.66,51.03,53.88,1.21,Downgrade
+SonyLIV Premium,OTT,Yearly,962.95,976.45,0,1,22000.0,80.25,80.25,-1.38,0.36,Cancel
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1350.01,1332.29,31,1,22000.0,1350.01,43.55,1.33,6.14,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,291.96,287.45,0,0,15000.0,97.32,97.32,1.57,0.65,Cancel
+BESCOM Electricity,Utility,Monthly,1287.43,1333.45,25,1,30000.0,1287.43,51.5,-3.45,4.29,Keep
+JioFiber Broadband,Telecom,Monthly,826.13,866.2,22,1,22000.0,826.13,37.55,-4.63,3.76,Keep
+Disney+ Hotstar Super,OTT,Yearly,932.07,966.49,1,0,60000.0,77.67,77.67,-3.56,0.13,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1783.83,1488.45,0,0,45000.0,1783.83,1783.83,19.84,3.96,Cancel
+Google One 100GB,SaaS/Cloud,Monthly,137.98,139.05,3,1,30000.0,137.98,45.99,-0.77,0.46,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1408.76,1342.23,1,1,110000.0,1408.76,1408.76,4.96,1.28,Cancel
+Google One 100GB,SaaS/Cloud,Monthly,136.07,128.02,1,0,85000.0,136.07,136.07,6.29,0.16,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,557.54,538.16,28,1,22000.0,557.54,19.91,3.6,2.53,Keep
+Netflix Standard,OTT,Monthly,501.45,497.66,1,1,45000.0,501.45,501.45,0.76,1.11,Cancel
+Headspace Meditation,Fitness,Monthly,293.76,305.38,13,0,30000.0,293.76,22.6,-3.81,0.98,Keep
+JioFiber Broadband,Telecom,Monthly,1301.98,829.94,29,1,60000.0,1301.98,44.9,56.88,2.17,Downgrade
+Netflix Premium 4K,OTT,Monthly,694.07,656.4,0,1,22000.0,694.07,694.07,5.74,3.15,Cancel
+Headspace Meditation,Fitness,Monthly,312.45,300.82,31,1,85000.0,312.45,10.08,3.87,0.37,Keep
+BESCOM Electricity,Utility,Monthly,1229.15,1230.94,26,1,15000.0,1229.15,47.28,-0.15,8.19,Downgrade
+Spotify Premium,OTT,Monthly,133.92,114.23,1,0,22000.0,133.92,133.92,17.24,0.61,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,564.38,587.71,29,1,45000.0,564.38,19.46,-3.97,1.25,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,711.7,579.84,29,1,45000.0,711.7,24.54,22.74,1.58,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,1038.97,552.4,26,1,22000.0,1038.97,39.96,88.08,4.72,Keep
+YouTube Premium,OTT,Monthly,136.43,137.7,9,1,15000.0,136.43,15.16,-0.92,0.91,Keep
+Amazon Prime,OTT,Yearly,1408.8,1401.74,13,0,30000.0,117.4,9.03,0.5,0.39,Keep
+Spotify Premium,OTT,Monthly,136.56,127.68,31,1,15000.0,136.56,4.41,6.95,0.91,Keep
+Headspace Meditation,Fitness,Monthly,297.88,289.74,5,1,15000.0,297.88,59.58,2.81,1.99,Keep
+Headspace Meditation,Fitness,Monthly,299.57,296.7,14,1,110000.0,299.57,21.4,0.97,0.27,Cancel
+BWSSB Water Supply,Utility,Monthly,387.84,388.45,22,1,45000.0,387.84,17.63,-0.16,0.86,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,333.46,316.66,11,1,30000.0,111.15,10.1,5.31,0.37,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,266.33,273.01,8,1,60000.0,88.78,11.1,-2.45,0.15,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1559.85,1511.81,4,1,60000.0,1559.85,389.96,3.18,2.6,Downgrade
+JioFiber Broadband,Telecom,Monthly,822.85,815.84,25,1,60000.0,822.85,32.91,0.86,1.37,Keep
+Google One 100GB,SaaS/Cloud,Monthly,128.21,124.6,32,1,30000.0,128.21,4.01,2.9,0.43,Keep
+Netflix Standard,OTT,Monthly,488.89,498.29,1,1,22000.0,488.89,488.89,-1.89,2.22,Cancel
+Netflix Standard,OTT,Monthly,519.22,519.97,1,1,60000.0,519.22,519.22,-0.14,0.87,Cancel
+JioFiber Broadband,Telecom,Monthly,835.38,853.64,25,1,22000.0,835.38,33.42,-2.14,3.8,Keep
+Indane LPG Refill,Utility,Monthly,818.85,798.36,30,0,22000.0,818.85,27.3,2.57,3.72,Keep
+ACT Fibernet,Telecom,Monthly,1682.49,988.15,28,1,22000.0,1682.49,60.09,70.27,7.65,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,2418.74,1784.84,1,1,30000.0,2418.74,2418.74,35.52,8.06,Cancel
+Netflix Standard,OTT,Monthly,464.86,475.87,25,1,22000.0,464.86,18.59,-2.31,2.11,Keep
+Headspace Meditation,Fitness,Monthly,342.59,290.32,13,1,30000.0,342.59,26.35,18.0,1.14,Keep
+Netflix Standard,OTT,Monthly,467.37,489.01,31,0,15000.0,467.37,15.08,-4.43,3.12,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,203.45,206.22,0,1,30000.0,203.45,203.45,-1.34,0.68,Cancel
+BWSSB Water Supply,Utility,Monthly,728.14,428.67,27,1,60000.0,728.14,26.97,69.86,1.21,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,595.98,624.27,22,1,110000.0,595.98,27.09,-4.53,0.54,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4453.07,4490.46,12,1,60000.0,371.09,30.92,-0.83,0.62,Keep
+BWSSB Water Supply,Utility,Monthly,430.0,434.75,24,1,60000.0,430.0,17.92,-1.09,0.72,Keep
+SonyLIV Premium,OTT,Yearly,933.36,917.9,27,1,85000.0,77.78,2.88,1.68,0.09,Keep
+Amazon Prime,OTT,Yearly,1497.76,1553.07,4,1,60000.0,124.81,31.2,-3.56,0.21,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,559.6,537.87,25,0,30000.0,559.6,22.38,4.04,1.87,Keep
+Google One 100GB,SaaS/Cloud,Monthly,143.87,136.89,2,1,30000.0,143.87,71.94,5.1,0.48,Keep
+Headspace Meditation,Fitness,Monthly,303.66,306.39,12,1,60000.0,303.66,25.31,-0.89,0.51,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,1903.64,1938.48,17,1,110000.0,1903.64,111.98,-1.8,1.73,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,208.75,200.79,2,1,30000.0,208.75,104.38,3.96,0.7,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1457.49,1371.99,7,1,110000.0,1457.49,208.21,6.23,1.32,Keep
+Netflix Standard,OTT,Monthly,594.24,512.99,12,0,45000.0,594.24,49.52,15.84,1.32,Keep
+Local Gym Membership,Fitness,Monthly,1307.94,1244.6,0,1,85000.0,1307.94,1307.94,5.09,1.54,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,2216.71,2089.9,1,0,110000.0,2216.71,2216.71,6.07,2.02,Cancel
+Netflix Standard,OTT,Monthly,478.32,500.03,1,1,85000.0,478.32,478.32,-4.34,0.56,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,274.1,202.66,0,1,85000.0,274.1,274.1,35.25,0.32,Cancel
+Indane LPG Refill,Utility,Monthly,1426.2,823.58,29,1,45000.0,1426.2,49.18,73.17,3.17,Downgrade
+BWSSB Water Supply,Utility,Monthly,530.66,411.62,22,0,15000.0,530.66,24.12,28.92,3.54,Keep
+YouTube Premium,OTT,Monthly,160.76,157.95,13,1,15000.0,160.76,12.37,1.78,1.07,Keep
+JioFiber Broadband,Telecom,Monthly,795.27,754.52,28,1,110000.0,795.27,28.4,5.4,0.72,Keep
+Swiggy One,Food/Lifestyle,Quarterly,323.93,320.57,5,1,30000.0,107.98,21.6,1.05,0.36,Keep
+Spotify Premium,OTT,Monthly,128.07,123.15,2,1,110000.0,128.07,64.03,4.0,0.12,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1319.79,1308.4,2,1,45000.0,1319.79,659.89,0.87,2.93,Cancel
+Indane LPG Refill,Utility,Monthly,799.07,770.37,24,0,60000.0,799.07,33.29,3.73,1.33,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1416.08,1353.7,2,1,45000.0,1416.08,708.04,4.61,3.15,Cancel
+Amazon Prime,OTT,Yearly,1513.64,1543.22,0,1,110000.0,126.14,126.14,-1.92,0.11,Cancel
+BWSSB Water Supply,Utility,Monthly,423.03,412.74,28,1,15000.0,423.03,15.11,2.49,2.82,Keep
+BWSSB Water Supply,Utility,Monthly,440.92,418.9,24,0,15000.0,440.92,18.37,5.26,2.94,Keep
+YouTube Premium,OTT,Monthly,151.88,144.97,0,0,15000.0,151.88,151.88,4.77,1.01,Cancel
+Amazon Prime,OTT,Yearly,1619.16,1535.78,14,1,85000.0,134.93,9.64,5.43,0.16,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,331.41,314.44,0,0,110000.0,110.47,110.47,5.4,0.1,Cancel
+Google One 100GB,SaaS/Cloud,Monthly,136.77,135.49,4,1,110000.0,136.77,34.19,0.94,0.12,Keep
+Canva Pro,SaaS/Cloud,Monthly,462.42,485.87,13,1,30000.0,462.42,35.57,-4.83,1.54,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,1784.47,1876.39,25,1,22000.0,1784.47,71.38,-4.9,8.11,Downgrade
+BESCOM Electricity,Utility,Monthly,2242.72,1426.72,27,1,22000.0,2242.72,83.06,57.19,10.19,Downgrade
+Disney+ Hotstar Super,OTT,Yearly,933.02,883.09,0,1,22000.0,77.75,77.75,5.65,0.35,Cancel
+BWSSB Water Supply,Utility,Monthly,407.39,414.42,24,1,110000.0,407.39,16.97,-1.7,0.37,Keep
+SonyLIV Premium,OTT,Yearly,1075.65,1075.81,1,0,60000.0,89.64,89.64,-0.01,0.15,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4295.21,4448.03,11,0,110000.0,357.93,32.54,-3.44,0.33,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,318.26,308.52,13,1,85000.0,106.09,8.16,3.16,0.12,Keep
+Canva Pro,SaaS/Cloud,Monthly,503.24,486.01,1,1,60000.0,503.24,503.24,3.55,0.84,Cancel
+Netflix Standard,OTT,Monthly,511.0,526.66,19,1,22000.0,511.0,26.89,-2.97,2.32,Keep
+Local Gym Membership,Fitness,Monthly,1455.88,1176.14,29,1,85000.0,1455.88,50.2,23.78,1.71,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,2062.58,2071.34,0,1,85000.0,2062.58,2062.58,-0.42,2.43,Cancel
+Indane LPG Refill,Utility,Monthly,1051.71,789.03,29,1,60000.0,1051.71,36.27,33.29,1.75,Keep
+Headspace Meditation,Fitness,Monthly,309.91,316.46,8,1,22000.0,309.91,38.74,-2.07,1.41,Keep
+YouTube Premium,OTT,Monthly,181.85,137.55,7,1,60000.0,181.85,25.98,32.21,0.3,Downgrade
+Indane LPG Refill,Utility,Monthly,737.82,761.86,30,1,60000.0,737.82,24.59,-3.16,1.23,Keep
+Local Gym Membership,Fitness,Monthly,1159.88,1123.27,0,1,85000.0,1159.88,1159.88,3.26,1.36,Cancel
+ACT Fibernet,Telecom,Monthly,892.03,871.95,23,0,60000.0,892.03,38.78,2.3,1.49,Keep
+Headspace Meditation,Fitness,Monthly,282.61,293.61,14,1,30000.0,282.61,20.19,-3.75,0.94,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,394.22,290.88,1,0,15000.0,131.41,131.41,35.53,0.88,Cancel
+YouTube Premium,OTT,Monthly,155.9,151.18,6,1,15000.0,155.9,25.98,3.12,1.04,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1554.56,1569.67,13,0,60000.0,1554.56,119.58,-0.96,2.59,Keep
+Amazon Prime,OTT,Yearly,1476.44,1410.52,2,1,45000.0,123.04,61.52,4.67,0.27,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1500.06,1527.11,26,0,110000.0,1500.06,57.69,-1.77,1.36,Keep
+BWSSB Water Supply,Utility,Monthly,572.28,431.3,24,1,22000.0,572.28,23.84,32.69,2.6,Keep
+ACT Fibernet,Telecom,Monthly,892.41,867.85,22,1,15000.0,892.41,40.56,2.83,5.95,Downgrade
+Amazon Prime,OTT,Yearly,1386.82,1437.54,3,0,15000.0,115.57,38.52,-3.53,0.77,Keep
+Google One 100GB,SaaS/Cloud,Monthly,128.76,128.26,6,0,22000.0,128.76,21.46,0.39,0.59,Keep
+Netflix Premium 4K,OTT,Monthly,633.14,622.79,14,1,60000.0,633.14,45.22,1.66,1.06,Keep
+Swiggy One,Food/Lifestyle,Quarterly,310.95,323.01,7,1,30000.0,103.65,14.81,-3.73,0.35,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,1798.02,1839.14,14,1,45000.0,1798.02,128.43,-2.24,4.0,Downgrade
+JioFiber Broadband,Telecom,Monthly,807.83,770.87,30,0,22000.0,807.83,26.93,4.79,3.67,Keep
+SonyLIV Premium,OTT,Yearly,971.33,934.8,14,1,22000.0,80.94,5.78,3.91,0.37,Keep
+BESCOM Electricity,Utility,Monthly,1286.68,1314.2,27,1,85000.0,1286.68,47.65,-2.09,1.51,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,515.49,542.6,30,1,60000.0,515.49,17.18,-5.0,0.86,Keep
+Google One 100GB,SaaS/Cloud,Monthly,130.56,131.24,9,1,45000.0,130.56,14.51,-0.52,0.29,Keep
+ACT Fibernet,Telecom,Monthly,1571.95,897.56,24,0,30000.0,1571.95,65.5,75.14,5.24,Downgrade
+Amazon Prime,OTT,Yearly,1440.36,1379.98,3,1,22000.0,120.03,40.01,4.38,0.55,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,227.65,234.27,8,0,30000.0,227.65,28.46,-2.83,0.76,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,540.9,543.53,28,0,30000.0,540.9,19.32,-0.48,1.8,Keep
+Spotify Premium,OTT,Monthly,116.42,111.27,3,1,60000.0,116.42,38.81,4.63,0.19,Keep
+Netflix Standard,OTT,Monthly,604.11,514.71,0,0,15000.0,604.11,604.11,17.37,4.03,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,1920.05,1807.39,14,0,45000.0,1920.05,137.15,6.23,4.27,Downgrade
+BWSSB Water Supply,Utility,Monthly,402.93,387.09,29,1,60000.0,402.93,13.89,4.09,0.67,Keep
+Spotify Premium,OTT,Monthly,130.95,127.17,4,1,15000.0,130.95,32.74,2.97,0.87,Keep
+SonyLIV Premium,OTT,Yearly,1108.83,1044.9,26,1,22000.0,92.4,3.55,6.12,0.42,Keep
+Headspace Meditation,Fitness,Monthly,296.84,285.97,16,0,30000.0,296.84,18.55,3.8,0.99,Keep
+Netflix Standard,OTT,Monthly,481.22,498.62,10,0,22000.0,481.22,48.12,-3.49,2.19,Keep
+SonyLIV Premium,OTT,Yearly,1207.0,957.41,2,1,15000.0,100.58,50.29,26.07,0.67,Downgrade
+BWSSB Water Supply,Utility,Monthly,540.88,431.69,27,1,30000.0,540.88,20.03,25.29,1.8,Keep
+Amazon Prime,OTT,Yearly,1421.12,1360.05,32,0,60000.0,118.43,3.7,4.49,0.2,Keep
+Headspace Meditation,Fitness,Monthly,336.46,321.9,1,1,15000.0,336.46,336.46,4.52,2.24,Cancel
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1502.35,1511.71,11,0,30000.0,1502.35,136.58,-0.62,5.01,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,473.98,461.11,1,0,110000.0,473.98,473.98,2.79,0.43,Cancel
+Netflix Premium 4K,OTT,Monthly,812.37,610.47,33,1,60000.0,812.37,24.62,33.07,1.35,Downgrade
+ChatGPT Plus,SaaS/Cloud,Monthly,2075.07,2070.03,12,0,60000.0,2075.07,172.92,0.24,3.46,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1614.8,1693.73,21,1,22000.0,1614.8,76.9,-4.66,7.34,Downgrade
+ACT Fibernet,Telecom,Monthly,930.05,869.87,24,1,110000.0,930.05,38.75,6.92,0.85,Keep
+BWSSB Water Supply,Utility,Monthly,374.83,380.21,28,0,22000.0,374.83,13.39,-1.42,1.7,Keep
+JioFiber Broadband,Telecom,Monthly,797.18,769.92,26,1,110000.0,797.18,30.66,3.54,0.72,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1837.6,1768.07,9,1,60000.0,1837.6,204.18,3.93,3.06,Keep
+YouTube Premium,OTT,Monthly,145.82,143.09,0,0,30000.0,145.82,145.82,1.91,0.49,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,772.76,609.93,26,1,15000.0,772.76,29.72,26.7,5.15,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,128.28,129.83,1,1,22000.0,128.28,128.28,-1.19,0.58,Cancel
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1828.4,1399.42,10,1,15000.0,1828.4,182.84,30.65,12.19,Downgrade
+SonyLIV Premium,OTT,Yearly,940.18,910.4,6,1,85000.0,78.35,13.06,3.27,0.09,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,1836.11,1834.62,12,1,30000.0,1836.11,153.01,0.08,6.12,Downgrade
+ACT Fibernet,Telecom,Monthly,1030.72,968.04,27,1,45000.0,1030.72,38.17,6.47,2.29,Keep
+Indane LPG Refill,Utility,Monthly,734.86,747.53,26,1,15000.0,734.86,28.26,-1.69,4.9,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4762.32,4883.86,0,0,60000.0,396.86,396.86,-2.49,0.66,Cancel
+Netflix Standard,OTT,Monthly,539.47,537.18,1,1,45000.0,539.47,539.47,0.43,1.2,Cancel
+Headspace Meditation,Fitness,Monthly,271.75,277.17,3,1,15000.0,271.75,90.58,-1.96,1.81,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,307.24,224.61,0,1,30000.0,307.24,307.24,36.79,1.02,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,197.04,206.83,9,0,45000.0,197.04,21.89,-4.73,0.44,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,2095.03,1961.28,1,1,60000.0,2095.03,2095.03,6.82,3.49,Cancel
+Zomato Gold,Food/Lifestyle,Quarterly,325.93,306.5,0,0,15000.0,108.64,108.64,6.34,0.72,Cancel
+Headspace Meditation,Fitness,Monthly,315.25,320.88,21,1,60000.0,315.25,15.01,-1.75,0.53,Keep
+Indane LPG Refill,Utility,Monthly,990.79,752.11,25,0,85000.0,990.79,39.63,31.73,1.17,Keep
+ACT Fibernet,Telecom,Monthly,1513.95,981.43,30,1,15000.0,1513.95,50.47,54.26,10.09,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1500.99,1535.08,0,0,60000.0,1500.99,1500.99,-2.22,2.5,Cancel
+Netflix Standard,OTT,Monthly,463.08,479.02,1,1,45000.0,463.08,463.08,-3.33,1.03,Cancel
+ACT Fibernet,Telecom,Monthly,926.95,961.6,27,1,22000.0,926.95,34.33,-3.6,4.21,Keep
+Indane LPG Refill,Utility,Monthly,955.32,804.73,30,1,22000.0,955.32,31.84,18.71,4.34,Keep
+Local Gym Membership,Fitness,Monthly,1165.63,1115.16,11,1,60000.0,1165.63,105.97,4.53,1.94,Keep
+YouTube Premium,OTT,Monthly,161.35,152.34,0,1,60000.0,161.35,161.35,5.91,0.27,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,1934.57,1817.0,5,1,110000.0,1934.57,386.91,6.47,1.76,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,315.53,301.11,26,0,30000.0,105.18,4.05,4.79,0.35,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4974.1,4980.7,14,1,30000.0,414.51,29.61,-0.13,1.38,Keep
+Google One 100GB,SaaS/Cloud,Monthly,130.88,126.81,11,0,60000.0,130.88,11.9,3.21,0.22,Keep
+Amazon Prime,OTT,Yearly,1408.23,1403.63,1,0,30000.0,117.35,117.35,0.33,0.39,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,909.42,601.94,25,0,85000.0,909.42,36.38,51.08,1.07,Downgrade
+Spotify Premium,OTT,Monthly,147.78,109.37,0,1,15000.0,147.78,147.78,35.12,0.99,Cancel
+Local Gym Membership,Fitness,Monthly,1579.7,1263.03,27,1,30000.0,1579.7,58.51,25.07,5.27,Downgrade
+Google One 100GB,SaaS/Cloud,Monthly,129.21,129.18,11,1,15000.0,129.21,11.75,0.02,0.86,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1524.26,1484.43,29,1,85000.0,1524.26,52.56,2.68,1.79,Keep
+Netflix Premium 4K,OTT,Monthly,736.28,689.57,9,0,22000.0,736.28,81.81,6.77,3.35,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1986.09,1526.44,4,0,30000.0,1986.09,496.52,30.11,6.62,Downgrade
+ACT Fibernet,Telecom,Monthly,949.41,889.45,24,1,110000.0,949.41,39.56,6.74,0.86,Keep
+ChatGPT Plus,SaaS/Cloud,Monthly,2064.83,1967.89,1,1,30000.0,2064.83,2064.83,4.93,6.88,Cancel
+BESCOM Electricity,Utility,Monthly,1287.98,1289.36,26,0,22000.0,1287.98,49.54,-0.11,5.85,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1690.04,1683.53,11,1,45000.0,1690.04,153.64,0.39,3.76,Downgrade
+Netflix Premium 4K,OTT,Monthly,959.35,697.86,28,1,30000.0,959.35,34.26,37.47,3.2,Downgrade
+Local Gym Membership,Fitness,Monthly,1206.7,1134.48,1,0,110000.0,1206.7,1206.7,6.37,1.1,Cancel
+Headspace Meditation,Fitness,Monthly,280.72,276.83,0,1,110000.0,280.72,280.72,1.41,0.26,Cancel
+Local Gym Membership,Fitness,Monthly,1138.81,1152.78,0,1,15000.0,1138.81,1138.81,-1.21,7.59,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,2364.44,1847.6,7,0,15000.0,2364.44,337.78,27.97,15.76,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1687.69,1646.04,5,0,30000.0,1687.69,337.54,2.53,5.63,Downgrade
+Local Gym Membership,Fitness,Monthly,1145.78,1094.64,2,1,85000.0,1145.78,572.89,4.67,1.35,Cancel
+Indane LPG Refill,Utility,Monthly,823.29,815.55,22,1,110000.0,823.29,37.42,0.95,0.75,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1836.14,1791.69,12,1,15000.0,1836.14,153.01,2.48,12.24,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5087.38,5064.59,3,1,30000.0,423.95,141.32,0.45,1.41,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,502.29,502.16,2,1,60000.0,502.29,251.15,0.03,0.84,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1596.43,1503.53,9,0,45000.0,1596.43,177.38,6.18,3.55,Downgrade
+ACT Fibernet,Telecom,Monthly,885.02,884.92,28,0,22000.0,885.02,31.61,0.01,4.02,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1408.61,1347.91,0,1,45000.0,1408.61,1408.61,4.5,3.13,Cancel
+SonyLIV Premium,OTT,Yearly,1062.79,999.12,0,0,30000.0,88.57,88.57,6.37,0.3,Cancel
+Cult.fit Elite Gym,Fitness,Quarterly,4283.98,4334.51,0,1,45000.0,1427.99,1427.99,-1.17,3.17,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,1049.96,607.73,26,1,22000.0,1049.96,40.38,72.77,4.77,Downgrade
+JioFiber Broadband,Telecom,Monthly,1299.56,802.43,22,0,45000.0,1299.56,59.07,61.95,2.89,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1706.0,1652.46,28,1,85000.0,1706.0,60.93,3.24,2.01,Keep
+Headspace Meditation,Fitness,Monthly,349.69,301.68,5,1,60000.0,349.69,69.94,15.91,0.58,Keep
+YouTube Premium,OTT,Monthly,143.61,149.58,30,1,110000.0,143.61,4.79,-3.99,0.13,Keep
+Disney+ Hotstar Super,OTT,Yearly,888.9,876.53,33,1,22000.0,74.08,2.24,1.41,0.34,Keep
+BWSSB Water Supply,Utility,Monthly,448.02,428.4,26,0,110000.0,448.02,17.23,4.58,0.41,Keep
+Netflix Premium 4K,OTT,Monthly,583.14,612.36,7,1,45000.0,583.14,83.31,-4.77,1.3,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,830.04,627.65,29,0,22000.0,830.04,28.62,32.25,3.77,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4640.0,4417.92,9,1,15000.0,1546.67,171.85,5.03,10.31,Downgrade
+Swiggy One,Food/Lifestyle,Quarterly,383.08,371.71,1,1,22000.0,127.69,127.69,3.06,0.58,Cancel
+Local Gym Membership,Fitness,Monthly,1339.06,1277.62,15,1,22000.0,1339.06,89.27,4.81,6.09,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1898.0,1509.69,4,0,22000.0,1898.0,474.5,25.72,8.63,Downgrade
+Zomato Gold,Food/Lifestyle,Quarterly,266.56,269.62,11,1,45000.0,88.85,8.08,-1.13,0.2,Keep
+Netflix Premium 4K,OTT,Monthly,773.88,623.65,12,0,60000.0,773.88,64.49,24.09,1.29,Keep
+BWSSB Water Supply,Utility,Monthly,714.64,392.8,29,1,22000.0,714.64,24.64,81.93,3.25,Downgrade
+Adobe Creative Cloud,SaaS/Cloud,Monthly,2361.13,1729.1,30,1,15000.0,2361.13,78.7,36.55,15.74,Downgrade
+Swiggy One,Food/Lifestyle,Quarterly,346.34,324.41,4,1,85000.0,115.45,28.86,6.76,0.14,Keep
+Disney+ Hotstar Super,OTT,Yearly,1254.23,913.24,2,1,22000.0,104.52,52.26,37.34,0.48,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1362.0,1387.05,0,1,30000.0,1362.0,1362.0,-1.81,4.54,Cancel
+JioFiber Broadband,Telecom,Monthly,1011.36,783.27,26,1,15000.0,1011.36,38.9,29.12,6.74,Downgrade
+Amazon Prime,OTT,Yearly,1402.23,1441.08,14,1,22000.0,116.85,8.35,-2.7,0.53,Keep
+BESCOM Electricity,Utility,Monthly,2103.81,1344.18,28,0,60000.0,2103.81,75.14,56.51,3.51,Downgrade
+Netflix Standard,OTT,Monthly,463.79,456.25,2,1,85000.0,463.79,231.9,1.65,0.55,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,5102.78,5079.04,7,1,30000.0,425.23,60.75,0.47,1.42,Keep
+BESCOM Electricity,Utility,Monthly,1924.7,1276.28,28,1,30000.0,1924.7,68.74,50.81,6.42,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,586.73,613.94,23,1,60000.0,586.73,25.51,-4.43,0.98,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1449.07,1469.44,9,1,110000.0,1449.07,161.01,-1.39,1.32,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4996.59,4117.96,1,1,15000.0,1665.53,1665.53,21.34,11.1,Cancel
+Spotify Premium,OTT,Monthly,117.31,121.75,7,1,110000.0,117.31,16.76,-3.65,0.11,Keep
+YouTube Premium,OTT,Monthly,137.49,143.97,2,1,85000.0,137.49,68.75,-4.5,0.16,Keep
+JioFiber Broadband,Telecom,Monthly,1568.66,849.35,22,0,22000.0,1568.66,71.3,84.69,7.13,Downgrade
+ACT Fibernet,Telecom,Monthly,1114.74,892.29,25,1,22000.0,1114.74,44.59,24.93,5.07,Downgrade
+Headspace Meditation,Fitness,Monthly,294.27,275.11,1,1,110000.0,294.27,294.27,6.96,0.27,Cancel
+Cult.fit Elite Gym,Fitness,Quarterly,4735.01,4520.65,12,1,110000.0,1578.34,131.53,4.74,1.43,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4686.14,4435.99,9,0,45000.0,390.51,43.39,5.64,0.87,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,294.05,307.77,27,1,110000.0,98.02,3.63,-4.46,0.09,Keep
+BWSSB Water Supply,Utility,Monthly,434.15,435.07,26,1,30000.0,434.15,16.7,-0.21,1.45,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,282.27,272.92,13,1,45000.0,94.09,7.24,3.43,0.21,Keep
+Swiggy One,Food/Lifestyle,Quarterly,353.08,337.86,2,0,85000.0,117.69,58.84,4.5,0.14,Keep
+Zomato Gold,Food/Lifestyle,Quarterly,315.0,312.14,2,1,15000.0,105.0,52.5,0.92,0.7,Keep
+Spotify Premium,OTT,Monthly,120.25,120.46,11,1,15000.0,120.25,10.93,-0.17,0.8,Keep
+BESCOM Electricity,Utility,Monthly,1432.35,1432.5,29,1,110000.0,1432.35,49.39,-0.01,1.3,Keep
+YouTube Premium,OTT,Monthly,149.59,152.6,14,1,60000.0,149.59,10.69,-1.97,0.25,Keep
+BWSSB Water Supply,Utility,Monthly,498.92,418.36,27,1,45000.0,498.92,18.48,19.26,1.11,Keep
+Google One 100GB,SaaS/Cloud,Monthly,128.51,126.58,2,1,60000.0,128.51,64.25,1.52,0.21,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1685.18,1705.32,2,1,30000.0,1685.18,842.59,-1.18,5.62,Cancel
+Indane LPG Refill,Utility,Monthly,833.98,792.4,29,0,85000.0,833.98,28.76,5.25,0.98,Keep
+SonyLIV Premium,OTT,Yearly,1230.89,1052.92,3,1,85000.0,102.57,34.19,16.9,0.12,Keep
+Headspace Meditation,Fitness,Monthly,269.13,269.41,0,1,60000.0,269.13,269.13,-0.1,0.45,Cancel
+Zomato Gold,Food/Lifestyle,Quarterly,300.47,281.31,18,0,30000.0,100.16,5.56,6.81,0.33,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1378.52,1358.77,0,1,85000.0,1378.52,1378.52,1.45,1.62,Cancel
+SonyLIV Premium,OTT,Yearly,1069.23,1006.86,0,1,45000.0,89.1,89.1,6.19,0.2,Cancel
+Spotify Premium,OTT,Monthly,117.38,112.27,1,0,45000.0,117.38,117.38,4.55,0.26,Cancel
+Zomato Gold,Food/Lifestyle,Quarterly,307.08,318.12,1,1,30000.0,102.36,102.36,-3.47,0.34,Keep
+YouTube Premium,OTT,Monthly,148.04,146.21,3,1,85000.0,148.04,49.35,1.25,0.17,Keep
+Spotify Premium,OTT,Monthly,131.82,126.98,2,1,45000.0,131.82,65.91,3.81,0.29,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,585.09,565.59,26,0,45000.0,585.09,22.5,3.45,1.3,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4022.32,4211.5,7,1,60000.0,1340.77,191.54,-4.49,2.23,Keep
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1374.46,1371.5,4,1,85000.0,1374.46,343.62,0.22,1.62,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,522.44,535.09,11,1,60000.0,522.44,47.49,-2.36,0.87,Keep
+Amazon Prime,OTT,Yearly,1585.72,1612.58,30,1,15000.0,132.14,4.4,-1.67,0.88,Keep
+Headspace Meditation,Fitness,Monthly,284.21,273.84,12,1,85000.0,284.21,23.68,3.79,0.33,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4980.22,4893.08,19,1,60000.0,415.02,21.84,1.78,0.69,Keep
+Headspace Meditation,Fitness,Monthly,276.98,274.4,22,0,45000.0,276.98,12.59,0.94,0.62,Keep
+Netflix Premium 4K,OTT,Monthly,674.78,686.98,4,1,45000.0,674.78,168.69,-1.78,1.5,Downgrade
+JioFiber Broadband,Telecom,Monthly,809.76,815.71,25,0,60000.0,809.76,32.39,-0.73,1.35,Keep
+Netflix Premium 4K,OTT,Monthly,674.18,634.18,11,0,60000.0,674.18,61.29,6.31,1.12,Keep
+Local Gym Membership,Fitness,Monthly,1177.27,1161.46,0,0,110000.0,1177.27,1177.27,1.36,1.07,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,571.46,563.03,30,1,85000.0,571.46,19.05,1.5,0.67,Keep
+Headspace Meditation,Fitness,Monthly,298.29,301.62,3,0,30000.0,298.29,99.43,-1.1,0.99,Keep
+Swiggy One,Food/Lifestyle,Quarterly,336.52,332.67,10,1,15000.0,112.17,11.22,1.16,0.75,Keep
+SonyLIV Premium,OTT,Yearly,953.52,997.4,0,1,30000.0,79.46,79.46,-4.4,0.26,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,1939.8,2029.06,22,1,45000.0,1939.8,88.17,-4.4,4.31,Downgrade
+Indane LPG Refill,Utility,Monthly,1136.21,874.18,24,1,85000.0,1136.21,47.34,29.97,1.34,Keep
+Netflix Standard,OTT,Monthly,526.72,497.14,2,1,110000.0,526.72,263.36,5.95,0.48,Downgrade
+Amazon Prime,OTT,Yearly,1406.07,1412.62,1,1,110000.0,117.17,117.17,-0.46,0.11,Cancel
+Swiggy One,Food/Lifestyle,Quarterly,363.39,357.25,2,0,30000.0,121.13,60.56,1.72,0.4,Keep
+BESCOM Electricity,Utility,Monthly,1627.88,1228.19,25,1,60000.0,1627.88,65.12,32.54,2.71,Keep
+Headspace Meditation,Fitness,Monthly,293.6,303.62,21,1,60000.0,293.6,13.98,-3.3,0.49,Keep
+BESCOM Electricity,Utility,Monthly,1519.8,1445.63,25,1,60000.0,1519.8,60.79,5.13,2.53,Keep
+SonyLIV Premium,OTT,Yearly,1010.52,1025.18,1,1,30000.0,84.21,84.21,-1.43,0.28,Keep
+ACT Fibernet,Telecom,Monthly,1273.5,914.19,30,1,85000.0,1273.5,42.45,39.3,1.5,Downgrade
+Cult.fit Elite Gym,Fitness,Quarterly,4616.82,4692.07,4,1,45000.0,1538.94,384.74,-1.6,3.42,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1518.62,1532.4,9,1,110000.0,1518.62,168.74,-0.9,1.38,Keep
+YouTube Premium,OTT,Monthly,169.14,159.7,11,1,15000.0,169.14,15.38,5.91,1.13,Keep
+Headspace Meditation,Fitness,Monthly,284.1,278.18,11,1,85000.0,284.1,25.83,2.13,0.33,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4614.93,4508.08,17,0,22000.0,384.58,22.62,2.37,1.75,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4517.11,4400.41,3,1,110000.0,1505.7,501.9,2.65,1.37,Cancel
+Amazon Prime,OTT,Yearly,1578.72,1482.75,0,0,15000.0,131.56,131.56,6.47,0.88,Cancel
+Cult.fit Elite Gym,Fitness,Quarterly,4363.95,4491.82,0,1,45000.0,1454.65,1454.65,-2.85,3.23,Cancel
+Canva Pro,SaaS/Cloud,Monthly,484.34,461.85,0,1,60000.0,484.34,484.34,4.87,0.81,Cancel
+ACT Fibernet,Telecom,Monthly,936.31,891.84,27,0,85000.0,936.31,34.68,4.99,1.1,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1634.11,1535.98,0,0,45000.0,1634.11,1634.11,6.39,3.63,Cancel
+Canva Pro,SaaS/Cloud,Monthly,509.68,488.7,1,0,15000.0,509.68,509.68,4.29,3.4,Cancel
+SonyLIV Premium,OTT,Yearly,994.02,1040.54,3,0,110000.0,82.83,27.61,-4.47,0.08,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,209.32,201.66,6,0,30000.0,209.32,34.89,3.8,0.7,Keep
+JioFiber Broadband,Telecom,Monthly,859.23,817.81,22,1,85000.0,859.23,39.06,5.06,1.01,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1710.85,1694.68,32,1,22000.0,1710.85,53.46,0.95,7.78,Downgrade
+Netflix Standard,OTT,Monthly,529.01,510.84,0,0,110000.0,529.01,529.01,3.56,0.48,Cancel
+Airtel Postpaid Mobile,Telecom,Monthly,782.45,565.85,27,0,85000.0,782.45,28.98,38.28,0.92,Downgrade
+YouTube Premium,OTT,Monthly,155.22,154.68,2,1,85000.0,155.22,77.61,0.35,0.18,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4359.79,4453.18,1,1,85000.0,1453.26,1453.26,-2.1,1.71,Cancel
+ACT Fibernet,Telecom,Monthly,887.84,931.91,25,0,22000.0,887.84,35.51,-4.73,4.04,Keep
+BESCOM Electricity,Utility,Monthly,1779.26,1274.84,22,1,60000.0,1779.26,80.88,39.57,2.97,Downgrade
+LinkedIn Premium Career,SaaS/Cloud,Monthly,1424.64,1415.42,19,1,110000.0,1424.64,74.98,0.65,1.3,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4513.82,4239.17,16,0,85000.0,1504.61,94.04,6.48,1.77,Keep
+Swiggy One,Food/Lifestyle,Quarterly,311.0,326.6,2,1,22000.0,103.67,51.84,-4.78,0.47,Keep
+iCloud+ 200GB,SaaS/Cloud,Monthly,194.65,200.78,3,1,22000.0,194.65,64.88,-3.05,0.88,Keep
+Airtel Postpaid Mobile,Telecom,Monthly,811.15,560.56,26,1,60000.0,811.15,31.2,44.7,1.35,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,626.14,627.37,25,0,45000.0,626.14,25.05,-0.2,1.39,Keep
+ACT Fibernet,Telecom,Monthly,1391.38,975.09,27,1,15000.0,1391.38,51.53,42.69,9.28,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4740.64,4751.2,11,1,30000.0,395.05,35.91,-0.22,1.32,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4262.28,4474.94,32,1,15000.0,355.19,11.1,-4.75,2.37,Keep
+Netflix Standard,OTT,Monthly,623.0,473.78,2,1,22000.0,623.0,311.5,31.5,2.83,Cancel
+iCloud+ 200GB,SaaS/Cloud,Monthly,237.07,226.41,9,1,45000.0,237.07,26.34,4.71,0.53,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,5092.35,4832.33,2,0,85000.0,1697.45,848.73,5.38,2.0,Cancel
+Disney+ Hotstar Super,OTT,Yearly,865.44,886.89,4,1,22000.0,72.12,18.03,-2.42,0.33,Keep
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4775.33,4866.45,0,1,60000.0,397.94,397.94,-1.87,0.66,Cancel
+YouTube Premium,OTT,Monthly,139.55,141.3,33,1,45000.0,139.55,4.23,-1.24,0.31,Keep
+Amazon Prime,OTT,Yearly,1363.17,1433.22,1,1,15000.0,113.6,113.6,-4.89,0.76,Cancel
+ChatGPT Plus,SaaS/Cloud,Monthly,2113.12,1990.28,32,0,85000.0,2113.12,66.03,6.17,2.49,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1541.47,1574.33,30,1,30000.0,1541.47,51.38,-2.09,5.14,Downgrade
+Swiggy One,Food/Lifestyle,Quarterly,396.15,375.09,1,0,15000.0,132.05,132.05,5.61,0.88,Cancel
+SonyLIV Premium,OTT,Yearly,967.67,984.84,1,1,30000.0,80.64,80.64,-1.74,0.27,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,3926.49,4078.25,23,1,110000.0,1308.83,56.91,-3.72,1.19,Keep
+BWSSB Water Supply,Utility,Monthly,492.1,427.81,30,0,45000.0,492.1,16.4,15.03,1.09,Keep
+Netflix Premium 4K,OTT,Monthly,675.92,641.12,19,1,60000.0,675.92,35.57,5.43,1.13,Keep
+Cult.fit Elite Gym,Fitness,Quarterly,4342.99,4212.01,14,1,15000.0,1447.66,103.4,3.11,9.65,Downgrade
+Microsoft 365 Personal,SaaS/Cloud,Yearly,4552.86,4422.98,1,1,45000.0,379.4,379.4,2.94,0.84,Cancel
+SonyLIV Premium,OTT,Yearly,887.69,903.08,14,1,45000.0,73.97,5.28,-1.7,0.16,Keep
+Local Gym Membership,Fitness,Monthly,1316.2,1291.68,1,1,30000.0,1316.2,1316.2,1.9,4.39,Cancel
+SonyLIV Premium,OTT,Yearly,895.15,928.33,0,1,45000.0,74.6,74.6,-3.57,0.17,Cancel
+Headspace Meditation,Fitness,Monthly,326.67,311.47,5,1,30000.0,326.67,65.33,4.88,1.09,Keep
+Swiggy One,Food/Lifestyle,Quarterly,432.79,314.53,11,1,30000.0,144.26,13.11,37.6,0.48,Downgrade
+Airtel Postpaid Mobile,Telecom,Monthly,580.2,581.34,30,1,85000.0,580.2,19.34,-0.2,0.68,Keep
+JioFiber Broadband,Telecom,Monthly,1324.45,845.41,29,0,22000.0,1324.45,45.67,56.66,6.02,Downgrade
+Canva Pro,SaaS/Cloud,Monthly,476.69,467.54,0,1,45000.0,476.69,476.69,1.96,1.06,Cancel
+Canva Pro,SaaS/Cloud,Monthly,540.13,515.06,10,1,15000.0,540.13,54.01,4.87,3.6,Downgrade
+Headspace Meditation,Fitness,Monthly,308.22,317.07,1,0,60000.0,308.22,308.22,-2.79,0.51,Cancel
+BWSSB Water Supply,Utility,Monthly,404.75,385.58,25,1,45000.0,404.75,16.19,4.97,0.9,Keep
+Adobe Creative Cloud,SaaS/Cloud,Monthly,1905.2,1787.88,34,0,60000.0,1905.2,56.04,6.56,3.18,Keep

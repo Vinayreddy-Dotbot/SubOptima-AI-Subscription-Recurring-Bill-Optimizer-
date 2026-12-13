@@ -1,0 +1,103 @@
+{
+  "dataset_rows": 1250,
+  "train_rows": 975,
+  "test_rows": 275,
+  "accuracy": 0.9527,
+  "labels": [
+    "Keep",
+    "Downgrade",
+    "Cancel"
+  ],
+  "confusion_matrix": [
+    [
+      144,
+      1,
+      6
+    ],
+    [
+      1,
+      61,
+      1
+    ],
+    [
+      3,
+      1,
+      57
+    ]
+  ],
+  "classification_report": {
+    "Keep": {
+      "precision": 0.972972972972973,
+      "recall": 0.9536423841059603,
+      "f1-score": 0.9632107023411371,
+      "support": 151.0
+    },
+    "Downgrade": {
+      "precision": 0.9682539682539683,
+      "recall": 0.9682539682539683,
+      "f1-score": 0.9682539682539683,
+      "support": 63.0
+    },
+    "Cancel": {
+      "precision": 0.890625,
+      "recall": 0.9344262295081968,
+      "f1-score": 0.912,
+      "support": 61.0
+    },
+    "accuracy": 0.9527272727272728,
+    "macro avg": {
+      "precision": 0.943950647075647,
+      "recall": 0.9521075272893751,
+      "f1-score": 0.9478215568650351,
+      "support": 275.0
+    },
+    "weighted avg": {
+      "precision": 0.9536256142506144,
+      "recall": 0.9527272727272728,
+      "f1-score": 0.9530066038309517,
+      "support": 275.0
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "monthly_usage_count",
+      "importance": 0.3187
+    },
+    {
+      "feature": "cost_per_use_inr",
+      "importance": 0.2587
+    },
+    {
+      "feature": "income_share_pct",
+      "importance": 0.1472
+    },
+    {
+      "feature": "price_hike_pct",
+      "importance": 0.1272
+    },
+    {
+      "feature": "normalized_monthly_inr",
+      "importance": 0.0902
+    },
+    {
+      "feature": "category_Telecom",
+      "importance": 0.0122
+    },
+    {
+      "feature": "category_Utility",
+      "importance": 0.0091
+    },
+    {
+      "feature": "category_SaaS/Cloud",
+      "importance": 0.0076
+    },
+    {
+      "feature": "auto_pay_enabled",
+      "importance": 0.0058
+    },
+    {
+      "feature": "category_Fitness",
+      "importance": 0.0056
+    }
+  ]
+}
