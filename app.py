@@ -58,7 +58,6 @@ except ModuleNotFoundError:
 
     def auto_dispatch_alert_email(recipient_email: str, alert_lines: list):
         return False, "Email alerts disabled (email_utils not configured)."
-auto_dispatch_alert_email = email_utils.auto_dispatch_alert_email
 SYSTEM_SENDER_EMAIL = getattr(email_utils, 'SYSTEM_SENDER_EMAIL', '')
 from ml_utils import (
     analyze_subscriptions_df,
