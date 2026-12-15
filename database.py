@@ -208,17 +208,26 @@ def reset_demo_data(user_id: int) -> None:
 
 
 def register_user(
-    username: str, full_name: str, password: str, monthly_income: float = 35000.0, monthly_budget_cap: float = 4500.0
-) -> Tuple[bool, str]:
+    username: str,
+    full_name: str,
+    password: str,
+    monthly_income: float = 35000.0,
+    monthly_budget_cap: float = 4500.0,
+    email: str = "",
+):
     conn = get_connection()
     cur = conn.cursor()
     try:
+        cur.execute("ALTER TABLE users ADD COLUMN email TEXT DEFAULT ''")
+    except sqlite3.OperationalError:
+        pass
+    try:
         cur.execute(
             """
-            INSERT INTO users (username, full_name, password_hash, monthly_income, monthly_budget_cap)
-            VALUES (?, ?, ?, ?, ?)
+            INSERT INTO users (username, full_name, password_hash, monthly_income, monthly_budget_cap, email)
+            VALUES (?, ?, ?, ?, ?, ?)
             """,
-            (username.strip(), full_name.strip() or username.strip(), hash_password(password), monthly_income, monthly_budget_cap),
+            (username.strip(), full_name.strip() or username.strip(), hash_password(password), monthly_income, monthly_budget_cap, email.strip()),
         )
         conn.commit()
         return True, "Account created successfully! You can now log in."
@@ -226,7 +235,6 @@ def register_user(
         return False, "Username already exists. Please choose a different username."
     finally:
         conn.close()
-
 
 def authenticate_user(username: str, password: str) -> Optional[Dict]:
     conn = get_connection()
@@ -306,16 +314,18 @@ def get_user_subscriptions(user_id: int, active_only: bool = False) -> pd.DataFr
     return df
 
 
-def update_subscription_item(sub_id: int, user_id: int, amount_inr: float, usage_count: int, status: str) -> None:
+def update_subscription_item(
+    sub_id: int, user_id: int, amount_inr: float, next_renewal_date: str, status: str
+) -> None:
     conn = get_connection()
     cur = conn.cursor()
     cur.execute(
         """
         UPDATE subscriptions
-        SET amount_inr = ?, monthly_usage_count = ?, status = ?
+        SET amount_inr = ?, next_renewal_date = ?, status = ?
         WHERE id = ? AND user_id = ?
         """,
-        (float(amount_inr), int(usage_count), status, int(sub_id), int(user_id)),
+        (float(amount_inr), str(next_renewal_date), status, int(sub_id), int(user_id)),
     )
     conn.commit()
     conn.close()
@@ -457,3 +467,25 @@ def get_ignored_free_apps(user_id: int) -> List[str]:
     ).fetchall()
     conn.close()
     return [str(r["canonical_key"]) for r in rows]
+def save_user_email(user_id: int, email: str) -> None:
+    conn = get_connection()
+    cur = conn.cursor()
+    try:
+        cur.execute("ALTER TABLE users ADD COLUMN email TEXT DEFAULT ''")
+    except sqlite3.OperationalError:
+        pass
+    cur.execute("UPDATE users SET email = ? WHERE id = ?", (email.strip(), int(user_id)))
+    conn.commit()
+    conn.close()
+
+
+def get_user_email(user_id: int) -> str:
+    conn = get_connection()
+    cur = conn.cursor()
+    try:
+        cur.execute("ALTER TABLE users ADD COLUMN email TEXT DEFAULT ''")
+    except sqlite3.OperationalError:
+        pass
+    row = cur.execute("SELECT email FROM users WHERE id = ?", (int(user_id),)).fetchone()
+    conn.close()
+    return (row["email"] or "").strip() if row and row["email"] else ""

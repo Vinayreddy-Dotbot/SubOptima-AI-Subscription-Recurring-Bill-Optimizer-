@@ -4,8 +4,13 @@ Subscription & Recurring Bill Optimizer (v2 Enhanced UI)
 Built with Streamlit, SQLite, Scikit-Learn (Random Forest + Isolation Forest), and Plotly.
 """
 
+import hashlib
+import io
 import os
+import sqlite3
+import zipfile
 from datetime import date, datetime, timedelta
+
 import numpy as np
 import pandas as pd
 import plotly.express as px
@@ -23,25 +28,29 @@ from auto_usage_tracker import (
     scan_running_desktop_apps,
 )
 from database import (
-    bulk_sync_subscription_usage,
-    get_ignored_free_apps,
-    get_logged_usage_sessions,
-    ignore_free_tier_app,
-    record_detected_usage_sessions,
-    unignore_free_tier_app,
     add_bill_history_entry,
     add_subscription,
     authenticate_user,
+    bulk_sync_subscription_usage,
     delete_subscription,
     get_bill_history,
+    get_connection,
+    get_ignored_free_apps,
+    get_logged_usage_sessions,
     get_user_by_id,
     get_user_subscriptions,
+    ignore_free_tier_app,
     init_db,
+    record_detected_usage_sessions,
     register_user,
     reset_demo_data,
+    unignore_free_tier_app,
     update_subscription_item,
     update_user_financials,
 )
+import email_utils
+auto_dispatch_alert_email = email_utils.auto_dispatch_alert_email
+SYSTEM_SENDER_EMAIL = getattr(email_utils, 'SYSTEM_SENDER_EMAIL', '')
 from ml_utils import (
     analyze_subscriptions_df,
     load_model_metrics,
@@ -51,8 +60,35 @@ from ml_utils import (
 )
 from train_model import train_and_save_models
 
+# Safe fallback helpers in case database.py does not yet define get_user_email / save_user_email
+try:
+    from database import get_user_email, save_user_email
+except ImportError:
+    def save_user_email(user_id: int, email: str) -> None:
+        conn = get_connection()
+        cur = conn.cursor()
+        try:
+            cur.execute("ALTER TABLE users ADD COLUMN email TEXT DEFAULT ''")
+        except sqlite3.OperationalError:
+            pass
+        cur.execute("UPDATE users SET email = ? WHERE id = ?", (email.strip(), int(user_id)))
+        conn.commit()
+        conn.close()
+
+    def get_user_email(user_id: int) -> str:
+        conn = get_connection()
+        cur = conn.cursor()
+        try:
+            cur.execute("ALTER TABLE users ADD COLUMN email TEXT DEFAULT ''")
+        except sqlite3.OperationalError:
+            pass
+        row = cur.execute("SELECT email FROM users WHERE id = ?", (int(user_id),)).fetchone()
+        conn.close()
+        return (row["email"] or "").strip() if row and row["email"] else ""
+
+
 st.set_page_config(
-    page_title="SubOptima AI | Subscription & Bill Optimizer",
+    page_title="Subscription & Recurring Bill Optimizer",
     page_icon="💳",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -132,33 +168,6 @@ st.markdown(
         font-size: 0.82rem;
         font-weight: 600;
         color: #F8FAFC;
-    }
-
-    /* Login Left Showcase Card */
-    .login-showcase {
-        background: linear-gradient(145deg, #0F172A 0%, #1E3A8A 65%, #1D4ED8 100%);
-        border-radius: 18px;
-        padding: 34px 32px;
-        color: #FFFFFF;
-        box-shadow: 0 16px 32px -8px rgba(15, 23, 42, 0.35);
-        height: 100%;
-    }
-    .feature-chip {
-        background: rgba(255, 255, 255, 0.10);
-        border: 1px solid rgba(255, 255, 255, 0.18);
-        border-radius: 12px;
-        padding: 13px 15px;
-        margin-top: 12px;
-    }
-    .feature-chip-title {
-        font-weight: 700;
-        font-size: 0.92rem;
-        color: #F8FAFC;
-    }
-    .feature-chip-desc {
-        font-size: 0.80rem;
-        color: #CBD5E1;
-        margin-top: 3px;
     }
 
     /* Elevated KPI Metric Cards */
@@ -321,20 +330,14 @@ def style_plotly_fig(fig, height: int = 350):
 
 
 def render_login_page() -> None:
-    st.write("")
-    col_left, col_right = st.columns([1.25, 1], gap="large")
-
-    st.markdown("<div style='height: 45px;'></div>", unsafe_allow_html=True)  # Adds clean top spacing
-    _, col_right, _ = st.columns([1, 1.25, 1])
-
     st.markdown(
         """
         <style>
         /* Front-page only styling */
         .auth-header-wrap {
             text-align: center;
-            margin: 28px auto 18px auto;
-            max-width: 520px;
+            margin: 24px auto 18px auto;
+            max-width: 540px;
         }
         .auth-pill {
             display: inline-block;
@@ -384,47 +387,74 @@ def render_login_page() -> None:
             st.markdown("### 👋 Welcome Back")
             st.caption("Sign in to your personal recurring finance workspace or launch the instant viva demo.")
 
-            if st.button("⚡ 1-Click Instant Viva Demo Login", use_container_width=True, type="primary"):
-                demo_user = authenticate_user("demo_user", "demo123")
-                if demo_user:
-                    st.session_state["user_id"] = demo_user["id"]
-                    st.rerun()
-
-            st.caption("Demo Credentials: `demo_user` / `demo123` (11 pre-loaded services + utility spike alert)")
-            st.divider()
-
             tab_login, tab_signup = st.tabs(["🔐 Sign In", "📝 Create New Account"])
 
             with tab_login:
+                login_email = st.text_input(
+                    "Email for Automatic Alerts",
+                    placeholder="you@gmail.com (saved to your account after first login)",
+                    key="login_alert_email",
+                )
+
                 with st.form("login_form"):
                     username = st.text_input("Username", placeholder="e.g., demo_user")
                     password = st.text_input("Password", type="password", placeholder="Enter your password")
-                    submitted = st.form_submit_button("Sign In to Dashboard", use_container_width=True)
+                    submitted = st.form_submit_button("Sign In to Dashboard", type="primary", use_container_width=True)
                     if submitted:
                         user = authenticate_user(username, password)
                         if user:
                             st.session_state["user_id"] = user["id"]
+                            clean_em = login_email.strip()
+                            if "@" in clean_em:
+                                save_user_email(user["id"], clean_em)
+                                st.session_state["user_email"] = clean_em
+                            else:
+                                st.session_state["user_email"] = get_user_email(user["id"])
+                            st.session_state.pop("last_auto_mail_sig", None)
                             st.rerun()
                         else:
                             st.error("Invalid username or password.")
+
+                st.divider()
+                if st.button("⚡ 1-Click Instant Viva Demo Login", use_container_width=True):
+                    demo_user = authenticate_user("demo_user", "demo123")
+                    if demo_user:
+                        st.session_state["user_id"] = demo_user["id"]
+                        clean_em = login_email.strip()
+                        if "@" in clean_em:
+                            save_user_email(demo_user["id"], clean_em)
+                            st.session_state["user_email"] = clean_em
+                        else:
+                            saved_demo_em = get_user_email(demo_user["id"])
+                            fallback_em = SYSTEM_SENDER_EMAIL if "@" in SYSTEM_SENDER_EMAIL and "your_gmail" not in SYSTEM_SENDER_EMAIL else ""
+                            st.session_state["user_email"] = saved_demo_em or fallback_em
+                        st.session_state.pop("last_auto_mail_sig", None)
+                        st.rerun()
+                st.caption("Demo Credentials: `demo_user` / `demo123` (11 pre-loaded services + utility spike alert)")
 
             with tab_signup:
                 with st.form("signup_form"):
                     new_fullname = st.text_input("Full Name", placeholder="e.g., Priya Nair")
                     new_username = st.text_input("Username", placeholder="e.g., priya_nair")
                     new_password = st.text_input("Password (min 6 characters)", type="password")
+                    reg_email = st.text_input("Email for Automatic Alerts", placeholder="you@gmail.com")
                     c1, c2 = st.columns(2)
                     with c1:
                         inc = st.number_input("Monthly Income (₹)", min_value=5000.0, value=35000.0, step=1000.0)
                     with c2:
                         cap = st.number_input("Recurring Cap (₹)", min_value=500.0, value=4500.0, step=250.0)
-                    if st.form_submit_button("Create Free Account", use_container_width=True):
+                    if st.form_submit_button("Create Free Account", type="primary", use_container_width=True):
                         valid, msg = validate_credentials_format(new_username, new_password)
                         if not valid:
                             st.warning(msg)
+                        elif "@" not in reg_email.strip():
+                            st.warning("Please enter a valid email address for automatic renewal alerts.")
                         else:
                             ok, res_msg = register_user(new_username, new_fullname, new_password, inc, cap)
                             if ok:
+                                created_u = authenticate_user(new_username, new_password)
+                                if created_u:
+                                    save_user_email(created_u["id"], reg_email.strip())
                                 st.success(res_msg)
                             else:
                                 st.error(res_msg)
@@ -478,7 +508,6 @@ def render_dashboard(user: dict) -> None:
             elif not auto_boot_scan:
                 st.session_state["did_boot_ott_scan"] = False
 
-            ext_dot = "#22C55E" if EXT_ONLINE else "#94A3B8"
             st.caption(f"Chrome Extension Listener: `127.0.0.1:{EXT_PORT}`")
 
         bar_color = "#16A34A" if cap_pct <= 80 else ("#F59E0B" if cap_pct <= 100 else "#DC2626")
@@ -521,11 +550,14 @@ def render_dashboard(user: dict) -> None:
         if user["username"] == "demo_user":
             if st.button("🔄 Reset Demo Dataset", use_container_width=True):
                 reset_demo_data(user_id)
+                st.session_state.pop("last_auto_mail_sig", None)
                 st.toast("Demo subscriptions restored!")
                 st.rerun()
 
         if st.button("🚪 Sign Out", use_container_width=True):
             st.session_state.pop("user_id", None)
+            st.session_state.pop("user_email", None)
+            st.session_state.pop("last_auto_mail_sig", None)
             st.rerun()
 
     # --- Top Hero Banner ---
@@ -535,7 +567,7 @@ def render_dashboard(user: dict) -> None:
         f"""
         <div class="hero-banner">
             <div>
-                <h1 class="hero-title">💳 SubOptima AI — Recurring Bill & Mandate Optimizer</h1>
+                <h1 class="hero-title">💳 Subscription &amp; Recurring Bill Optimizer</h1>
                 <div class="hero-subtitle">
                     Real-time Cost-Per-Use classification, UPI AutoPay tracking, and Isolation Forest utility bill anomaly detection
                 </div>
@@ -564,8 +596,60 @@ def render_dashboard(user: dict) -> None:
     # TAB 1: EXECUTIVE OVERVIEW
     # =========================================================================
     with tab1:
+        if not analyzed_df.empty:
+            tmp_ap = analyzed_df.copy()
+            tmp_ap["days_left"] = (
+                pd.to_datetime(tmp_ap["next_renewal_date"], errors="coerce").dt.date - date.today()
+            ).apply(lambda d: d.days if pd.notna(d) else 999)
+
+            upcoming_df = tmp_ap[tmp_ap["days_left"].between(0, 7)].sort_values("days_left")
+            alert_lines = []
+
+            for _, u_row in upcoming_df.iterrows():
+                d_left = int(u_row["days_left"])
+                when_txt = "TODAY" if d_left == 0 else f"in {d_left} day(s)"
+                pay_mode = "UPI AutoPay" if int(u_row.get("auto_pay_enabled", 1)) == 1 else "Renewal Due"
+                verdict = u_row["ml_recommendation"]
+                msg_line = (
+                    f"{u_row['service_name']} (₹{u_row['amount_inr']:.0f}) — {pay_mode} {when_txt} "
+                    f"| AI Verdict: {verdict} ({u_row['insight_reason']})"
+                )
+                alert_lines.append(f"• {msg_line}")
+                if verdict in ["Cancel", "Downgrade"]:
+                    st.error(f"🚨 **Urgent {pay_mode} Stop Alert:** {msg_line}")
+                else:
+                    st.warning(f"⏳ **Upcoming {pay_mode} Reminder:** {msg_line}")
+
+            for _, s_row in tmp_ap[tmp_ap["is_bill_spike"]].iterrows():
+                spike_msg = f"{s_row['service_name']} jumped +{s_row['price_hike_pct']:.1f}% to ₹{s_row['amount_inr']:.0f}"
+                alert_lines.append(f"• Utility Bill Spike: {spike_msg}")
+
+            # Automatic background email using ONLY the email saved during Login / Account Creation
+            user_email = (st.session_state.get("user_email") or get_user_email(user_id)).strip()
+            if "@" in user_email:
+                st.session_state["user_email"] = user_email
+
+            mail_lines = list(alert_lines)
+            if not mail_lines:
+                for _, r_row in tmp_ap.sort_values("days_left").head(3).iterrows():
+                    mail_lines.append(
+                        f"• {r_row['service_name']} (₹{r_row['amount_inr']:.0f}) — Renews in {int(r_row['days_left'])} day(s) | AI Verdict: {r_row['ml_recommendation']}"
+                    )
+
+            if "@" in user_email and mail_lines:
+                mail_sig = hashlib.md5((f"{user_id}:{user_email}:" + "\n".join(mail_lines)).encode()).hexdigest()
+                if st.session_state.get("last_auto_mail_sig") != mail_sig:
+                    sent_ok, mail_msg = auto_dispatch_alert_email(user_email, mail_lines)
+                    if sent_ok:
+                        st.session_state["last_auto_mail_sig"] = mail_sig
+                        st.session_state["last_auto_mail_notice"] = mail_msg
+                    elif mail_msg:
+                        st.error(mail_msg)
+                if st.session_state.get("last_auto_mail_sig") == mail_sig:
+                    st.success(st.session_state["last_auto_mail_notice"])
+
         if analyzed_df.empty:
-            st.info("Your recurring ledger is empty! Add subscriptions in **Subscription Ledger** or scan a statement in **Smart Bank CSV Scanner**.")
+            st.info("Your recurring ledger is empty! Add subscriptions in **Subscription Ledger** or scan a statement in **Optional Bank CSV Import**.")
         else:
             annual_commitment = total_monthly_burn * 12.0
             autopay_count = int(analyzed_df["auto_pay_enabled"].sum())
@@ -613,7 +697,6 @@ def render_dashboard(user: dict) -> None:
 
             st.write("")
 
-            # Spike Alerts & Upcoming 14-Day Renewal Cards
             today = date.today()
             analyzed_df["days_until_renewal"] = pd.to_datetime(analyzed_df["next_renewal_date"]).dt.date.apply(
                 lambda d: (d - today).days
@@ -658,7 +741,6 @@ def render_dashboard(user: dict) -> None:
 
             st.write("")
 
-            # Row of 3 Visual Analytics Cards: Health Gauge, Category Donut, Cost-Per-Use Bar
             g_col, c1, c2 = st.columns([0.9, 1.15, 1.35])
             with g_col:
                 with st.container(border=True):
@@ -716,7 +798,6 @@ def render_dashboard(user: dict) -> None:
                     fig_bar.update_layout(yaxis={"categoryorder": "total ascending"}, legend=dict(orientation="h", y=-0.18))
                     st.plotly_chart(fig_bar, use_container_width=True)
 
-            # 6-Month Utility & Telecom Trend
             hist_df = get_bill_history(user_id)
             if not hist_df.empty:
                 with st.container(border=True):
@@ -736,13 +817,11 @@ def render_dashboard(user: dict) -> None:
                     st.plotly_chart(fig_line, use_container_width=True)
 
     # =========================================================================
-    # TAB 1B (NEW): ZERO-API AUTOMATIC OTT & APP USAGE TRACKER (FREE-TIER AWARE)
+    # TAB 1B: ZERO-API AUTOMATIC OTT & APP USAGE TRACKER (FREE-TIER AWARE)
     # =========================================================================
     with tab_ott:
-
         ch1, ch2, ch3 = st.columns(3, gap="medium")
 
-        # --- CHANNEL 1: 1-CLICK LOCAL LAPTOP BROWSER & DESKTOP APP AUTO-SCANNER ---
         with ch1:
             with st.container(border=True):
                 st.markdown("##### 💻 1. Auto-Scan This Laptop Now")
@@ -753,7 +832,7 @@ def render_dashboard(user: dict) -> None:
                 else:
                     st.caption("Scans installed **Chrome, Edge, Brave & Firefox** SQLite history + running Desktop Apps (`Spotify.exe`, `Netflix`, `Photoshop`).")
 
-                st.caption("🔒 **Smart Free-Tier Protection:** Only updates subscriptions you actually pay for. Freemium apps (e.g., *Canva Free*) stay excluded from billing unless you confirm you pay for Pro.")
+                st.caption("🔒 **Smart Free-Tier Protection:** Only updates subscriptions you actually pay for. Freemium apps stay excluded from billing unless you confirm you pay for Pro.")
 
                 if st.button("🔍 Scan My Local Browsers & Desktop Apps (30d)", type="primary", use_container_width=True):
                     b_sessions, b_list = scan_local_browsers_30d(30)
@@ -774,22 +853,33 @@ def render_dashboard(user: dict) -> None:
                         )
                         st.rerun()
 
-        # --- CHANNEL 2: REAL-TIME CHROME / EDGE UNPACKED EXTENSION ---
         with ch2:
             with st.container(border=True):
                 st.markdown("##### 🧩 2. Real-Time Browser Extension")
-                st.caption(
-                    f"Included in `chrome_ott_tracker_extension/`. Load once in `chrome://extensions` (*Load unpacked*)—it silently tracks active & audio-playing OTT tabs (`>= 2 mins`) and auto-syncs to `127.0.0.1:{EXT_PORT}`!"
-                )
-                ext_steps = "\n".join([
-                    "1. Open chrome://extensions",
-                    "2. Enable Developer Mode (top right)",
-                    "3. Click 'Load unpacked' -> select:",
-                    "   chrome_ott_tracker_extension/",
-                ])
-                st.code(ext_steps, language="text")
+                ext_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "chrome_ott_tracker_extension")
+                st.caption(f"Tracks active & audio OTT tabs (`>= 2 mins`) and syncs live to `127.0.0.1:{EXT_PORT}`.")
 
-        # --- CHANNEL 3: SMART TV & MOBILE OTT WATCH HISTORY (`NetflixViewingHistory.csv`) ---
+                if os.path.isdir(ext_dir):
+                    zip_buf = io.BytesIO()
+                    with zipfile.ZipFile(zip_buf, "w", zipfile.ZIP_DEFLATED) as zf:
+                        for fname in os.listdir(ext_dir):
+                            fpath = os.path.join(ext_dir, fname)
+                            if os.path.isfile(fpath):
+                                zf.write(fpath, os.path.join("chrome_ott_tracker_extension", fname))
+
+                    st.download_button(
+                        "⬇️ Download Chrome Extension (.zip)",
+                        data=zip_buf.getvalue(),
+                        file_name="chrome_ott_tracker_extension.zip",
+                        mime="application/zip",
+                        use_container_width=True,
+                        type="primary",
+                    )
+                    if os.name == "nt" and st.button("📂 Open Extension Folder on PC", use_container_width=True):
+                        os.startfile(ext_dir)
+                else:
+                    st.warning("`chrome_ott_tracker_extension` folder not found next to `app.py`.")
+
         with ch3:
             with st.container(border=True):
                 st.markdown("##### 📱 3. Smart TV & Mobile OTT Sync")
@@ -834,9 +924,8 @@ def render_dashboard(user: dict) -> None:
                         )
                         st.rerun()
 
-        # --- DISPLAY LIVE AGGREGATED 30-DAY OTT & APP USAGE DASHBOARD ---
         summary_ott_df, comp_ott_df, pending_updates = compute_sync_preview_and_apply(
-            user_id, monthly_income, auto_apply=False
+            user_id, monthly_income, auto_apply=True
         )
         logged_sessions_df = get_logged_usage_sessions(user_id, days=30)
 
@@ -887,7 +976,7 @@ def render_dashboard(user: dict) -> None:
                     st.markdown("##### 🎯 Matched Paid Subscriptions (Auto-Synced Usage & AI Verdict)")
                     if comp_ott_df.empty:
                         st.caption(
-                            "None of the websites detected on your laptop are currently in your **Paid Subscription Ledger** (for example, free Canva or free YouTube are kept out of billing automatically). "
+                            "None of the websites detected on your laptop are currently in your **Paid Subscription Ledger**. "
                             "If you actually pay for any detected app listed below, click **➕ I Pay for Pro/Premium** to link it!"
                         )
                     else:
@@ -917,7 +1006,6 @@ def render_dashboard(user: dict) -> None:
                             },
                         )
 
-                        # Quick 1-click fix if a Free-Tier app (e.g., Canva Pro) was previously added to Paid Ledger by mistake!
                         with st.expander("🆓 Don't actually pay for one of these? Switch it to Free Tier (₹0)"):
                             rm_col1, rm_col2 = st.columns([2, 1])
                             rm_choice = rm_col1.selectbox(
@@ -934,7 +1022,6 @@ def render_dashboard(user: dict) -> None:
                                 st.success(f"Removed **{chosen_row['service_name']}** from your Paid Ledger and marked it as Free Tier!")
                                 st.rerun()
 
-            # --- SEPARATE SECTION FOR FREE-TIER / UNLINKED APPS DETECTED ON LAPTOP ---
             if not free_summary_df.empty:
                 with st.container(border=True):
                     st.markdown("##### 🆓 Free-Tier / Unsubscribed Activity Detected on This Laptop (Excluded from Billing — ₹0)")
@@ -965,8 +1052,9 @@ def render_dashboard(user: dict) -> None:
                                 avg_past_3m_amount=def_amt,
                                 monthly_usage_count=int(frow["sessions_30d"]),
                                 auto_pay_enabled=1,
-                                next_renewal_date=(datetime.now().date() + timedelta(days=14)).isoformat(),
+                                next_renewal_date=(datetime.now().date() + timedelta(days=3)).isoformat(),
                             )
+                            st.session_state.pop("last_auto_mail_sig", None)
                             st.success(f"Added **{paid_lbl}** to your Paid Ledger with {frow['sessions_30d']} auto-tracked sessions!")
                             st.rerun()
                         if fc4.button(
@@ -1019,7 +1107,7 @@ def render_dashboard(user: dict) -> None:
                     with f2:
                         s_cycle = st.selectbox("Billing Cycle", ["Monthly", "Quarterly", "Yearly"])
                         s_past = st.number_input("Past 3-Month Avg Bill (₹)", min_value=10.0, value=499.0, step=50.0)
-                        s_due = st.date_input("Next Renewal Date", value=date.today() + timedelta(days=14))
+                        s_due = st.date_input("Next Renewal Date", value=date.today() + timedelta(days=5))
                     s_auto = st.checkbox("Auto-Pay Mandate Enabled (UPI AutoPay / Standing Instruction)", value=True)
                     if st.form_submit_button("Add to Recurring Ledger", type="primary", use_container_width=True):
                         if not s_name.strip():
@@ -1028,6 +1116,7 @@ def render_dashboard(user: dict) -> None:
                             add_subscription(
                                 user_id, s_name, s_cat, s_cycle, s_amt, s_past, int(s_usage), 1 if s_auto else 0, s_due.isoformat()
                             )
+                            st.session_state.pop("last_auto_mail_sig", None)
                             st.toast(f"Added {s_name}!")
                             st.rerun()
 
@@ -1100,36 +1189,49 @@ def render_dashboard(user: dict) -> None:
                 )
 
                 st.divider()
-                st.markdown("##### ⚡ Quick Edit, Pause, or Delete Mandate")
-                u1, u2, u3, u4, u5 = st.columns([2.2, 1.1, 1.1, 1.2, 1.3])
-                sub_options = {
-                    f"#{r['id']} • {r['service_name']} (₹{r['amount_inr']:.0f})": r for _, r in all_subs_df.iterrows()
-                }
-                with u1:
-                    selected_label = st.selectbox("Choose Service", list(sub_options.keys()))
-                sel_row = sub_options[selected_label]
-                with u2:
-                    upd_amt = st.number_input("New Amount (₹)", min_value=10.0, value=float(sel_row["amount_inr"]), key="u_amt")
-                with u3:
-                    upd_use = st.number_input("Uses / Month", min_value=0, max_value=100, value=int(sel_row["monthly_usage_count"]), key="u_use")
-                with u4:
-                    statuses = ["Active", "Paused", "Cancelled"]
-                    idx_s = statuses.index(sel_row["status"]) if sel_row["status"] in statuses else 0
-                    upd_stat = st.selectbox("Status", statuses, index=idx_s)
-                with u5:
-                    b_col1, b_col2 = st.columns(2)
-                    with b_col1:
-                        st.write("")
-                        if st.button("💾 Save", use_container_width=True, type="primary"):
-                            update_subscription_item(sel_row["id"], user_id, upd_amt, upd_use, upd_stat)
-                            st.toast("Subscription updated!")
-                            st.rerun()
-                    with b_col2:
-                        st.write("")
-                        if st.button("🗑️ Drop", use_container_width=True):
-                            delete_subscription(sel_row["id"], user_id)
-                            st.toast("Subscription deleted.")
-                            st.rerun()
+
+            edit_src_df = get_user_subscriptions(user_id, active_only=False)
+            if not edit_src_df.empty:
+                st.markdown("##### ✏️ Quick Edit Subscription")
+                qe1, qe2, qe3, qe4 = st.columns([2.1, 1.2, 1.3, 1.1])
+                sel_id = qe1.selectbox(
+                    "Select Subscription",
+                    options=edit_src_df["id"].tolist(),
+                    format_func=lambda sid: f"{edit_src_df.loc[edit_src_df['id'] == sid, 'service_name'].iloc[0]} (₹{edit_src_df.loc[edit_src_df['id'] == sid, 'amount_inr'].iloc[0]:.0f})",
+                    key="qe_sub_sel",
+                )
+                sel_row = edit_src_df[edit_src_df["id"] == sel_id].iloc[0]
+                new_amt = qe2.number_input(
+                    "Amount (₹)", min_value=0.0, value=float(sel_row["amount_inr"]), step=10.0, key=f"qe_amt_{sel_id}"
+                )
+                cur_dt = pd.to_datetime(sel_row["next_renewal_date"], errors="coerce")
+                default_dt = cur_dt.date() if pd.notna(cur_dt) else date.today()
+                new_date = qe3.date_input(
+                    "Next Renewal Date", value=default_dt, key=f"qe_dt_{sel_id}"
+                )
+                status_opts = ["Active", "Paused", "Cancelled"]
+                cur_st = sel_row["status"] if sel_row["status"] in status_opts else "Active"
+                new_status = qe4.selectbox(
+                    "Status", options=status_opts, index=status_opts.index(cur_st), key=f"qe_st_{sel_id}"
+                )
+
+                b_up, b_del = st.columns(2)
+                if b_up.button("💾 Save Changes", type="primary", use_container_width=True, key="qe_save_btn"):
+                    # Direct SQLite update ensures next_renewal_date saves even if database.py signature differs
+                    conn = get_connection()
+                    conn.execute(
+                        "UPDATE subscriptions SET amount_inr = ?, next_renewal_date = ?, status = ? WHERE id = ? AND user_id = ?",
+                        (float(new_amt), new_date.isoformat(), new_status, int(sel_id), int(user_id)),
+                    )
+                    conn.commit()
+                    conn.close()
+                    st.session_state.pop("last_auto_mail_sig", None)
+                    st.success(f"Updated **{sel_row['service_name']}** (Next renewal: {new_date.isoformat()})!")
+                    st.rerun()
+                if b_del.button("🗑️ Delete Permanently", use_container_width=True, key="qe_del_btn"):
+                    delete_subscription(int(sel_id), user_id)
+                    st.warning(f"Deleted **{sel_row['service_name']}** from ledger.")
+                    st.rerun()
 
     # =========================================================================
     # TAB 3: SMART BANK / UPI CSV AUTO-SCANNER
@@ -1219,6 +1321,7 @@ def render_dashboard(user: dict) -> None:
                                     r["estimated_next_renewal"],
                                 )
                                 added_cnt += 1
+                        st.session_state.pop("last_auto_mail_sig", None)
                         st.success(f"Imported {added_cnt} new recurring services (duplicates automatically skipped)!")
                         st.rerun()
 
@@ -1277,12 +1380,10 @@ def render_dashboard(user: dict) -> None:
                     },
                 )
 
-
     # =========================================================================
     # TAB 5: ML LAB & INTERACTIVE VIVA SANDBOX
     # =========================================================================
     with tab5:
-        # Interactive Live ML Sandbox for Faculty Examiners
         with st.container(border=True):
             st.markdown("#### 🧪 Live ML Prediction Sandbox (Interactive Viva Demonstration)")
             st.caption(
@@ -1362,7 +1463,6 @@ def render_dashboard(user: dict) -> None:
             fig_prob.update_layout(margin=dict(t=10, b=10, l=10, r=20), showlegend=False, xaxis=dict(range=[0, 108]))
             st.plotly_chart(fig_prob, use_container_width=True)
 
-        # Model Performance Metrics
         metrics = load_model_metrics()
         m1, m2, m3, m4 = st.columns(4)
         m1.metric("Training Dataset", f"{metrics['dataset_rows']} records")

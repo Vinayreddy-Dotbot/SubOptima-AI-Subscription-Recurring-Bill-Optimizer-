@@ -723,94 +723,126 @@ _EXT_ACTIVE_PORT: Optional[int] = None
 
 
 class ChromeExtensionReceiverHandler(BaseHTTPRequestHandler):
+    """Two-way localhost HTTP bridge (127.0.0.1:8503) keeping Extension Popup & Webpage identical."""
+
     def log_message(self, format, *args):
         return
 
-    def _reply(self, code: int, data: dict):
-        raw = json.dumps(data).encode("utf-8")
+    def _reply(self, code: int, payload: dict):
+        body = json.dumps(payload).encode("utf-8")
         self.send_response(code)
         self.send_header("Content-Type", "application/json")
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
         self.send_header("Access-Control-Allow-Headers", "Content-Type")
-        self.send_header("Content-Length", str(len(raw)))
+        self.send_header("Content-Length", str(len(body)))
         self.end_headers()
-        self.wfile.write(raw)
+        self.wfile.write(body)
+
+    def _get_synced_totals(self, username: str) -> list:
+        from database import get_connection, get_ignored_free_apps, get_logged_usage_sessions
+
+        uname = (username or "demo_user").strip()
+        conn = get_connection()
+        row = conn.execute(
+            "SELECT id, monthly_income FROM users WHERE LOWER(username) = LOWER(?)", (uname,)
+        ).fetchone()
+        conn.close()
+        if not row:
+            return []
+
+        uid, income = int(row["id"]), float(row["monthly_income"] or 35000.0)
+        compute_sync_preview_and_apply(uid, income, auto_apply=True)
+        logs_df = get_logged_usage_sessions(uid, days=30)
+        if logs_df.empty:
+            return []
+
+        ignored = set(get_ignored_free_apps(uid))
+        if ignored and "canonical_key" in logs_df.columns:
+            logs_df = logs_df[~logs_df["canonical_key"].isin(ignored)]
+        if logs_df.empty:
+            return []
+
+        grp_col = "canonical_key" if "canonical_key" in logs_df.columns else "service_label"
+        totals = []
+        for key, grp in logs_df.groupby(grp_col):
+            meta = SERVICE_CATALOG.get(str(key), {})
+            lbl = meta.get("neutral_name") or meta.get("display_name") or str(grp["service_label"].iloc[0])
+            totals.append({
+                "key": str(key),
+                "label": lbl,
+                "uses": int(len(grp)),
+                "minutes": round(float(grp["duration_minutes"].sum()), 1),
+            })
+        totals.sort(key=lambda x: (-x["uses"], -x["minutes"]))
+        return totals
 
     def do_OPTIONS(self):
         self._reply(200, {"ok": True})
 
     def do_GET(self):
-        if self.path.startswith("/api/status"):
-            self._reply(200, {"status": "online", "tracker": "SubOptima OTT Usage Receiver"})
-        else:
-            self._reply(404, {"error": "not_found"})
+        import urllib.parse
+        qs = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+        uname = (qs.get("username", ["demo_user"])[0] or "demo_user").strip()
+        self._reply(200, {
+            "status": "online",
+            "username": uname,
+            "totals": self._get_synced_totals(uname),
+        })
 
     def do_POST(self):
-        if not self.path.startswith("/api/extension-sync"):
-            self._reply(404, {"error": "not_found"})
-            return
-
-        length = int(self.headers.get("Content-Length", "0") or "0")
-        body = self.rfile.read(length).decode("utf-8") if length > 0 else "{}"
+        from database import get_connection, record_detected_usage_sessions
         try:
-            payload = json.loads(body)
-        except Exception:
-            self._reply(400, {"error": "invalid_json"})
-            return
+            length = int(self.headers.get("Content-Length", "0"))
+            raw = self.rfile.read(length).decode("utf-8") if length > 0 else "{}"
+            data = json.loads(raw)
+            uname = (data.get("username") or "demo_user").strip()
+            incoming = data.get("sessions") or []
 
-        username = str(payload.get("username", "demo_user")).strip() or "demo_user"
-        sessions_in = payload.get("sessions", [])
+            conn = get_connection()
+            row = conn.execute(
+                "SELECT id FROM users WHERE LOWER(username) = LOWER(?)", (uname,)
+            ).fetchone()
+            conn.close()
+            if not row:
+                self._reply(404, {"status": "error", "message": f"User '{uname}' not found"})
+                return
 
-        conn = get_connection()
-        row = conn.execute("SELECT id, monthly_income FROM users WHERE username = ?", (username,)).fetchone()
-        if row is None:
-            row = conn.execute("SELECT id, monthly_income FROM users ORDER BY id ASC LIMIT 1").fetchone()
-        conn.close()
-
-        if row is None:
-            self._reply(404, {"error": "no_user"})
-            return
-
-        uid = int(row["id"])
-        inc = float(row["monthly_income"])
-
-        valid_sessions = []
-        for s in sessions_in:
-            s_key = s.get("canonical_key") or match_url_to_service(s.get("url", ""))
-            if not s_key or s_key not in SERVICE_CATALOG:
-                continue
-            dur = float(s.get("duration_minutes", 0.0))
-            if dur < 2.0:  # Ignore <2 min accidental tab opens
-                continue
-            dt_str = s.get("timestamp") or datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-            try:
-                dt_obj = datetime.strptime(dt_str[:19], "%Y-%m-%d %H:%M:%S")
-            except Exception:
-                dt_obj = datetime.now()
-            valid_sessions.append(
-                {
+            uid = int(row["id"])
+            cleaned = []
+            for s in incoming:
+                dur = float(s.get("duration_minutes", 0))
+                if dur < 2.0:
+                    continue
+                s_key = (
+                    s.get("canonical_key")
+                    or match_url_to_service(s.get("url", ""))
+                    or match_subscription_name_to_key(s.get("service_label", ""))
+                )
+                if not s_key:
+                    continue
+                meta = SERVICE_CATALOG.get(s_key, {})
+                ts = str(s.get("session_timestamp") or datetime.now().strftime("%Y-%m-%d %H:%M:%S"))
+                bucket = str(s.get("session_bucket") or f"ext_{s_key}_{ts[:13]}")
+                cleaned.append({
                     "canonical_key": s_key,
-                    "service_label": SERVICE_CATALOG[s_key]["display_name"],
-                    "source_channel": "Chrome/Edge Live OTT Extension",
-                    "session_bucket": make_session_bucket(dt_obj),
-                    "session_timestamp": dt_obj.strftime("%Y-%m-%d %H:%M:%S"),
+                    "service_label": meta.get("neutral_name") or meta.get("display_name") or s.get("service_label", s_key),
+                    "source_channel": "Chrome Extension",
+                    "session_bucket": bucket,
+                    "session_timestamp": ts,
                     "duration_minutes": round(dur, 1),
-                    "activity_title": str(s.get("title", SERVICE_CATALOG[s_key]["display_name"])),
-                }
-            )
+                    "activity_title": str(s.get("activity_title") or s.get("title") or meta.get("display_name", s_key))[:140],
+                })
 
-        added = record_detected_usage_sessions(uid, valid_sessions)
-        _, _, updates = compute_sync_preview_and_apply(uid, inc, auto_apply=True)
-
-        self._reply(
-            200,
-            {
-                "status": "synced",
-                "new_sessions_recorded": added,
-                "subscriptions_auto_updated": len(updates),
-            },
-        )
+            added = record_detected_usage_sessions(uid, cleaned) if cleaned else 0
+            self._reply(200, {
+                "status": "ok",
+                "username": uname,
+                "added_sessions": added,
+                "totals": self._get_synced_totals(uname),
+            })
+        except Exception as exc:
+            self._reply(500, {"status": "error", "message": str(exc)})
 
 
 def ensure_extension_receiver(port: int = EXTENSION_PORT) -> Tuple[bool, int]:

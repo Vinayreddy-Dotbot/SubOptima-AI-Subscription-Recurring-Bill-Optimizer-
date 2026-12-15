@@ -110,6 +110,20 @@ def analyze_subscriptions_df(subs_df: pd.DataFrame, monthly_income: float) -> pd
 
     df["potential_annual_savings_inr"] = df.apply(calc_annual_savings, axis=1)
     df["insight_reason"] = df.apply(explain_reason, axis=1)
+    plan_tips = {
+        "netflix": "Switch to Netflix Basic (₹199/mo)",
+        "spotify": "Switch to Spotify Student Plan (₹59/mo)",
+        "youtube": "Switch to YouTube Student Plan (₹89/mo)",
+        "chatgpt": "Switch to ChatGPT Go / Free Tier",
+        "prime": "Switch to Amazon Prime Lite (₹799/yr)",
+        "hotstar": "Switch to Mobile Plan (₹499/yr)",
+        "adobe": "Switch to Adobe Student / Photography Plan",
+        "canva": "Switch to Canva Free / GitHub Student Pack",
+        "cult": "Pause membership or switch to Cult Play",
+    }
+    for kw, tip in plan_tips.items():
+        mask = df["service_name"].str.lower().str.contains(kw, na=False) & df["ml_recommendation"].isin(["Downgrade", "Cancel"])
+        df.loc[mask, "insight_reason"] = df.loc[mask, "insight_reason"] + f" • Tip: {tip}"
     return df
 
 
