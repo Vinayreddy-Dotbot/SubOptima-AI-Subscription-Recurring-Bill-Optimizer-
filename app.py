@@ -48,7 +48,10 @@ from database import (
     update_subscription_item,
     update_user_financials,
 )
-import email_utils
+try:
+    import email_utils
+except ModuleNotFoundError:
+    email_utils = None
 auto_dispatch_alert_email = email_utils.auto_dispatch_alert_email
 SYSTEM_SENDER_EMAIL = getattr(email_utils, 'SYSTEM_SENDER_EMAIL', '')
 from ml_utils import (
